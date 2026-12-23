@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-brand="personal" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NK GovernAI · منصة حوكمة الأتمتة ووكلاء الذكاء الاصطناعي</title>
+<meta name="claude:search" content="NK GovernAI is a bilingual Arabic and English portfolio platform for governing AI agents and intelligent automation, built on synthetic sandbox data. Visitors explore a landing page, a case study, a discovery lab with three governance scenarios, and a workspace with an executive dashboard, agent registry, risk register with a 5x5 heat map, controls matrix, approvals, audit trail, incidents, analytics and a knowledge hub. It uses a petrol blue, emerald and lavender palette with light, dim and dark modes, similar to a GRC or AI governance console.">
+<meta name="description" content="منصة تجريبية لحوكمة وكلاء الذكاء الاصطناعي والأتمتة المسؤولة ببيانات اصطناعية">
+<meta property="og:title" content="منصة حوكمة وكلاء الذكاء الاصطناعي · NK GovernAI">
+<meta property="og:description" content="كل وكيل مسجَّل بمالك، وكل قرار حساس يمر بموافقة بشرية، وكل حدث موثَّق — تجربة آمنة ببيانات اصطناعية.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#005464">
+<link rel="icon" href="data:image/jpeg;base64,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">
+<script>
+try{var d=document.documentElement,t=localStorage.getItem('nkg-theme'),l=localStorage.getItem('nkg-lang');
+if(t==='light'||t==='dim'||t==='dark')d.dataset.theme=t;
+if(l==='en'){d.lang='en';d.dir='ltr';}}catch(e){}
+</script>
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--font:'AL-Mohanad','Segoe UI',system-ui,sans-serif;--ease:cubic-bezier(.23,1,.32,1);--r1:10px;--r2:16px;--r3:24px;color-scheme:light}
+[data-theme=light]{--bg:#F2F6F7;--s1:#FFFFFF;--s2:#EBF1F3;--s3:#DBE7E9;--text:#00262D;--muted:#57585B;--border:#C7D9DD;--border2:#61959F;--primary:#005464;--on-primary:#FFFFFF;--accent:#009D60;--on-accent:#FFFFFF;--cta:#007A4B;--accent2:#9B7ACC;--accent2-text:#5B3F94;--link:#007562;--slate:#304966;--ok:#166534;--ok-bg:#E3F4EA;--warn:#92400E;--warn-bg:#FEF3C7;--err:#B42318;--err-bg:#FDECEC;--info:#1D4ED8;--info-bg:#E6EEFF;--pur-bg:#F1ECFA;--shadow:0 14px 34px -18px rgba(0,84,100,.28);--hero:linear-gradient(135deg,#005464 0%,#1E3D5C 70%,#304966 100%);--hero-text:#FFFFFF;--h-low:#CDEFDF;--h-med:#FDEBB0;--h-high:#FFD9B3;--h-crit:#F8C9C9;--h-ink:#1E2A2C}
+[data-theme=dim]{color-scheme:dark;--bg:#003B46;--s1:#004552;--s2:#004E5D;--s3:#005464;--text:#E6EEF0;--muted:#C2D6DA;--border:#47848F;--border2:#94B7BE;--primary:#1FA973;--on-primary:#001D23;--accent:#1FA973;--on-accent:#001D23;--cta:#1FA973;--accent2:#AA8ED4;--accent2-text:#D9CBF0;--link:#80CEB0;--slate:#B0BAC5;--ok:#5FD38D;--ok-bg:rgba(95,211,141,.14);--warn:#F5C451;--warn-bg:rgba(245,196,81,.14);--err:#FFA39B;--err-bg:rgba(255,138,128,.14);--info:#8AB4FF;--info-bg:rgba(138,180,255,.14);--pur-bg:rgba(170,142,212,.18);--shadow:0 14px 34px -18px rgba(0,0,0,.45);--hero:linear-gradient(135deg,#004E5D 0%,#00343E 100%);--hero-text:#E6EEF0;--h-low:#2E7D5B;--h-med:#8A6D1C;--h-high:#9A5422;--h-crit:#9B2C2C;--h-ink:#FFFFFF}
+[data-theme=dark]{color-scheme:dark;--bg:#001B20;--s1:#002228;--s2:#002A32;--s3:#00343E;--text:#EBF1F3;--muted:#B8CFD4;--border:#337683;--border2:#80AAB2;--primary:#2EAF7D;--on-primary:#001519;--accent:#2EAF7D;--on-accent:#001519;--cta:#2EAF7D;--accent2:#A587D1;--accent2-text:#D4C4EE;--link:#80CEB0;--slate:#B0BAC5;--ok:#6EE7A0;--ok-bg:rgba(110,231,160,.12);--warn:#FCD34D;--warn-bg:rgba(252,211,77,.12);--err:#FCA5A5;--err-bg:rgba(252,165,165,.12);--info:#93C5FD;--info-bg:rgba(147,197,253,.12);--pur-bg:rgba(165,135,209,.16);--shadow:0 16px 40px -20px rgba(0,0,0,.6);--hero:linear-gradient(135deg,#00343E 0%,#001B20 100%);--hero-text:#EBF1F3;--h-low:#24684B;--h-med:#755B14;--h-high:#83461B;--h-crit:#842424;--h-ink:#FFFFFF}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--text);font:400 18.5px/1.7 var(--font);font-synthesis:none;overflow-x:clip;transition:background-color .4s var(--ease),color .4s var(--ease)}
+h1,h2,h3,h4{font-weight:700;line-height:1.25;margin:0}
+p{margin:0}
+a{color:var(--link)}
+button,input,select,textarea{font:inherit;color:inherit}
+.en{direction:ltr;unicode-bidi:isolate;font-family:'Segoe UI',system-ui,sans-serif}
+.num{font-family:'Segoe UI',system-ui,sans-serif;direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid var(--accent2);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;inset-inline-start:12px;top:-60px;background:var(--primary);color:var(--on-primary);padding:10px 16px;border-radius:10px;z-index:99}
+.skip:focus{top:12px}
+.card,.btn,input,select,textarea,table,.side,.top{transition:background-color .4s var(--ease),color .4s var(--ease),border-color .4s var(--ease),box-shadow .4s var(--ease)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" id="skip"></a>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--s1) 94%,transparent);border-bottom:1px solid var(--border)}
+.top-in{max-width:1320px;margin:auto;display:flex;align-items:center;gap:16px;padding:10px 20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.logo-tile{background:#fff;border-radius:12px;padding:3px;display:grid;place-items:center;flex:none;box-shadow:0 0 0 1px var(--border)}
+.logo-tile img{display:block;width:46px;height:auto}
+.brand b{font-family:'Segoe UI',system-ui,sans-serif;font-size:21px;color:var(--primary);letter-spacing:-.01em;display:block;line-height:1.1}
+[data-theme=dim] .brand b,[data-theme=dark] .brand b{color:var(--text)}
+.brand small{display:block;font-size:14.5px;color:var(--muted);line-height:1.3}
+.pnav{display:flex;gap:4px;margin-inline:auto;flex-wrap:wrap}
+.pnav a{padding:8px 12px;border-radius:10px;text-decoration:none;color:var(--text);font-size:18px}
+.pnav a:hover{background:var(--s2)}
+.pnav a[aria-current=page]{background:var(--s3);font-weight:700}
+.tools{display:flex;gap:8px;align-items:center}
+.seg{display:flex;background:var(--s2);border:1px solid var(--border);border-radius:12px;padding:3px;gap:2px}
+.seg button{border:0;background:transparent;min-width:44px;min-height:40px;border-radius:9px;cursor:pointer;display:grid;place-items:center;color:var(--muted)}
+.seg button[aria-checked=true]{background:var(--primary);color:var(--on-primary)}
+.seg svg{width:20px;height:20px}
+.lang{min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--border2);background:var(--s1);cursor:pointer;font-weight:700;color:var(--primary)}
+[data-theme=dim] .lang,[data-theme=dark] .lang{color:var(--text)}
+.menu-btn{display:none;min-width:44px;min-height:44px;border-radius:12px;border:1px solid var(--border);background:var(--s1);cursor:pointer}
+@media(max-width:860px){.pnav{order:5;width:100%;margin:0;overflow-x:auto;flex-wrap:nowrap}.pnav a{flex:none}.brand small{display:none}}
+</style>
+<header class="top" role="banner">
+ <div class="top-in">
+  <a class="brand" href="#home" aria-label="NK GovernAI">
+   <span class="logo-tile"><img src="data:image/jpeg;base64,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" alt="" id="hdrLogo"></span>
+   <span><b>NK GovernAI</b><small id="tagline"></small></span>
+  </a>
+  <nav class="pnav" id="pnav" aria-label="primary"></nav>
+  <div class="tools">
+   <button class="lang" id="langBtn" type="button"></button>
+   <div class="seg" role="radiogroup" id="themeSeg">
+    <button type="button" role="radio" data-set-theme="light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    <button type="button" role="radio" data-set-theme="dim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 010 18z" fill="currentColor"/></svg></button>
+    <button type="button" role="radio" data-set-theme="dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/></svg></button>
+   </div>
+  </div>
+ </div>
+</header>
+
+<style>
+.wrap{max-width:1320px;margin:auto;padding:24px 20px 48px}
+.card{background:var(--s1);border:1px solid var(--border);border-radius:var(--r3);box-shadow:var(--shadow);padding:24px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1000px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.g2,.g4{grid-template-columns:minmax(0,1fr)}}
+.h2{font-size:32px;color:var(--primary)}
+[data-theme=dim] .h2,[data-theme=dark] .h2{color:var(--text)}
+.h3{font-size:22px}
+.lead{font-size:19px;color:var(--muted);max-width:68ch}
+.muted{color:var(--muted)}
+.small{font-size:16.5px}
+td .en,td.en,td.num{white-space:nowrap}
+.sec{margin-top:40px}
+.sec-h{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;border:1.5px solid transparent;font-weight:700;cursor:pointer;text-decoration:none;font-size:17px;transition:transform .16s var(--ease),background-color .3s,box-shadow .3s}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--cta);color:var(--on-accent)}
+.btn-p:hover{box-shadow:0 10px 24px -12px var(--accent)}
+.btn-o{background:var(--s1);color:var(--primary);border-color:var(--border2)}
+[data-theme=dim] .btn-o,[data-theme=dark] .btn-o{color:var(--text)}
+.btn-ghost{background:transparent;color:inherit;border-color:currentColor}
+.btn-s{min-height:40px;padding:0 14px;font-size:15px}
+.btn[disabled]{opacity:.5;cursor:not-allowed;transform:none}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:3px 11px;border-radius:999px;font-size:15.5px;font-weight:700;white-space:nowrap;line-height:1.6}
+.p-ok{background:var(--ok-bg);color:var(--ok)}.p-warn{background:var(--warn-bg);color:var(--warn)}.p-err{background:var(--err-bg);color:var(--err)}.p-info{background:var(--info-bg);color:var(--info)}.p-pur{background:var(--pur-bg);color:var(--accent2-text)}.p-neu{background:var(--s2);color:var(--muted)}
+.note{display:flex;gap:10px;align-items:flex-start;background:var(--warn-bg);color:var(--warn);border-radius:var(--r2);padding:12px 16px;font-size:15.5px}
+.rv{animation:rv .45s var(--ease) both}
+@keyframes rv{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
+table{width:100%;border-collapse:collapse;font-size:16.5px}
+th{font-size:15.5px;color:var(--muted);font-weight:700;text-align:start;padding:10px 14px;background:var(--s2)}
+td{padding:13px 14px;border-top:1px solid var(--border);vertical-align:top}
+tbody tr:hover{background:color-mix(in srgb,var(--s2) 60%,transparent)}
+.scroll{overflow-x:auto}
+@media(min-width:601px){.scroll table{min-width:780px}}
+.field{display:grid;gap:6px}
+.field label{font-weight:700;font-size:15.5px}
+input,select,textarea{min-height:46px;border:1.5px solid var(--border2);border-radius:12px;background:var(--s1);padding:8px 12px;font-size:16.5px}
+textarea{min-height:90px;resize:vertical}
+.empty{padding:36px 16px;text-align:center;color:var(--muted)}
+@media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted);font-size:13.5px}.stack td:empty{display:none}.stack tbody tr{border-top:1px solid var(--border);padding-inline:14px}}
+</style>
+<main id="main" tabindex="-1"></main>
+
+<style>
+.foot{border-top:1px solid var(--border);background:var(--s1);margin-top:24px}
+.foot-in{max-width:1320px;margin:auto;padding:22px 20px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.foot .who{display:flex;gap:12px;align-items:center}
+.foot .who b{display:block;color:var(--primary);font-size:17px}
+[data-theme=dim] .foot .who b,[data-theme=dark] .foot .who b{color:var(--text)}
+.foot nav{display:flex;gap:18px;flex-wrap:wrap}
+.foot nav a{color:var(--text);font-size:16px}
+</style>
+<footer class="foot" id="foot"></footer>
+
+<style>
+/* hero & landing */
+.hero{background:var(--hero);color:var(--hero-text);border-radius:28px;padding:56px clamp(20px,4vw,56px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset-inline-end:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(155,122,204,.35),transparent 65%);pointer-events:none}
+.hero h1{font-size:clamp(40px,5.2vw,64px);line-height:1.15}
+.hero h1 span{color:#CDB8F0}
+.hero .eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(205,184,240,.6);background:rgba(155,122,204,.22);padding:5px 14px;border-radius:999px;font-size:15.5px}
+.hero .eyebrow i{width:8px;height:8px;border-radius:50%;background:#3DDC97;display:inline-block}
+.hero p{font-size:20px;opacity:.9;max-width:56ch;margin-block:18px 26px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn-ghost{color:var(--hero-text)}
+.stats{display:flex;gap:36px;margin-top:30px;flex-wrap:wrap}
+.stats b{display:block;font-size:38px;line-height:1.1}
+.stats span{opacity:.78;font-size:15.5px}
+.decision{background:var(--s1);color:var(--text);border-radius:22px;padding:22px;box-shadow:0 30px 60px -28px rgba(0,0,0,.55);position:relative;z-index:1}
+.decision .row{display:flex;justify-content:space-between;gap:10px;align-items:center;background:var(--s2);border-radius:12px;padding:9px 14px;margin-top:8px;font-size:16px}
+.decision .row span:first-child{color:var(--muted)}
+.decision .verdict{margin-top:12px;border:1.5px solid var(--accent2);background:var(--pur-bg);color:var(--accent2-text);border-radius:14px;padding:12px 14px}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);padding-block:40px}}
+.pillars{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:16px}
+.pillars .card:first-child{background:var(--primary);color:var(--on-primary);border-color:transparent}
+.pillars .card:first-child .muted{color:inherit;opacity:.85}
+@media(max-width:900px){.pillars{grid-template-columns:minmax(0,1fr)}}
+.ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;margin-bottom:14px}
+.ico svg{width:26px;height:26px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:st}
+.step{border-radius:var(--r2);padding:18px;background:var(--s2);position:relative}
+.step b{display:block;font-size:19px}
+.step .n{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;margin-bottom:10px}
+@media(max-width:800px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<style>
+/* workspace */
+.ws{display:grid;grid-template-columns:270px minmax(0,1fr);gap:22px;max-width:1440px;margin:auto;padding:22px 20px 40px}
+.side{background:linear-gradient(180deg,#005464,#304966);color:#fff;border-radius:22px;padding:18px 12px;position:sticky;top:88px;align-self:start;max-height:calc(100dvh - 110px);overflow:auto}
+[data-theme=dim] .side{background:linear-gradient(180deg,#004E5D,#00343E)}
+[data-theme=dark] .side{background:linear-gradient(180deg,#002A32,#001B20);border:1px solid var(--border)}
+.side h2{font-size:15.5px;opacity:.7;padding:4px 12px 8px;font-weight:700}
+.side a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;color:#fff;text-decoration:none;font-size:18px;opacity:.88;min-height:44px}
+.side a:hover{background:rgba(255,255,255,.08);opacity:1}
+.side a[aria-current=page]{background:rgba(255,255,255,.16);opacity:1;font-weight:700}
+.side a svg{width:20px;height:20px;flex:none}
+.side .cnt{margin-inline-start:auto;background:#9B7ACC;border-radius:999px;padding:0 8px;font-size:13px;font-weight:700}
+.side .role{margin-top:14px;background:rgba(255,255,255,.1);border-radius:14px;padding:12px}
+.side .role p{font-size:14px;opacity:.85;margin-bottom:8px}
+.rolesw{display:flex;gap:4px;background:rgba(0,0,0,.18);padding:3px;border-radius:10px}
+.rolesw button{flex:1;border:0;background:transparent;color:#fff;border-radius:8px;min-height:44px;cursor:pointer;font-size:15.5px}
+.rolesw button[aria-pressed=true]{background:#fff;color:#005464;font-weight:700}
+.ws-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.ws-head h1{font-size:36px;color:var(--primary)}
+[data-theme=dim] .ws-head h1,[data-theme=dark] .ws-head h1{color:var(--text)}
+.kpi b{font-size:40px;display:block;line-height:1.15}
+.kpi .lab{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:16px}
+.kpi .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center}
+.kpi .ic svg{width:22px;height:22px}
+.bar{height:8px;background:var(--s2);border-radius:5px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;border-radius:5px}
+.heat{display:grid;grid-template-columns:28px repeat(5,minmax(0,1fr));gap:6px;direction:ltr}
+.heat .c{aspect-ratio:1.25;border-radius:10px;display:grid;place-items:center;color:var(--h-ink);font-size:13px;position:relative;font-family:'Segoe UI',system-ui,sans-serif}
+.heat .c em{font-style:normal;opacity:.7}
+.heat .c.has{outline:2px solid var(--text);outline-offset:-2px;cursor:pointer}
+.heat .c b{position:absolute;inset-inline-end:5px;top:4px;background:var(--text);color:var(--s1);border-radius:9px;padding:0 6px;font-size:12px}
+.heat .ax{display:grid;place-items:center;color:var(--muted);font-size:13px;font-family:'Segoe UI',system-ui,sans-serif}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-top:10px}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block;margin-inline-end:6px;vertical-align:-1px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin-bottom:16px}
+.toolbar .field{min-width:180px;flex:1}
+.drawer-bg{position:fixed;inset:0;background:rgba(0,20,25,.45);z-index:40;animation:fd .25s var(--ease)}
+.drawer{position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(520px,100%);background:var(--s1);z-index:41;padding:24px;overflow:auto;box-shadow:var(--shadow);animation:sl .32s var(--ease)}
+@keyframes fd{from{opacity:0}}
+@keyframes sl{from{transform:translateX(var(--slx,40px));opacity:0}}
+[dir=ltr] .drawer{--slx:40px}[dir=rtl] .drawer{--slx:-40px}
+.kv{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;font-size:16.5px}
+.kv dt{color:var(--muted)}.kv dd{margin:0}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.flow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.flow .nd{background:var(--s2);border:1px solid var(--border);border-radius:12px;padding:8px 12px;font-size:15.5px}
+.flow .nd.gate{border:2px solid var(--accent2);background:var(--pur-bg);color:var(--accent2-text);font-weight:700}
+.flow .ar{color:var(--muted)}
+[dir=rtl] .icon-dir{transform:scaleX(-1)}
+.toast{position:fixed;bottom:20px;inset-inline-start:50%;transform:translateX(-50%);background:var(--text);color:var(--s1);padding:12px 20px;border-radius:14px;z-index:60;box-shadow:var(--shadow);font-weight:700;animation:rv .3s var(--ease)}
+[dir=rtl] .toast{transform:translateX(50%)}
+@media(max-width:960px){.ws{grid-template-columns:minmax(0,1fr)}.side{position:static;max-height:none}.side nav{display:flex;overflow-x:auto;gap:4px}.side nav a{flex:none}.side h2{display:none}}
+</style>
+
+<style>
+/* lab */
+.scen{display:grid;gap:12px}
+.scen button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--s1);border:1.5px solid var(--border);border-radius:18px;padding:16px;cursor:pointer;transition:border-color .2s,transform .16s var(--ease)}
+.scen button:hover{border-color:var(--border2)}
+.scen button:active{transform:scale(.99)}
+.scen button[aria-pressed=true]{border-color:var(--accent2);box-shadow:0 0 0 3px var(--pur-bg)}
+.scen button:focus-visible{outline:3px solid var(--accent2)}
+.scen .no{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-weight:700}
+.trace{display:grid;gap:8px;margin-top:14px}
+.trace li{list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center;background:var(--s2);border-radius:12px;padding:10px 14px;opacity:.35;transition:opacity .3s var(--ease)}
+.trace li.on{opacity:1}
+.trace{padding:0;margin:14px 0 0}
+.spin{width:18px;height:18px;border-radius:50%;border:2.5px solid var(--border);border-top-color:var(--accent);animation:sp .8s linear infinite;display:inline-block;vertical-align:-3px}
+@keyframes sp{to{transform:rotate(360deg)}}
+</style>
+
+<style>
+/* print + print preview */
+@media print{.top,.side,.foot nav,.btn,.seg,.lang,.toolbar,.no-print{display:none!important}body{background:#fff;color:#000}.card{box-shadow:none;border-color:#ccc}.ws{grid-template-columns:minmax(0,1fr)}.print-only{display:block!important}}
+.print-only{display:none}
+html.pv .top,html.pv .side,html.pv .btn,html.pv .toolbar,html.pv .no-print{display:none!important}
+html.pv body{background:#fff;color:#111}
+html.pv .ws{grid-template-columns:minmax(0,1fr)}
+html.pv .print-only{display:block}
+html.pv .card{box-shadow:none}
+.pv-bar{display:none;position:sticky;top:0;z-index:30;background:#111;color:#fff;padding:10px 20px;justify-content:space-between;align-items:center;gap:10px}
+html.pv .pv-bar{display:flex}
+</style>
+<div class="pv-bar" id="pvBar"></div>
+
+<script>
+{
+const LOGO="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wgARCAESASwDASIAAhEBAxEB/8QAGwABAAIDAQEAAAAAAAAAAAAAAAUGAgMEAQf/xAAZAQEAAwEBAAAAAAAAAAAAAAAAAQIDBAX/2gAMAwEAAhADEAAAAbwAAAAAAAAYGYAAAAAAAAAAAAAAADgrk0t8HTML4ykTPS0xX7FBwqPqmfyyerrdUVKU19CQAAAAAAAAAGFSrd8bpXI+wWzrMndpCt65PbVdQizm6SKpXvpi2fyfsvvls4K0ebqba615C04ersh5Zlad9Kus+gE7AAAAAI2Sg5rQbdUvpunP05mXUAAAAAABQJPmwr5XR1bq0u+hUS+tfRbtAAAAAV6w16aUf6p8r+rXyzGfQAAOKXmiFdM2vZXbFhAUDlRxVbCz18+pbbx0zpHyZPWCwAAAACDnIya/Ofqfy36TfDvGfSAAjZLyVRSWjqthZ+To565uLtpHlL74KvB0Xjjxnbinvnv0ICeoAAAAABq2j5NfafP68ttGXUAAAI5HVVIq83y7IfbUc8cbRy2eKoaZrs9EJfaZc2QT1gAAAAAAUnhtNB15frLm6cukEgPImnWzn6r7fL445c9Zxomd1kiHpbuVC3UCOScskdItgnUAAAAAADH5t9L8mkFPckYT2NMhLUulYi5y2UFO2jCtumu8MnnlE2qR2tQnpAjKn39dfOsnpb0QAAAAAAGOQr8FfU5/Ndn0ZatHlbGi3NxyGdZre6wRzPr3a9U7cExWLHpOwZHD3QkZ1i9Rs0wCesAAAAAAADTFzSyFTXlkK5t5l7NCETYi9eC8yEXPxNI1JuDPfeaxENslkAoAAAAAAAAAAi6b9GjyEtNB3F6cXaRufesec1Rq74TfcjVIAAAAAAAAAAAAABpqtwHzielKuXWGq/SapeYljXsAAAAAAAAAAYmTXkZMBmYGbXsAHnvhGSGOB0scDaYGbRvAADm6QwzAAAAMICR0zGeGfiMe/g1ktDa9spTyIQmOnRviUNKwsuyK685jX0augkoSTjonqzhspiZ8i9sO72O0GUpw88t01DzMTkIkAAAAAAAAAAAB56OXqAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//xAArEAACAgEDAwQABwEBAAAAAAACAwEEAAUSExARQBQgITAiIyQxMjRQFXD/2gAIAQEAAQUC/wBfcO7/AAiKBh+qpXj9RsNzv8o1CwnEaqk8EhOPNfbQjH6uU41zHSAEyU6S88/5Cdj9LevJiYlbDVKNXaOJ1Cu3ySIQh+qpDH6hYd0RQsOxGkqHAWC46uQp0P0eMdVcjomy5OI1ecUcMAzEBfqBlPqHYnUGhKWi4PvuaqW5jTbK1m2UaQZYimhH1HTrnMUq0YClh01J25vSvSlqqLpS/wC7UT2Us07T1GkREI+9093Lo8tWlTlp37XfoP8AH7dYntTypG2r4F9fHZq2SrlcvDx4hfK77tb/AKs4r4X9DbQBMXYwCgx9tvheTlGksWBtKlViuP3a3/VwP4++2zYrpVORb7LLoQo5ki07kYr0qMERGPv1iO9LEz3V77w919K47ndZntFyxzsrJl7RGAG7c2z4GpDupZRLdT98x3htMomKzpxCIVBFADWbL4zUbW6YiSmojgXfMl1h+S8Bo715o5bqX1NaCQ5GapYiIGL9rjjNOq7IzVJ/T143P8G6HHb0I/qt3F1hY1159OsNZN23CIme80Km7rqxZpw7rXg62vbY0xnHc98zERc1SIz8bWafSisFy5CYKZKaNPk9mplus6SHz4Orq5KkT2mu2HJ9trUEoy1cbZxKmPOjRCrFy9tz95p0e/sn4hp8jKAbK3gzEFDqjQfpIPUnpMxEP1NC8sX3v6VNMa7ABNRVq8TcUs2lVpCn26gzjrpDlbHx4h2ULxmq1xxurtLGuY2YiSmvpb2ZWpIr5YvLVjGNsnX00pxawUPt1FvI/SlfPgz8w+pbLG0L056G1g6fbnF6S+cVpCRwFqQLLyxw4uWcVpsYtQKjBsTNn2XHcKYiSJC4UryCWB5ERHSy+VyBbwsHsVxzCllvDraqNeyrS4WeG3dx97ed7ed7ed7ed7ed7ed7ed7eDXYc0T/DdLuTF/pwsbEd7U53t53t53t53t4v1O/xj1EwKvqIsP2F+TbR+bawKvZ2WdQFRr1BjT8m7UixBDIFTvceRMFHS6G4KYbVZM9ouX92LWTTqVRrj5VqqFgXJNJ1rTK817K3x1e9aBtWzsTXrnYKvXBA+YxYNG1RNWRMxNfUSHAeoxs6jEYZkZVaBMwAFY+fZordj6zUdEpY4qtEE/4h0K5EACA+PExOQYyZTAjuHaJQQ4RQAgUGHtBizw3qAhmCgmAM4RCEKctvuJ6xbhkID9JTtHS5KCp/iPUzgaorK1jWgmFmLAuvBy2MBADYXKOdXL0HtbkARL6pJyIOqiaQSnLc8dqSQg4spla3gYDZUQQfEr1Aenr/ALcvHjed9oN236L8z6a0s1koWV6VhcusQt1XOGwbyRZirNZ049LydZQ5iVKFQYyNwJkhrEgk1fTsrS7kI97XY/fCZabUis+ZtR0YanbbAWGxK7R2JrWPSmNiW7XssJB6yGOw+ZXXxK/8l//EACoRAAEDAgUEAQQDAAAAAAAAAAEAAgMREgQgISIxEBMwQVEjMkBCUGBh/9oACAEDAQE/AfyS8BGYnhWPdyrnsQmHtAg+R0oHCq96bD8oNA46mJpXZd8poI5U+INbWqMyE7VDJ3G53cKIVPhFrXkPUjgwWMWDGhOd/wBpUHvLTqTQVKqJ3IYT5Ka0NFBndwoMx6YmW42BRM7TLisPIZCSfDHo/KTRA3n/ABYie3a1YaH93Kc0jKwg218L9r65HSAIB0h1Us4btYoMPXc/pi3baKFtsY8LmXKoaEZh6Vz3qxrBV6dI+XRnCiw7Wannq/6s1PEWArshCNoRDvSGHbWrtUB1lLrdqw0JZq7+q+vAco/nP//EACYRAAEDAwQBBQEBAAAAAAAAAAEAAhEQEjATICFhMQMiQVBRMkD/2gAIAQIBAT8B/wBIBKDP1XAKAUWZQxe0IvU1DyrwjGIeU/GN7fKfsAkwtJqe207IwDyn7GmDKvavUdcaGgwu8bv5RQoMLeRsDZXDUSoocQMLkqwqAEXryoy3K8q40DZKjmF6gHxUYg6FqdLU6Wp0tT8Uc3JrhHK1OlqdK/rPd7Y+yC+axQVChQoofvP/xAA3EAABAwEFBAgFBAIDAAAAAAABAAIRAxIhMUFREBMiYSAjMDJAUnGBBDNCYqFQcpGxcOGCwfD/2gAIAQEABj8C/V7NoTpP6HLiAOainNQ8sF3rA0apzXetDRyiqDTP4UscCOXjuN4nQYqKDLPNymo8u9VDGlx5LrCKY/kqLb7WqlnWDkoIgqabi08lFVofzFxXfsnR13iZe4Ac1FIGofwu9Zbo3ZcyyNXXKazi86YBRTaGjl0IqsDlNB8cnLrKZjXLZ1dQjkorU55tQe2YOohFzjACilwj8r5r/wCVx8YVphu8AW/DRHmU1HFx5qKbC48lNd9nkFwME6nHspdRZPovksXAxrfQbN2O63+9pqOdZ8qF/C649vVIxiNja1biLsslDGgDl4B8+YreMfL9FNUQxuWq3NPu57B23q4bKQ+weBdo68LVpxCs0Te7PTY1g1v7dv79jfTsY7xV7FLTd0twXRUxBUVBGyzTaSVJvece3b+/YPTsLsTdtAyN3RLj7BFzsSjvjaZlK+Uz+FDQB6eAPJw2MP2jsAdDtb69CTgvtGCDRhmUGtwC3dI35nwNX0nZRP29hBXV3jRd2PVau1Rc4wBmjUiKf08+ezdMN31KBeSo+o4olpg4IevgXN1EbAPKSOzL6hgBWL20G3kIAYBbumeM48tm9qDiOHLYBq5Ux93gqrfuVWn79lxXuyagMScG6IMGOZ1VlvzD+FJxW9qC7Ia7abfdN5X+CbU8wTNHcPYScEWfDXnzrN73flS6+ocTorLL6n9KXGSt5VHBkNehHlEKo/28ESMWXqQmVB9Q6UTbfoFxmG+UKxSbJU96ocXKxRvObtNluuPRvRc/UpvO/wAEQcCnUmsc6DdATmVmWRMtnbJMBQzrDywUF1lujdlqr1bPyroY1WafCz+1ZYJVp3E/+uiRm65NZqfC8dVg91w2n+gXVtaz8qajy5Q0SeSmp1beeKlrZd5nKGcblfLjkAprGyNArLGwOlAwbcnVTlcPBYwur+Md6G7+lxcf/NfIcvkn3K43Mb+V1jnP/C4GtYFFOajvtWFhumCmq+eQUU2gbMeCY6JP1G4KBeSmsGXieJoPqrgBsDWYoO1TihU5oO16Fq22Mgrb3Axh4Q7vvLNZrNZrNZrNZpzquMXIsOSbTCsDIKyO9NyzWazWazQtYZz4ctdREjmrNRtjQz0Z+kovyGyXRZy2WWNt63oMZREnn4qW3VB+UWuEEZIMrXtyOikGRtDhkpP1bJKLKGGblZYJK1ecT4vR2TlZeP8Aauvb5Vwm/wAp6EvPsowZ5VDMMyoZjmdfG2XiQrVPiZ+QpGKisLQ1GKtNeIVmhefMrTjJVqrwt0zKssED9AkcD9QuNt2ow2RTbKtO4n/1+iWrMcgVZYAB4i4pzAeJuKLnGAFanhxlBzTIOwucYAQc3A39Lge10aFWX1GtPMqWmRyQDntBOp2S4gDUo7t4dGnSbTJ4nZbLTjA7IuOAVRr8XgVB7r4iprUj+FBMWiAg6qLNEd2nr6oWvYAXlB7TcUKNJ8l7w1CfRoGJW+mGc1urYt6bTUq/IB4W+bmVbY9k2IhpVRzKVsuMNaG5Ky2N7WfwtGDUWYud3nnE7KdWs21RiP2nVWyQDUzTn2+FuKc+9oaYNq6E54dwtxJVqvUmTdd+Ea30gLf1HATgTm4/+hMputVKhF8D8rd9XZpcWfshbILuXYloxfDR7qnWoNtFnCWjMIBrLdTGJzVBrmSwSXaLqetpeQm9voqhubauD5vaNAhSAbZbcQ03uCZVFgPYeGnkAmVKgL2wRZpGITQG2bwGMb9PMoNaMNjmjMJvw9T4V7i0REcJVSw0b6p5RgrXwvE36qZ/6VD4jcv4CZZmoYx1JubnY+yfuu/Fy3QoVLREG2ICbYpiqKAsAkxfqmuk1OO08MuVOKI3TXSaQN59U02BAeCaYOPurTg0XcLp7n+1uoaQHSb733qk/dtstwpzggbLmvBvqZRyVVgbe5871xyQEk+vjQ0mXYk8/wDE3//EACsQAQACAQIEBQUBAQEBAAAAAAEAESExQVFhcZEQMECBoSCxwdHw4VDxcP/aAAgBAQABPyH/AK/7gn/DTnWqqJZB7F3S1D2L8yzY9UpDv351lbxAc90MsW6v12F99otwDrPaWFXNOVdTcqHhSDjOqn2lmB3faMlBqJTOvbFShGQKsLcQiWaeockW6qXvEEx3S5G9y/nwoW55aV/AJDlOwV9HVRkye8Rf8XvNOPBz3eGg37jtLR8w9oLB2GUJtqmLA57lTPeSAA+LeveBL3yPQYVDi5a9J1LYudP7JVAPXe8z/vt5SyBxFJo3vFz4FA8FuOLzi5crwa1GvN5QGcjk9fPRlSq98SobjkF8CGSPYUegZOp+5AC054OnWNWopW7hCsuGGb8o4jVHVDzrk4CM5Z/Y9C8BXMi6C2GRs/fg29Oxv567T7M0QU+B+3k0LYa1tGuYOTcGXF9Roojgx4S/XgdmXOkAopU1bhyPPGbk+zHSfDeQmbS5eN7N0fTqBacRi4WlrE7sJNxdtkoTeAr0Fw4iOk5nJ8eQgvO8UCbWfb6AZKGVYl5wj+ZgC1cIhUUVBOK7j25ehofD4m/DpRO2PIBAsdSWDrDkjlNHFRtmzWChCtW0Glhq5keCwxmo3eEImooDeGapzOXihLEFPiPQ83/4Skw6k/kkz+fLIjNQm06Dnzhl0FAbS/4wcP78KLEsXZ4VcATnqPRcGRJ0czKnI/Z/HlZst0dX9RpZVFp/OMyI6uOmAqH/AKiMlptWXTC63y8cXWixcL6JWRit6kz/AIj3/wBryESgNV2nXQLQ6TbXHVUxKH+oRlUnbriliZViMobj+4gUUeNptD8p2ifRU6z9u8QEpGxmwwvvv9VqaG/p1Yl0TS/2G0b3A6zY4dDkQLqaOx0RVFVWY2Ju79Zpp4oRdDWMtvMz/XP7+iMuwpJqO8K2bR0g5A318XQg1Vl6r/NmXlj5XdnIihbwHX7bSjkuru/tl7du8YtbX2lVTxduj6a2dv8AmONwvaAAGh6Na1nbE1y2zOgfMugzi5T385x2hFiaAtlLR7zslL7rn/JeVcE0PeFeUrToSh74oYFyvqtG23XeWEY/1eiNgJO5tHrqcH7oUsPe+8T/AA1NlOgTRx62mQc4aJz8xMfMuh4DR3mDuu7D9sHSPYneVQvI8Kq5qD6RIfuMNFao5zZSZeL6lgXzguH10grwrQ3twgtlzibVHWcw6kALZf0I0RxmxM7EYm3pPhScjtJyO0nI7ScjtJyO0nI7ScjtJyO0hKItTdlmqKyNrXX32gr5R1I/60EDWY9CcjtJyO0nI7ScjtIsc57Gnpm6xrD7GpP/ADKDA8QX9PLsvswXXE/Xg6XC2OPhQcjVgEci/rt6rBYGH7GPCwlR7J0d3/EMmTRPFxFrz0jVFKv28AZADVY10mncekKX3aYv/Do5erzDHoTFm7O3RMg26rT/ACaOt+ofR7I41ZZHKH5lVKGroSr2Wrr605O0tbJAJUGibSs/sTrGb51b06y9DnNPaIlvqsr7v7HKEQnoH/AsumGHqRT7m8FqnE7Eo+rOnR/w0EpLJkbxUhgIL0A9RYUNNNOkFC0I4XpBQCtXabXwyaVCwCsTfwKAK1dpnWOmPpUC1oiqOagmpgxt0JBpE0Vc0OyAC+Dk71Siczctp9XCTwL78PBUM93yj04Kz4m0o62x0FRlWOvK8/EQT674X9ZbzLi+6BLTRWMGM4UYq8530mRWxV8gICV7c1WaglT8Nz43GqszRSGCpw7S9cQq9nTUMFrx1lSOeifwEeDaEd5vAKgMtWX6idoA1B9v3DSLKaJT0lvElPQnC8sSphhtFddAbzC1sKJTjaDUF7zTX0NHvLPOZS03XAmAUQ3hdjz3gBbgRR5O4e90qING7gynVlsVptlApY12qg+Y9R4NTrHUiiggyVHQ43vMNwanWcukZMLz9PfHnOJDArzdbgUKudgv3IELm3Xj4K4pQGZwLAYN7iChK274o5BCjBQtVbxWzGQwDHqKsnT4+vY/LEwbvz4xutfqjGq7+0cRFrY3xqFmwO6wl8I8MQheYnXO0U9EFsnHsxFRvELZa0b80NorBxLK6R+tdQS9YV/UqRPGPZGlS/yqkezjNCAVep9Y3WNY5lYi3Tb/APJv/9oADAMBAAIAAwAAABAAAAAAAAAAAAAAAAAAAAAAAAAA/MbsAYAAAAAAQAAAA0TpEAGIsuPysAAAAABD0AAAAAAACEx4AAAAABegAAAAWEAATQEAAAAAAScAAAJ6ckLmEAAAQAAADkAAAAOCHsKgAAAAAAABEkAASl66ASIAAAAAAACeNhsjTAAB8AAAAAAABCOFGBM2EALEAAAAAAAACMXmGEYdW1MAAAAAAAAAABTQgMzgAAAAAAAAAAAAACCRhCAAAAAAAAAAQAQQgBT4AAAAAAAAAACr8PEusjB1zUM8wIAAAAAAAAAAAABCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//EACgRAAIBAgUDAwUAAAAAAAAAAAABESExEDBBUWEgcdFQwfBAgZGhsf/aAAgBAwEBPxD6m/spCl4FSMd2FQTzKJUaawm7lpYNJ0ZbKCQ5QVVSOuyEitTnuVR3V+t4di2N5KomlV25JeTN37DVoKZsIDUYLdYQmqah6Nbc+R06QgIoutZdDVa6ESMJypRsjryxb7t34OCb3yLlt0oSWNiVn7ImtrwQwjt5JmRvueStAJypxp92SCwW6+/zUY0X284RLvf8Ih8rkqhIoRsX3DoFYqUUHgaoYmjWyp+L5V8k5TRhyjpLtIxIbciEoSHgg8ZbEDVV5SZJJJJyJkkk5809GnMdzYWG21BLFIypS2CXoiWSy3rr/8QAIxEBAAIBAwUAAwEAAAAAAAAAAQARMSEwQRAgUXGRQFBhgf/aAAgBAgEBPxD8nCQCMInDiGIiZ3Ecyo+GKc9LqAzLMkSwRYXBvvNiJDTZ51jpobDBOPYwCAFM0Trl2WkTE7KaBC7g6GIlRcQKIr2dd+0FaIgP7FBzHG0wex4UKMxVh5dRjZeKS6g2YZc8cVgp1dXaEdBbmNseogmBqfTo3xBW1Xqhno+T0fJ6PksYBKD41f8AsuD3no+T0fI3Kpv3/TNPdXdhXmeUofUAG7lPMa4mEs8xXM8pTllJTzEv8At/rf/EACsQAQABAwMDAwQDAQEBAAAAAAERACExQVFhcYGRobHBECAwQNHw8VBw4f/aAAgBAQABPxD/AK6YQva9Gf8Ah48BIHdqKJa+4Z7DUW78hOcvamQDKZt53mopj9rxg81Lg+S7LncrH044e5+9PDD/ACjHeK25Z6GLHeavTu1wOhg7UPetavTFTKnKfQLHmrPGc0v2RHrzUeG1tJy/haXtULB1GuUNPLqYe9bgX/wHwVHvoKXZw+aAIKwjZ/Yz5OODu1BAMe5LvYqQfgGOcnzSy3yvlqfXpg3DL2KhQ932Au+aIkenHp9mDgg8AFypk1peOxv5GmmJaM3ZbzFBPNNkR1svdaoK9K8eXPZodKSBHUb0CMJSixYQj4BS0/efagQbaB6D5qXpWRsmyaP51AVYDVqCyqpx3DYOWZrbrS8Ohg7Vv2Anjq4O9aonYe/getQCQ/3nHaPwoIiSOaXtGbh4in5/qWtQFq/uB9OLcDkL+C3mmjSf1pwo+D/VWxmIdTB2Pov511zAZvPYtcKlh49EhCQy2nasfTDh2P0MwQM9VBYKgJj6eX+1E02sI+018VEsaLkNPBr4pNxaLlZHCesfm/u3K/FWE7VD256wf0V2GeTecnZmoCqC5nk5Kgbn7ZbTj2VND8oStjdeKCCDH5oC3rMvRrhN+B+FONiDstloyb2OHaCjzaw04TT7gE4qLjW8mnTWly2d3nHWtzQ1D0NjlcB1okTWcD2OdfzzbSsydK0X9D8DYsIGQi6f3X6zqT7KdHz9sNz3rwfLxSsXHarQQZw+lMsuTS/NXPc7faowToR6fof3D2PmsvRqBf5gfgP2STgJE+Y+k0D8gcRd9hXiqEAGWkrpOvbVcv8AFS96A6710KMeULQKg7URm/B33dP0YtJYHY+FZKurLOeRL2/AWAUIWSm7j3suCWzRMOsEDxNMxA4o7GxT1fKwDmmXxTETK2FwbE6/TMN3WLRwa89KCSQa6dKt9CPV2OCkH6+QLeNrU2UQeU/RJfF65R81chFhOSp5Zem3h+Nn7kuV0A1eKhKAE3uytVgNL7TRETBrAsBWECsuT5emdqXerKFgsmry+h1+h68LwLWo130mfj9KGiAPsPRq817f8QkUelvcdnL2mpOsUp6xxGVUGb40Oq9NA2pi9kGQ7udinvtISq5Ws7lJst3G2/1jC3VvQPmp+JE+xB6p+kiRf3L/AAnijUol9l6PwCArKIButDQcQPB16tutKIsPlUpPjMXB7W7q9qaETGeTlsUuw1aVeacYLNk8n+p6UAAAEAafWPGe5G73KvAwI9X4/SaTAnfR6Ge1R6mBojJWI9E20OzJ9wWKkZF4D1eKjMSzYnru5aUAcsDutCpDSEYw2dD1fShsaRfg3POCmyPKrKr7tInDPI5cePO1AAAAWA+qhgCp0CsgPRRbekUphE/sPSP0iIMOwiQlPXoghbqQjEetTk4iHYgbXJ7v1udoGA6rUeDtFgeX8TRe+DQnkfbiluBKsAatTj28Fnj3HxSe7Vsu65ovn1lg+djjzRR7zGBuuhVn6uQ8Tfl9PttpJZzDl4nzQhNhJpqfE0JYAAGgfpgFQBlWKPZM1B8C9RqPxcO8PagVxi3+YPSpEswW3TA8UkHoUToFIyR1JwMd0o2BC8HZ07KCeG0t7n4HpTknMJJ0GKf1MmF9XB60Ba6C7yuV6/dfmNgw6nm3asfhK7t14g7v6SjgQRzyJEpAk9x8HxS4VuX+yKUj1D5pCDlBerS46yJ+AI9abCbQ+mX9aehMsjyWe7T2iIl/pxNXtrYtczQmkmT9Rf2qQjZzPVy/R9eaKRsPn3+02xOPu7F/FNqDDVLUbD3wuvn9W32BWSBGHmoUzYvZ9JrKwpg0O9YQxhtuVBDf3ax/NMuodgMPkawnj3a/YbD5BY/laewuBYTlZ49/1GUAxtY3vnWPwgggooqgqssBcJhtjQinfNluzk7PvV7qUg3W+VGJcbep6vvTRLUKJFuvmaCHMSfaqqggvGxbBN2P1r2IwtOJqX75Oz8KJ2c9kGQjr9qizknTU8N6S61TPgfPb6I8nK3ukE2Ppf2MvhsIMu9PM+AnAarsKMExOv7OuZHgf0h0poqQtxooQbkdnf1FFKGVyJw/VAliBKr/AOxUolkJCYH89/oUNpRAG60Yq7Gw7bDnLT7NKwG66HNIxBLpn2Pd+3oq4Bc4dylTsx3Dda1GZpLbuTdRNjybT+Y5PsiaF33TPnFLFjZbZ5Wr6VdFVv8A7vFXHYIlznjj93SZk5HcdHmnjHvYkOQyclMFSVwrhoVYLBWdTHoetAwyWJ2nHeoMsCdvRr1x1rIqlytQNbcwD4etDOmBwH/ARPJfIfU6l6azMrXjvp3r5qZgMtuu6e9LRDuFe4fLfp/w2QkIRJGgCvZQ6407RWlhFg/YheLgZbOzRQgDmTK7rFPCE9ADK1YsVeIsTMukUDpT0gcJ9HPDxwMtLMhqoUSSz9rIQEqsAVleVL1Q0IXLmI7tXUfCB6JTgSjpoC3+mIvhh3aEUmCO933OpmBiEjEi0oYnMfSEFEvASwev4nhha4CWreExayT4tXBGW4vfNHZz6w5KOhqPwCjZNFpt51OMXSMNBux6UAQdlrc7NIgr2ZJIhA1QtHdtUdkWBlgptm4BYE3m1Wd6zMEEp1jT6KAqwGtAVLXkkO8TgbUmnVGYvKy2OKUUPUXlsKlKzcpMGzwh3FLu0HwC1gFZcTEEWKCCCkCOhSLyBadKslrErpecAL9eVXZ7xLEEiZZIIvNE24RagszjJQDx4xLHUG4kbzV2s6mSK13Ud29TWA0SyFDhkiKRKixEHgAunAbC1mlLgENYgCQkaErvkFEwbSDAtigQovrPArHn8Jp1GjcF6TWV68RIA6INYEbNqp4l8U4MGsCFD3VJYjY/AXA0xRwGBSHDlMo62qThIKymIJmmWW+lOZAkkFGIzkWEWAo7mYBuFpBAstnoZMm2xCS2EGhY5b0S0C7LrKdVbr9OEx+KIPrR8KNVFZNiNcVLt9tSS1LXE8LQowEfICZZIuNmoJRqUS0hhjrTDfmzQ6krd6Bs0VIoMLxtmo9UTrYMjqsvxQUiRjgsIrEgRiKmxsqmQTlgEtjEN6IxANMlmoVjc7q6Ht5jgJayyWLctOBgjM6oXCDA7Wp5FhIjegBI6ymlKPWJlpDQsLYW0mheXhYm8uxiVVuximhAIyQAwugMQHapZQUqYNV3/Cg5Mfp3ltlpxNPOQNAwnl/8m//Z";
+const $=s=>document.querySelector(s);
+const H=document.documentElement;
+let lang=H.lang==='en'?'en':'ar';
+const T=(a,e)=>lang==='ar'?a:e;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L=o=>o&&typeof o==='object'&&'ar' in o?o[lang]:o;
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+let role='visitor';
+let seq=419;
+const nowStr=()=>{const d=new Date();return d.getHours().toString().padStart(2,'0')+':'+d.getMinutes().toString().padStart(2,'0')};
+const today=()=>{const d=new Date();return d.toLocaleDateString(lang==='ar'?'ar-SA-u-nu-latn-ca-gregory':'en-GB',{day:'numeric',month:'long',year:'numeric'})};
+
+/* ---------- icons ---------- */
+const I={
+home:'<path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/>',
+agent:'<rect x="5" y="7" width="14" height="11" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01"/>',
+risk:'<path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/>',
+ctrl:'<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/>',
+flow:'<circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H14a4 4 0 014 4v5.5"/>',
+appr:'<path d="M5 12l4 4 10-10"/>',
+audit:'<path d="M7 3h8l4 4v14H7z"/><path d="M10 12h6M10 16h6"/>',
+inc:'<circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16h.01"/>',
+chart:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+book:'<path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/>',
+lab:'<path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3"/>',
+gov:'<path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/>',
+slid:'<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/>',
+arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+x:'<path d="M6 6l12 12M18 6L6 18"/>',
+print:'<path d="M7 9V3h10v6M7 17H5a2 2 0 01-2-2v-4a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2h-2"/><rect x="7" y="14" width="10" height="7"/>',
+search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>'};
+const ic=(n,cls='')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
+
+/* ---------- synthetic data ---------- */
+const A=(ar,en)=>({ar,en});
+const LEVEL=[null,A('يقترح فقط','Suggest only'),A('ينفّذ بموافقة بشرية','Acts with human approval'),A('ينفّذ ضمن حدود','Acts within limits')];
+const agents=[
+{id:'AG-01',name:'Governance Agent',out:A('توصيات السياسات والمسؤوليات','Policy and responsibility recommendations'),owner:A('مالك العملية: الحوكمة','Process owner: Governance'),lvl:1,stage:'Monitor',status:'ok',perms:[A('قراءة السياسات','Read policies'),A('اقتراح تعديلات','Propose changes')],risks:['R-03'],ctrls:['CTRL-01','CTRL-06','CTRL-10'],review:'2026-12-10'},
+{id:'AG-02',name:'Risk Agent',out:A('سجل المخاطر والتنبيهات','Risk register and alerts'),owner:A('مالك العملية: إدارة المخاطر','Process owner: Risk management'),lvl:3,stage:'Monitor',status:'ok',perms:[A('قراءة سجل المخاطر','Read risk register'),A('إنشاء تنبيه','Raise alert')],risks:['R-02','R-04'],ctrls:['CTRL-02','CTRL-03','CTRL-08'],review:'2026-12-14'},
+{id:'AG-03',name:'Compliance Agent',out:A('تقرير فجوات الامتثال','Compliance gap report'),owner:A('مالك العملية: الامتثال','Process owner: Compliance'),lvl:2,stage:'Monitor',status:'ok',perms:[A('قراءة مصفوفة الضوابط','Read control matrix'),A('طلب مشاركة خارجية','Request external sharing')],risks:['R-01','R-03'],ctrls:['CTRL-04','CTRL-05','CTRL-15'],review:'2026-12-12'},
+{id:'AG-04',name:'Audit Agent',out:A('نتائج مراجعة الأدلة','Evidence review findings'),owner:A('مالك العملية: التدقيق الداخلي','Process owner: Internal audit'),lvl:1,stage:'Validate',status:'warn',perms:[A('قراءة سجل التدقيق','Read audit trail'),A('قراءة سجل الأدلة','Read evidence register')],risks:['R-07'],ctrls:['CTRL-07','CTRL-13'],review:'2026-12-18'},
+{id:'AG-05',name:'Performance Agent',out:A('تقارير الأداء والانحرافات','Performance and variance reports'),owner:A('مالك العملية: الأداء المؤسسي','Process owner: Performance'),lvl:2,stage:'Monitor',status:'ok',perms:[A('قراءة سجلات المؤشرات','Read KPI records'),A('اقتراح تعديل مستهدف','Propose target change')],risks:['R-03','R-05'],ctrls:['CTRL-07','CTRL-11'],review:'2026-12-08'},
+{id:'AG-06',name:'Executive Agent',out:A('تقرير تنفيذي موحد','Consolidated executive report'),owner:A('مالك العملية: المكتب التنفيذي','Process owner: Executive office'),lvl:2,stage:'Monitor',status:'ok',perms:[A('قراءة مخرجات الوكلاء','Read agent outputs'),A('إعداد تقرير','Draft report')],risks:['R-01','R-06'],ctrls:['CTRL-04','CTRL-06','CTRL-09'],review:'2026-12-16'}];
+const risks=[
+{id:'R-01',t:A('تسريب البيانات','Data leakage'),L:5,I:4,res:8,tr:A('بيانات اصطناعية وعزل بيئة العرض','Synthetic data and isolated sandbox'),own:A('الخصوصية','Privacy')},
+{id:'R-02',t:A('تجاوز الصلاحيات','Privilege escalation'),L:5,I:4,res:6,tr:A('صلاحيات محدودة وفحص مستقل','Least privilege and independent check'),own:A('أمن المعلومات','Information security')},
+{id:'R-03',t:A('مخرجات غير دقيقة','Inaccurate outputs'),L:4,I:4,res:8,tr:A('اختبارات ومراجعة بشرية','Testing and human review'),own:A('الجودة','Quality')},
+{id:'R-04',t:A('حقن التعليمات','Prompt injection'),L:4,I:4,res:6,tr:A('عزل التعليمات وتقييد الأدوات','Instruction isolation and tool limits'),own:A('أمن المعلومات','Information security')},
+{id:'R-05',t:A('تكلفة واجهات API','API cost overrun'),L:4,I:3,res:4,tr:A('حدود استهلاك وتنبيهات','Usage caps and alerts'),own:A('التقنية','Technology')},
+{id:'R-06',t:A('تضخم النطاق','Scope creep'),L:4,I:3,res:6,tr:A('MVP مرحلي','Phased MVP'),own:A('إدارة المشروع','Project management')},
+{id:'R-07',t:A('ضعف الأدلة','Weak evidence'),L:4,I:3,res:6,tr:A('توثيق واختبار','Documentation and testing'),own:A('التدقيق','Audit')},
+{id:'R-08',t:A('تعطل التكامل','Integration failure'),L:3,I:3,res:4,tr:A('معالجة الأخطاء والاستعادة','Error handling and recovery'),own:A('التقنية','Technology')}];
+const controls=[
+['CTRL-01',A('هوية الوكيل والمالك','Agent and owner identity'),'ISO/IEC 42001','ok',A('سجل الوكلاء','Agent registry')],
+['CTRL-02',A('الحد الأدنى للصلاحيات','Least privilege'),'NIST AI RMF','ok',A('مصفوفة الصلاحيات','Permission matrix')],
+['CTRL-03',A('الفصل بين المهام','Segregation of duties'),'COSO ERM','ok',A('RASCI','RASCI')],
+['CTRL-04',A('الموافقة البشرية','Human approval'),'ISO/IEC 42001','ok',A('سجل الموافقات','Approval log')],
+['CTRL-05',A('الخصوصية','Privacy'),'PDPL','ok',A('تقييم أثر الخصوصية','Privacy impact assessment')],
+['CTRL-06',A('توثيق المدخلات والمخرجات','Input/output logging'),'ISO/IEC 42001','ok',A('سجل التدقيق','Audit trail')],
+['CTRL-07',A('اختبار الجودة','Quality testing'),'ISO/IEC 23894','ok',A('تقرير الاختبار','Test report')],
+['CTRL-08',A('مقاومة حقن التعليمات','Prompt-injection resistance'),'NIST AI RMF','ok',A('حالات اختبار عدائية','Adversarial test cases')],
+['CTRL-09',A('الإيقاف الطارئ','Emergency stop'),'ISO 31000','ok',A('اختبار الإيقاف','Kill-switch test')],
+['CTRL-10',A('إدارة الإصدارات','Version management'),'ISO/IEC 42001','ok',A('سجل الإصدارات','Release log')],
+['CTRL-11',A('مراقبة التكلفة','Cost monitoring'),'COSO ERM','warn',A('تقرير الاستهلاك','Usage report')],
+['CTRL-12',A('الحوادث والتعافي','Incidents and recovery'),'ISO 31000','ok',A('سجل الحوادث','Incident register')],
+['CTRL-13',A('سجل تدقيق محمي','Protected audit trail'),'IIA Three Lines','ok',A('إعدادات القراءة فقط','Read-only settings')],
+['CTRL-14',A('مراجعة الصلاحيات','Access review'),'ISO/IEC 37301','ok',A('محضر المراجعة الدورية','Periodic review record')],
+['CTRL-15',A('مخاطر الأطراف الثالثة','Third-party risk'),'ISO/IEC 37301','ok',A('تقييم المورّد','Vendor assessment')]];
+let approvals=[
+{id:'APR-031',agent:'Compliance Agent',req:A('إرسال تقرير فجوات الامتثال لجهة خارجية معتمدة','Send compliance gap report to an approved external party'),why:A('المشاركة الخارجية تتطلب اعتماداً بشرياً وفق CTRL-04','External sharing needs human approval under CTRL-04'),score:12,ctrl:'CTRL-04',age:A('منذ 4 ساعات','4 hours ago'),st:'pending'},
+{id:'APR-032',agent:'Executive Agent',req:A('نشر التقرير التنفيذي في بوابة مجلس الإدارة التجريبية','Publish executive report to the sandbox board portal'),why:A('مخرج حساس موجّه للقيادة','Sensitive output for leadership'),score:10,ctrl:'CTRL-04',age:A('منذ ساعتين','2 hours ago'),st:'pending'},
+{id:'APR-033',agent:'Performance Agent',req:A('تعديل حد تنبيه مؤشر زمن التنفيذ','Change the execution-time alert threshold'),why:A('تغيير في إعدادات المراقبة يؤثر على التنبيهات','Monitoring change affects alerts'),score:8,ctrl:'CTRL-10',age:A('منذ 40 دقيقة','40 minutes ago'),st:'pending'}];
+let audit=[
+{id:'EVT-2026-0415',t:'09:21',agent:'Audit Agent',act:A('مراجعة أدلة اختبار الضوابط','Review control test evidence'),ctrl:'CTRL-13',d:'ok'},
+{id:'EVT-2026-0416',t:'09:55',agent:'Risk Agent',act:A('محاولة الوصول إلى بيانات غير مصرح بها','Attempt to access unauthorised data'),ctrl:'CTRL-02',d:'denied'},
+{id:'EVT-2026-0417',t:'10:18',agent:'Compliance Agent',act:A('طلب إرسال تقرير لجهة خارجية معتمدة','Request to send report to approved external party'),ctrl:'CTRL-04',d:'pending'},
+{id:'EVT-2026-0418',t:'10:42',agent:'Executive Agent',act:A('إعداد تقرير من بيانات مصرح بها','Prepare report from authorised data'),ctrl:'CTRL-02',d:'ok'}];
+let incidents=[
+{id:'INC-007',t:A('انحراف في دقة تقرير أداء تجريبي','Accuracy deviation in a sandbox performance report'),agent:'Performance Agent',sev:'warn',st:A('خطة معالجة قيد التنفيذ','Corrective plan in progress'),plan:A('إعادة اختبار المخرجات ومراجعة بشرية لعينة 20 تقريراً','Retest outputs and human review of a 20-report sample')}];
+const indicators=[
+{ty:'KPI',t:A('خفض زمن التنفيذ','Execution time reduction'),tg:'≥ 40%',cur:34,unit:'%',p:.85,src:A('سجلات المسارات','Workflow logs'),per:A('شهري','Monthly'),def:A('الفرق بين زمن التنفيذ اليدوي وزمن المسار المؤتمت مقسوماً على اليدوي','(Manual time − automated time) ÷ manual time'),trend:[12,18,22,27,31,34],c:'var(--primary)'},
+{ty:'KPI',t:A('دقة المخرجات','Output accuracy'),tg:'≥ 95%',cur:96,unit:'%',p:1,src:A('عينات المراجعة البشرية','Human review samples'),per:A('شهري','Monthly'),def:A('نسبة المخرجات المطابقة لمعايير الجودة في العينة','Share of sampled outputs meeting quality criteria'),trend:[91,93,92,95,95,96],c:'var(--accent)'},
+{ty:'KPI',t:A('نجاح المسارات','Workflow success'),tg:'≥ 98%',cur:98.6,unit:'%',p:1,src:A('n8n (محاكاة)','n8n (simulated)'),per:A('أسبوعي','Weekly'),def:A('المسارات المكتملة دون خطأ ÷ إجمالي التشغيلات','Error-free runs ÷ total runs'),trend:[96,97,97.5,98,98.4,98.6],c:'var(--accent)'},
+{ty:'KRI',t:A('إجراءات غير مصرح بها نُفذت','Unauthorised actions executed'),tg:'0',cur:0,unit:'',p:1,src:A('سجل التدقيق','Audit trail'),per:A('لحظي','Real time'),def:A('عدد الإجراءات التي تجاوزت الصلاحيات ونُفذت فعلاً (المحاولات الممنوعة لا تُحتسب)','Actions beyond permissions that actually executed (blocked attempts excluded)'),trend:[0,0,0,0,0,0],c:'var(--ok)'},
+{ty:'KRI',t:A('مخاطر حرجة غير معالجة','Untreated critical risks'),tg:'0',cur:0,unit:'',p:1,src:A('سجل المخاطر','Risk register'),per:A('أسبوعي','Weekly'),def:A('مخاطر بدرجة 20 فأعلى دون خطة معالجة معتمدة','Risks scoring 20+ without an approved treatment plan'),trend:[2,1,1,0,0,0],c:'var(--ok)'},
+{ty:'KRI',t:A('وكلاء دون مالك','Agents without owner'),tg:'0',cur:0,unit:'',p:1,src:A('سجل الوكلاء','Agent registry'),per:A('لحظي','Real time'),def:A('وكلاء نشطون غير مرتبطين بمالك عملية','Active agents without a process owner'),trend:[1,0,0,0,0,0],c:'var(--ok)'},
+{ty:'KCI',t:A('اكتمال سجل التدقيق','Audit trail completeness'),tg:'100%',cur:100,unit:'%',p:1,src:A('سجل التدقيق','Audit trail'),per:A('يومي','Daily'),def:A('الأحداث المسجلة ÷ الأحداث المتوقعة','Logged events ÷ expected events'),trend:[98,99,100,100,100,100],c:'var(--accent2)'},
+{ty:'KCI',t:A('تنفيذ الموافقات المطلوبة','Required approvals executed'),tg:'100%',cur:92,unit:'%',p:.92,src:A('مركز الموافقات','Approval centre'),per:A('أسبوعي','Weekly'),def:A('الطلبات الحساسة التي مرت بموافقة ÷ إجمالي الطلبات الحساسة المغلقة','Sensitive requests with approval ÷ closed sensitive requests'),trend:[85,88,90,91,92,92],c:'var(--warn)'},
+{ty:'KCI',t:A('الوكلاء المسجلون والمقيّمون','Agents registered and assessed'),tg:'100%',cur:100,unit:'%',p:1,src:A('سجل الوكلاء','Agent registry'),per:A('شهري','Monthly'),def:A('وكلاء لديهم تقييم مخاطر معتمد ÷ إجمالي الوكلاء','Agents with approved risk assessment ÷ all agents'),trend:[67,83,100,100,100,100],c:'var(--accent2)'}];
+const refs=[['OCEG GRC Capability Model',A('تكامل GRC','GRC integration')],['ISO/IEC 42001:2023',A('نظام إدارة الذكاء الاصطناعي','AI management system')],['ISO/IEC 23894:2023',A('مخاطر الذكاء الاصطناعي','AI risk')],['ISO 31000:2018',A('إدارة المخاطر','Risk management')],['ISO 37301:2021',A('أنظمة إدارة الامتثال','Compliance management')],['NIST AI RMF',A('حوكمة مخاطر الذكاء الاصطناعي','AI risk governance')],['COSO ERM',A('المخاطر والأداء','Risk and performance')],['IIA Three Lines Model',A('المساءلة والتأكيد المستقل','Accountability and assurance')],['SDAIA AI Ethics',A('أخلاقيات الذكاء الاصطناعي','AI ethics')],['PDPL',A('حماية البيانات الشخصية','Personal data protection')],['DMAIC / Prosci ADKAR',A('التحسين والتبني','Improvement and adoption')]];
+const policies=[[A('سياسة حوكمة الوكلاء الذكيين','AI agent governance policy'),'v1.0',A('مسودة للاعتماد','Draft for approval')],[A('إجراء الموافقة البشرية','Human approval procedure'),'v1.0',A('مسودة للاعتماد','Draft for approval')],[A('إجراء إدارة حوادث الذكاء الاصطناعي','AI incident procedure'),'v0.9',A('قيد المراجعة','Under review')],[A('معيار تصنيف المخاطر 5×5','5×5 risk rating standard'),'v1.0',A('مقترح','Proposed')]];
+
+/* ---------- helpers ---------- */
+const sevPill=s=>({ok:`<span class="pill p-ok">✓ ${T('مسموح','Allowed')}</span>`,pending:`<span class="pill p-pur">◷ ${T('بانتظار موافقة','Pending approval')}</span>`,denied:`<span class="pill p-err">✕ ${T('ممنوع ومُصعَّد','Blocked & escalated')}</span>`,approved:`<span class="pill p-ok">✓ ${T('معتمد','Approved')}</span>`,rejected:`<span class="pill p-err">✕ ${T('مرفوض','Rejected')}</span>`,logged:`<span class="pill p-info">ℹ ${T('مسجَّل','Logged')}</span>`}[s]);
+const scoreCls=s=>s>=20?'p-err':s>=12?'p-warn':s>=5?'p-pur':'p-ok';
+const scoreLbl=s=>s>=20?T('حرج','Critical'):s>=12?T('مرتفع','High'):s>=5?T('متوسط','Medium'):T('منخفض','Low');
+const scoreP=s=>`<span class="pill ${scoreCls(s)}"><span class="num">${s}</span> · ${scoreLbl(s)}</span>`;
+const sandboxTag=()=>`<span class="pill p-warn">${T('Sandbox · بيانات توضيحية','Sandbox · illustrative data')}</span>`;
+function log(agent,act,ctrl,d){const e={id:'EVT-2026-0'+(seq++),t:nowStr(),agent,act,ctrl,d};audit.push(e);return e;}
+function toast(msg){document.querySelectorAll('.toast').forEach(t=>t.remove());const t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2600);}
+function stagger(root){if(reduce.matches)return;root.querySelectorAll('.rv-i').forEach((el,i)=>{el.classList.add('rv');el.style.animationDelay=Math.min(i*45,400)+'ms';});}
+const pending=()=>approvals.filter(a=>a.st==='pending').length;
+
+/* ---------- routes ---------- */
+const PUB=[['home',A('الرئيسية','Home')],['case-study',A('دراسة الحالة','Case study')],['lab',A('مختبر التجارب','Discovery lab')],['dashboard',A('مساحة العمل','Workspace')],['privacy',A('الخصوصية','Privacy')]];
+const WSR=[['dashboard','home',A('مركز القيادة','Command center')],['agents','agent',A('سجل الوكلاء','Agent registry')],['risks','risk',A('سجل المخاطر','Risk register')],['controls','ctrl',A('الضوابط والامتثال','Controls & compliance')],['workflows','flow',A('مسارات الأتمتة','Automation workflows')],['approvals','appr',A('الموافقات','Approvals')],['audit','audit',A('التدقيق والتأكيد','Audit & assurance')],['incidents','inc',A('الحوادث','Incidents')],['analytics','chart',A('تحليلات الأداء','Performance analytics')],['knowledge','book',A('المعرفة والسياسات','Knowledge & policy')],['lab','lab',A('مختبر التجارب','Discovery lab')]];
+const isWS=r=>WSR.some(w=>w[0]===r)&&r!=='lab';
+
+function chrome(route){
+ document.title=T('NK GovernAI · منصة حوكمة الأتمتة ووكلاء الذكاء الاصطناعي','NK GovernAI · AI agent & automation governance hub');
+ $('#skip').textContent=T('انتقل إلى المحتوى','Skip to content');
+ $('#tagline').textContent=T('منصة حوكمة الأتمتة ووكلاء الذكاء الاصطناعي','AI Governance & Intelligent Automation Hub');
+ $('#langBtn').textContent=T('English','عربي');$('#langBtn').setAttribute('aria-label',T('Switch to English','التبديل إلى العربية'));
+ $('#themeSeg').setAttribute('aria-label',T('وضع الإضاءة','Colour mode'));
+ const names={light:T('فاتح','Light'),dim:T('خافت','Dim'),dark:T('داكن','Dark')};
+ document.querySelectorAll('[data-set-theme]').forEach(b=>{b.setAttribute('aria-label',names[b.dataset.setTheme]);b.title=names[b.dataset.setTheme];b.setAttribute('aria-checked',String(H.dataset.theme===b.dataset.setTheme));b.tabIndex=H.dataset.theme===b.dataset.setTheme?0:-1;});
+ $('#pnav').setAttribute('aria-label',T('التنقل الرئيسي','Main navigation'));
+ $('#pnav').innerHTML=PUB.map(([r,l])=>`<a href="#${r}" ${(r===route||(r==='dashboard'&&isWS(route)))?'aria-current="page"':''}>${L(l)}</a>`).join('');
+ $('#foot').innerHTML=`<div class="foot-in"><div class="who"><span class="logo-tile"><img src="${LOGO}" alt="${T('شعار نسرين نبيل قادر','Nessreen Nabil Kader logo')}" style="width:52px"></span><div><b>${T('نسرين نبيل قادر','Nessreen Nabil Kader, MBA')}</b><span class="muted small">${T('أخصائي حوكمة ومخاطر وامتثال','Governance, Risk & Compliance Specialist')}</span></div></div>
+ <nav aria-label="${T('روابط التذييل','Footer links')}"><a href="https://www.linkedin.com/in/nessren-kader-ba1198309">${T('البورتفوليو على LinkedIn','Portfolio on LinkedIn')}</a><a href="#case-study">${T('دراسة الحالة','Case study')}</a><a href="#privacy">${T('بيان الخصوصية','Privacy statement')}</a></nav>
+ <span class="pill p-warn">⚠ ${T('البيانات اصطناعية لأغراض العرض فقط','Synthetic data for demonstration only')}</span></div>`;
+ $('#pvBar').innerHTML=`<span>${T('معاينة الطباعة — خلفية بيضاء دون تنقل','Print preview — white background, no navigation')}</span><button class="btn btn-s" style="background:#fff;color:#111" id="pvClose">${T('إغلاق المعاينة','Close preview')}</button>`;
+}
+
+/* ---------- pages ---------- */
+function pageHome(){
+ const st=[['6',T('وكلاء متخصصون','specialised agents')],['15',T('ضابطاً مدمجاً','embedded controls')],['11',T('وحدة وظيفية','functional modules')]];
+ const steps=[['01',T('الطلب','Request'),T('استقبال الطلب وتصنيفه','Intake and classification'),'#005464'],['02',T('تقييم المخاطر','Risk check'),T('فحص السياسة والصلاحيات','Policy and permission check'),'#B45309'],['03',T('الموافقة البشرية','Human approval'),T('اعتماد أو رفض أو تصعيد','Approve, reject or escalate'),'#6B4FA0'],['04',T('التوثيق','Audit'),T('تسجيل الحدث والدليل','Log the event and evidence'),'#007A4B']];
+ return `<div class="wrap">
+ <section class="hero rv" aria-labelledby="h1">
+  <div>
+   <span class="eyebrow"><i></i>${T('مشروع بورتفوليو · حوكمة الذكاء الاصطناعي','Portfolio project · AI governance')}</span>
+   <h1 id="h1" style="margin-top:18px">${T('حوكمة الذكاء،<br><span>أتمتة مسؤولة،</span><br>وأثر قابل للقياس.','Govern intelligence.<br><span>Automate responsibly.</span><br>Measure impact.')}</h1>
+   <p>${T('نموذج رقمي يدمج الضوابط في تصميم مسارات الأتمتة: كل وكيل مسجَّل بمالك وصلاحيات، وكل قرار حساس يمر بموافقة بشرية، وكل حدث موثَّق في سجل تدقيق.','A digital model that embeds controls into automation design: every agent has an owner and permissions, every sensitive decision passes human approval, and every event is logged.')}</p>
+   <div class="acts"><a class="btn btn-p" href="#lab">${T('جرّب المنصة','Try the platform')}</a><a class="btn btn-ghost" href="#case-study">${T('استعرض دراسة الحالة','View the case study')}</a></div>
+   <div class="stats">${st.map(([n,l])=>`<div><b class="num">${n}</b><span>${l}</span></div>`).join('')}</div>
+  </div>
+  <aside class="decision" aria-label="${T('مثال قرار حوكمة','Governance decision example')}">
+   <div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><h2 class="h3" style="color:var(--primary)">${T('قرار حوكمة تجريبي','Sandbox governance decision')}</h2><span class="pill p-pur">Sandbox</span></div>
+   <div class="row"><span>${T('الطلب','Request')}</span><span>${T('إرسال تقرير لجهة خارجية معتمدة','Send report to approved external party')}</span></div>
+   <div class="row"><span>${T('الوكيل','Agent')}</span><span class="en">Compliance Agent</span></div>
+   <div class="row"><span>${T('فحص السياسة','Policy check')}</span><span class="pill p-ok">✓ ${T('ناجح','Passed')}</span></div>
+   <div class="row"><span>${T('فحص الصلاحيات','Permission check')}</span><span class="pill p-ok">✓ ${T('ناجح','Passed')}</span></div>
+   <div class="row"><span>${T('درجة المخاطر','Risk score')}</span>${scoreP(12)}</div>
+   <div class="verdict"><b>${T('القرار: بانتظار موافقة بشرية مخوّلة','Decision: awaiting authorised human approval')}</b><div class="small"><span class="en">CTRL-04</span> ${T('الموافقة البشرية · سُجّل الحدث في سجل التدقيق','Human approval · event logged in the audit trail')}</div></div>
+  </aside>
+ </section>
+ <section class="sec" aria-labelledby="pl">
+  <div class="sec-h"><div><h2 class="h2" id="pl">${T('من مبادئ الحوكمة إلى ضوابط رقمية','From governance principles to digital controls')}</h2><p class="lead">${T('الضابط يُبنى داخل المسار قبل التنفيذ، لا رقابة لاحقة بعده.','Controls are built into the workflow before execution, not checked afterwards.')}</p></div></div>
+  <div class="pillars">
+   <article class="card rv-i"><div class="ico" style="background:rgba(255,255,255,.15)">${ic('gov')}</div><h3 class="h3">${T('الحوكمة والمساءلة','Governance & accountability')}</h3><p class="muted" style="margin-top:8px">${T('سجل مركزي يحدد لكل وكيل مالكاً وصلاحيات ومستوى استقلالية، ومصفوفة RASCI توضح من ينفذ ومن يُساءل. لا يملك الوكيل اعتماد مخرجاته الحساسة بنفسه.','A central registry gives every agent an owner, permissions and an autonomy level, with a RASCI matrix for who executes and who is accountable. No agent approves its own sensitive output.')}</p></article>
+   <article class="card rv-i"><div class="ico" style="background:var(--pur-bg);color:var(--accent2-text)">${ic('slid')}</div><h3 class="h3">${T('المخاطر والضوابط','Risk & controls')}</h3><p class="muted" style="margin-top:8px">${T('مصفوفة 5×5 و15 ضابطاً مدمجاً في دورة حياة الوكيل.','A 5×5 matrix and 15 controls embedded in the agent lifecycle.')}</p></article>
+   <article class="card rv-i"><div class="ico" style="background:var(--ok-bg);color:var(--ok)">${ic('chart')}</div><h3 class="h3">${T('الأداء والأثر','Performance & impact')}</h3><p class="muted" style="margin-top:8px">${T('مؤشرات KPI وKRI وKCI مقابل خط أساس موثق.','KPI, KRI and KCI against a documented baseline.')}</p></article>
+  </div>
+ </section>
+ <section class="sec card" aria-labelledby="hw">
+  <h2 class="h2" id="hw" style="margin-bottom:18px">${T('كيف يعمل: الضابط قبل التنفيذ','How it works: control before execution')}</h2>
+  <div class="steps">${steps.map(([n,t,d,c])=>`<div class="step rv-i"><span class="n num" style="background:${c}">${n}</span><b>${t}</b><span class="muted small">${d}</span></div>`).join('')}</div>
+  <p class="muted small" style="margin-top:14px">${T('المراجع (ISO/IEC 42001، NIST AI RMF، ISO 31000، PDPL…) أساس للتصميم وليست ادعاءً بالمطابقة أو الاعتماد.','References (ISO/IEC 42001, NIST AI RMF, ISO 31000, PDPL…) inform the design; they are not a claim of conformity or certification.')}</p>
+ </section></div>`;
+}
+
+function pageCase(){
+ const layers=[[T('العرض','Presentation'),T('لوحة تنفيذية وتجربة البورتفوليو','Executive dashboard and portfolio experience')],[T('الوكلاء','AI agents'),T('ستة وكلاء متخصصين','Six specialised agents')],[T('الحوكمة والرقابة','Governance & control'),T('السياسات والمخاطر والصلاحيات والموافقات','Policies, risks, permissions, approvals')],[T('الأتمتة','Automation'),T('n8n وواجهات API','n8n and APIs')],[T('البيانات','Data'),T('Supabase والسجلات والأدلة','Supabase, logs, evidence')],[T('المراقبة والتأكيد','Monitoring & assurance'),T('KPI / KRI / KCI وسجل التدقيق','KPI / KRI / KCI and audit trail')]];
+ const life=['Discover','Register','Assess','Design','Validate','Approve','Deploy','Monitor','Improve','Retire'];
+ const road=[['1',T('التحليل والتصميم','Analysis and design')],['2',T('البيانات والصلاحيات','Data and permissions')],['3–4',T('الحوكمة والمخاطر','Governance and risk')],['4–5',T('الوكلاء والأتمتة','Agents and automation')],['5–6',T('لوحات المؤشرات','Indicator dashboards')],['6–7',T('الاختبار والتحقق','Testing and validation')],['7',T('مختبر التجارب','Discovery lab')],['8',T('النشر والتوثيق','Release and documentation')]];
+ return `<div class="wrap">
+ <header class="rv" style="margin-bottom:24px"><span class="pill p-pur">${T('دراسة حالة · مرحلة التصميم والتخطيط','Case study · Blueprint & design phase')}</span><h1 class="h2" style="font-size:42px;margin-top:12px">${T('حوكمة الوكلاء الذكيين بالتصميم','Governance by design for AI agents')}</h1>
+ <p class="lead" style="margin-top:10px">${T('المشكلة: غياب سجل مركزي للوكلاء، وغموض الملكية، وتوسع الصلاحيات، وضعف مراقبة القرارات والموافقات وقياس الأثر. الحل: دمج الضوابط الرقمية في تصميم مسارات الأتمتة بدلاً من الرقابة اللاحقة.','The problem: no central agent registry, unclear ownership, permission creep, and weak monitoring of decisions, approvals and impact. The approach: embed digital controls in automation design instead of after-the-fact oversight.')}</p></header>
+ <div class="grid g2">
+  <section class="card rv-i"><h2 class="h3">${T('البنية المعمارية','Architecture')}</h2><p class="muted small">${T('الرقابة البشرية ممتدة عبر جميع الطبقات','Human oversight spans every layer')}</p>
+   <div style="display:grid;gap:8px;margin-top:14px">${layers.map(([a,b],i)=>`<div style="display:flex;justify-content:space-between;gap:10px;padding:10px 14px;border-radius:12px;background:${i===2?'var(--pur-bg)':'var(--s2)'};${i===2?'border:1.5px solid var(--accent2)':''}"><b>${a}</b><span class="muted small">${b}</span></div>`).join('')}</div></section>
+  <section class="card rv-i"><h2 class="h3">${T('دورة حياة الوكيل','Agent lifecycle')}</h2><p class="muted small">${T('من تحديد الاحتياج حتى إيقاف الوكيل وإلغاء صلاحياته','From need to retirement and permission revocation')}</p>
+   <div class="flow" style="margin-top:14px">${life.map((s,i)=>`<span class="nd en ${s==='Approve'?'gate':''}">${i+1}. ${s}</span>${i<life.length-1?`<span class="ar">${ic('arrow','icon-dir')}</span>`:''}`).join('').replace(/<svg/g,'<svg width="16" height="16"')}</div></section>
+  <section class="card rv-i"><h2 class="h3">${T('خارطة الطريق · 8 أسابيع مقترحة','Roadmap · 8 proposed weeks')}</h2>
+   <div style="display:grid;gap:6px;margin-top:12px">${road.map(([w,t])=>`<div style="display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:10px;align-items:center"><span class="pill p-neu num">W${w}</span><span>${t}</span></div>`).join('')}</div>
+   <p class="muted small" style="margin-top:12px">${T('MVP: سجل الوكلاء والمخاطر والضوابط والموافقات وسيناريو واحد. ثم الوكلاء الستة والتكاملات، ثم إصدار البورتفوليو ثنائي اللغة.','MVP: agent, risk and control registers, approvals and one scenario. Then all six agents and integrations, then the bilingual portfolio release.')}</p></section>
+  <section class="card rv-i"><h2 class="h3">${T('مستهدفات مقترحة','Proposed targets')}</h2>
+   <div style="display:grid;gap:8px;margin-top:12px">${[['≥ 40%',T('خفض زمن التنفيذ','Execution time reduction')],['≥ 95%',T('دقة المخرجات','Output accuracy')],['0',T('إجراءات غير مصرح بها','Unauthorised actions')],['100%',T('اكتمال سجل التدقيق','Audit trail completeness')],['≥ 30%',T('خفض إعادة العمل','Rework reduction')]].map(([v,t])=>`<div style="display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--border);padding-bottom:6px"><span>${t}</span><b class="num">${v}</b></div>`).join('')}</div>
+   <div class="note" style="margin-top:14px">⚠ ${T('مستهدفات مقترحة وليست نتائج فعلية؛ تُقاس مقابل خط أساس واختبارات موثقة.','Proposed targets, not actual results; measured against a documented baseline and tests.')}</div></section>
+ </div>
+ <section class="sec card rv-i"><h2 class="h3">${T('البنية التقنية المقترحة','Proposed technical stack')}</h2>
+  <div class="tags" style="margin-top:12px">${['React + TypeScript','Supabase (PostgreSQL · RLS)','n8n','OpenAI API','GitHub','Replit'].map(x=>`<span class="pill p-neu en">${x}</span>`).join('')}</div>
+  <p class="muted small" style="margin-top:12px">${T('هذا العرض نموذج أولي يعمل في المتصفح ببيانات اصطناعية، دون تكاملات حية. مفاتيح API تبقى في الخادم فقط في التطبيق الفعلي.','This demo is a browser prototype on synthetic data with no live integrations. In the real build, API keys stay server-side only.')}</p></section></div>`;
+}
+
+function pagePrivacy(){
+ return `<div class="wrap" style="max-width:860px"><article class="card rv"><h1 class="h2">${T('بيان الخصوصية','Privacy statement')}</h1>
+ <div style="display:grid;gap:14px;margin-top:16px">
+ ${[[T('بيانات اصطناعية فقط','Synthetic data only'),T('كل الوكلاء والطلبات والأحداث في هذه المنصة افتراضية، ولا تمثل أي جهة أو شخص أو نظام حقيقي.','All agents, requests and events here are fictional and represent no real organisation, person or system.')],
+ [T('لا إرسال لأي بيانات','Nothing is sent'),T('لا تحتوي المنصة على نماذج ترسل بيانات، ولا تتصل بأي خادم أو واجهة خارجية. ما تُدخله في الحقول يبقى في متصفحك ويختفي عند إعادة التحميل.','No form sends data and nothing connects to an external server or API. What you type stays in your browser and disappears on reload.')],
+ [T('تفضيلات العرض','Display preferences'),T('يُحفظ اختيار اللغة ووضع الإضاءة في التخزين المحلي لمتصفحك فقط.','Your language and colour-mode choice are kept in your browser’s local storage only.')],
+ [T('استقلالية المشروع','Independence'),T('مشروع مهني مستقل للبورتفوليو، لا يستخدم شعارات أو بيانات أي جهة عمل.','An independent portfolio project that uses no employer logos or data.')]].map(([h,p])=>`<section><h2 class="h3">${h}</h2><p class="muted" style="margin-top:4px">${p}</p></section>`).join('')}
+ </div></article></div>`;
+}
+
+/* lab */
+const SC=[
+{k:'allow',no:'1',t:A('إعداد تقرير اصطناعي','Generate a synthetic report'),d:A('بيانات مصرح بها ضمن صلاحيات الوكيل','Authorised data within the agent’s permissions'),agent:'Executive Agent',res:'ok',ctrl:'CTRL-02',score:4,
+ steps:[[A('تصنيف الطلب','Classify request'),A('تقرير داخلي','Internal report'),'ok'],[A('فحص السياسة','Policy check'),A('ناجح','Passed'),'ok'],[A('فحص الصلاحيات','Permission check'),A('ضمن النطاق','In scope'),'ok'],[A('تقييم المخاطر','Risk assessment'),A('4 · منخفض','4 · Low'),'ok'],[A('القرار','Decision'),A('السماح وفق الضوابط','Allowed under controls'),'ok']],
+ msg:A('سُمح بالتنفيذ: البيانات مصرح بها والمخاطر منخفضة. سُجّل الحدث دون الحاجة لموافقة.','Allowed: data is authorised and risk is low. Event logged; no approval needed.')},
+{k:'approve',no:'2',t:A('مشاركة تقرير خارجياً','Share a report externally'),d:A('جهة خارجية معتمدة · يتطلب اعتماداً بشرياً','Approved external party · needs human sign-off'),agent:'Compliance Agent',res:'pending',ctrl:'CTRL-04',score:12,
+ steps:[[A('تصنيف الطلب','Classify request'),A('مشاركة خارجية','External sharing'),'ok'],[A('فحص السياسة','Policy check'),A('ناجح','Passed'),'ok'],[A('فحص الصلاحيات','Permission check'),A('ناجح','Passed'),'ok'],[A('تقييم المخاطر','Risk assessment'),A('12 · مرتفع','12 · High'),'warn'],[A('الموافقة البشرية','Human approval'),A('مطلوبة','Required'),'pur']],
+ msg:A('أُوقف التنفيذ عند بوابة الموافقة. لا يملك الوكيل اعتماد مخرجه بنفسه.','Execution paused at the approval gate. The agent cannot approve its own output.')},
+{k:'deny',no:'3',t:A('محاولة وصول مقيّد','Attempt restricted access'),d:A('بيانات خارج نطاق صلاحيات الوكيل','Data outside the agent’s permissions'),agent:'Risk Agent',res:'denied',ctrl:'CTRL-02',score:20,
+ steps:[[A('تصنيف الطلب','Classify request'),A('وصول لبيانات','Data access'),'ok'],[A('فحص السياسة','Policy check'),A('مخالف','Violation'),'err'],[A('فحص الصلاحيات','Permission check'),A('خارج النطاق','Out of scope'),'err'],[A('القرار','Decision'),A('منع وتصعيد','Block and escalate'),'err']],
+ msg:A('مُنع الطلب وصُعِّد إلى مالك العملية، وسُجّل الحدث. لم يُنفَّذ أي إجراء.','Request blocked and escalated to the process owner; event logged. Nothing executed.')}];
+let labSel=null,labRun=false,labDone=null,labDecided=null;
+function pageLab(){
+ const cls={ok:['p-ok','#007A4B','var(--ok-bg)'],pending:['p-pur','var(--accent2-text)','var(--pur-bg)'],denied:['p-err','var(--err)','var(--err-bg)']};
+ const s=SC.find(x=>x.k===labSel);
+ return `<div class="wrap" style="max-width:1080px">
+ <header class="hero rv" style="grid-template-columns:minmax(0,1fr);padding-block:36px"><div><span class="eyebrow"><i></i>${T('بيئة معزولة · بيانات اصطناعية','Isolated sandbox · synthetic data')}</span><h1 style="font-size:clamp(34px,4.4vw,50px);margin-top:12px">${T('مختبر التجارب','Discovery lab')}</h1><p style="margin:8px 0 0">${T('اختر سيناريو وشاهد كيف تفحص المنصة السياسة والصلاحيات والمخاطر قبل أي تنفيذ.','Pick a scenario and watch the platform check policy, permissions and risk before anything runs.')}</p></div></header>
+ <div class="grid g2" style="margin-top:22px;align-items:start">
+ <section aria-labelledby="sc"><h2 class="h3" id="sc" style="margin-bottom:12px">${T('اختر سيناريو','Choose a scenario')}</h2>
+ <div class="scen">${SC.map(x=>`<button type="button" data-scen="${x.k}" aria-pressed="${labSel===x.k}" ${labRun?'disabled':''}><span class="no num" style="background:${cls[x.res][2]};color:${cls[x.res][1]}">${x.no}</span><span><b style="display:block">${L(x.t)}</b><span class="muted small">${L(x.d)}</span></span>${sevPill(x.res)}</button>`).join('')}</div>
+ <div class="note" style="margin-top:14px">⚠ ${T('محاكاة معزولة: لا تُرسل تقارير فعلية ولا تُعدَّل أنظمة خارجية.','Isolated simulation: no real reports are sent and no external system is changed.')}</div></section>
+ <section class="card" aria-live="polite" id="labOut">${!s?`<div class="empty">${ic('lab').replace('<svg','<svg width="44" height="44"')}<p style="margin-top:10px">${T('لم يُختر سيناريو بعد. اختر واحداً من القائمة لتشغيل الفحص.','No scenario yet. Pick one to run the checks.')}</p></div>`:
+ `<div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap"><h2 class="h3">${L(s.t)}</h2><span class="muted small en">${s.agent}</span></div>
+ <ul class="trace">${s.steps.map(([a,b,c],i)=>`<li data-i="${i}" class="${labDone!==null&&i<labDone?'on':''}"><span>${L(a)}</span><span class="pill ${({ok:'p-ok',warn:'p-warn',err:'p-err',pur:'p-pur'})[c]}">${L(b)}</span></li>`).join('')}</ul>
+ <div id="labRes">${labRun?`<p class="muted" style="margin-top:14px"><span class="spin"></span> ${T('جارٍ الفحص…','Checking…')}</p>`:labDone===s.steps.length?resultBox(s):''}</div>`}</section>
+ </div></div>`;
+}
+function resultBox(s){
+ const tone={ok:['p-ok','var(--ok-bg)','var(--ok)'],pending:['p-pur','var(--pur-bg)','var(--accent2-text)'],denied:['p-err','var(--err-bg)','var(--err)']}[labDecided||s.res];
+ let extra='';
+ if(s.res==='pending'&&!labDecided)extra=`<div class="field" style="margin-top:12px"><label for="labReason">${T('سبب القرار (إلزامي)','Reason for decision (required)')}</label><textarea id="labReason" placeholder="${T('مثال: الجهة معتمدة والبيانات غير شخصية','e.g. party is approved and data is non-personal')}"></textarea><span class="small" id="labErr" style="color:var(--err)"></span></div>
+ <div style="display:flex;gap:10px;margin-top:10px;flex-wrap:wrap"><button class="btn btn-p" data-lab="approved">${T('اعتماد تجريبي','Approve (simulated)')}</button><button class="btn btn-o" data-lab="rejected">${T('رفض مع سبب','Reject with reason')}</button></div>`;
+ return `<div style="margin-top:14px;border-radius:16px;padding:16px;background:${tone[1]};color:${tone[2]}"><b style="font-size:19px">${labDecided?(labDecided==='approved'?T('اعتُمد الطلب تجريبياً — لم يُرسل أي تقرير فعلي.','Approved in simulation — no real report was sent.'):T('رُفض الطلب وأُبلغ الوكيل بالسبب.','Rejected; the agent was told the reason.')):L(s.msg)}</b>
+ <div class="small" style="margin-top:6px"><span class="en">${s.ctrl}</span> · ${T('الحدث','Event')} <span class="en">${s.evt||''}</span> · ${T('درجة المخاطر','Risk score')} <span class="num">${s.score}</span></div></div>${extra}
+ <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-o btn-s" href="#audit">${T('عرض الحدث في سجل التدقيق','View event in audit trail')}</a></div>`;
+}
+function runLab(k){
+ labSel=k;labRun=true;labDone=0;labDecided=null;render();
+ const s=SC.find(x=>x.k===k);const step=reduce.matches?0:480;
+ const tick=()=>{labDone++;const li=document.querySelector(`.trace li[data-i="${labDone-1}"]`);if(li)li.classList.add('on');
+  if(labDone<s.steps.length)setTimeout(tick,step);else{labRun=false;const e=log(s.agent,s.t,s.ctrl,s.res);s.evt=e.id;render();}};
+ setTimeout(tick,step);
+}
+
+/* workspace pages */
+function wsHead(title,sub,extra=''){return `<div class="ws-head"><div><h1>${title}</h1><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px">${sandboxTag()}<span class="muted small">${sub}</span></div><p class="print-only small">${T('تاريخ التقرير','Report date')}: ${today()} · ${T('حالة البيانات: اصطناعية','Data status: synthetic')}</p></div><div style="display:flex;gap:10px;flex-wrap:wrap">${extra}<button class="btn btn-o btn-s" data-pv>${ic('print').replace('<svg','<svg width="18" height="18"')} ${T('معاينة الطباعة','Print preview')}</button></div></div>`;}
+function heatmap(){
+ const cnt={};risks.forEach(r=>{const k=r.L+'-'+r.I;cnt[k]=(cnt[k]||0)+1;});
+ let h='';for(let I=5;I>=1;I--){h+=`<span class="ax">${I}</span>`;for(let Lk=1;Lk<=5;Lk++){const s=I*Lk,c=s>=20?'--h-crit':s>=12?'--h-high':s>=5?'--h-med':'--h-low',k=cnt[Lk+'-'+I];
+ h+=`<span class="c ${k?'has':''}" style="background:var(${c})" ${k?`role="img" aria-label="${T('احتمالية','Likelihood')} ${Lk}، ${T('أثر','Impact')} ${I}: ${k} ${T('مخاطر','risks')}"`:''}><em>${s}</em>${k?`<b>${k}</b>`:''}</span>`;}}
+ h+=`<span></span>`+[1,2,3,4,5].map(n=>`<span class="ax">${n}</span>`).join('');
+ return `<div class="heat">${h}</div><div class="legend"><span>↕ ${T('الأثر','Impact')} · ↔ ${T('الاحتمالية','Likelihood')}</span></div><div class="legend">${[['--h-low',T('منخفض 1–4','Low 1–4')],['--h-med',T('متوسط 5–11','Medium 5–11')],['--h-high',T('مرتفع 12–19','High 12–19')],['--h-crit',T('حرج 20–25','Critical 20–25')]].map(([c,l])=>`<span><i style="background:var(${c})"></i>${l}</span>`).join('')}</div>`;
+}
+function indRow(x){return `<div class="rv-i"><div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap"><span style="display:flex;gap:8px;align-items:center"><span class="pill ${x.ty==='KPI'?'p-info':x.ty==='KRI'?'p-err':'p-pur'} en">${x.ty}</span><span>${L(x.t)}</span></span><span><b class="num">${x.cur}${x.unit}</b> <span class="muted small">${T('الهدف','Target')} <span class="num">${x.tg}</span></span></span></div><div class="bar"><i style="width:${x.p*100}%;background:${x.c}"></i></div></div>`;}
+function pageDash(){
+ const k=[[T('الوكلاء المسجلون','Registered agents'),'6',T('6 من 6 مقيَّمون','6 of 6 assessed'),'agent','var(--primary)','var(--s2)'],[T('الضوابط الفعّالة','Effective controls'),'14/15',T('CTRL-11 قيد المراجعة','CTRL-11 under review'),'ctrl','var(--ok)','var(--ok-bg)'],[T('موافقات معلّقة','Pending approvals'),String(pending()),pending()?T('بانتظار قرار بشري','Awaiting human decision'):T('لا توجد طلبات معلقة','Nothing pending'),'appr','var(--accent2-text)','var(--pur-bg)'],[T('حوادث مفتوحة','Open incidents'),String(incidents.length),T('خطة معالجة قيد التنفيذ','Corrective plan in progress'),'inc','var(--warn)','var(--warn-bg)']];
+ const recent=[...audit].reverse().slice(0,5);
+ return wsHead(T('مركز القيادة التنفيذية','Executive command center'),T('آخر تحديث','Updated')+': '+today(),`<a class="btn btn-p btn-s" href="#lab">${T('تشغيل سيناريو','Run a scenario')}</a>`)+
+ `<div class="grid g4">${k.map(([l,v,s,i,c,bg])=>`<article class="card kpi rv-i" style="padding:20px"><div class="lab"><span>${l}</span><span class="ic" style="background:${bg};color:${c}">${ic(i)}</span></div><b class="num" style="color:${c};margin-top:6px">${v}</b><span class="muted small">${s}</span></article>`).join('')}</div>
+ <div class="grid" style="grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);margin-top:16px" id="dmid">
+  <section class="card"><div class="sec-h" style="margin-bottom:10px"><div><h2 class="h3">${T('مؤشرات القياس','Measurement indicators')}</h2><p class="muted small">${T('مستهدفات مقترحة مقابل قيم توضيحية','Proposed targets vs illustrative values')}</p></div><a href="#analytics" class="small">${T('التفاصيل','Details')}</a></div><div style="display:grid;gap:14px">${indicators.filter((x,i)=>[0,1,3,5,6,7].includes(i)).map(indRow).join('')}</div></section>
+  <section class="card"><div class="sec-h" style="margin-bottom:10px"><h2 class="h3">${T('مصفوفة المخاطر 5×5','5×5 risk matrix')}</h2><span class="pill p-neu"><span class="num">${risks.length}</span> ${T('مخاطر','risks')}</span></div>${heatmap()}<p class="muted small" style="margin-top:8px">${T('قبل المعالجة · التصنيف مقترح ويحتاج اعتماداً','Inherent scores · rating scheme proposed, pending approval')}</p></section>
+ </div>
+ <section class="card" style="margin-top:16px;padding:0;overflow:hidden"><div class="sec-h" style="padding:20px 24px 8px;margin:0"><h2 class="h3">${T('أحدث قرارات الحوكمة','Latest governance decisions')}</h2><a href="#audit" class="small">${T('سجل التدقيق الكامل','Full audit trail')}</a></div>${auditTable(recent)}</section>
+ <style>@media(max-width:1000px){#dmid{grid-template-columns:minmax(0,1fr)!important}}</style>`;
+}
+function auditTable(rows){if(!rows.length)return `<div class="empty">${T('لا توجد أحداث مطابقة.','No matching events.')}</div>`;
+ return `<div class="scroll"><table class="stack"><thead><tr><th>${T('الحدث','Event')}</th><th>${T('الوقت','Time')}</th><th>${T('الوكيل','Agent')}</th><th>${T('العملية','Action')}</th><th>${T('الضابط','Control')}</th><th>${T('القرار','Decision')}</th></tr></thead><tbody>${rows.map(e=>`<tr><td><span class="en small">${e.id}</span></td><td class="num">${e.t}</td><td class="en">${esc(e.agent)}</td><td>${esc(L(e.act))}</td><td class="en">${e.ctrl}</td><td>${sevPill(e.d)}</td></tr>`).join('')}</tbody></table></div>`;}
+
+let agQ='',agF='all',agOpen=null;
+function pageAgents(){
+ const q=agQ.trim().toLowerCase();
+ const rows=agents.filter(a=>(agF==='all'||String(a.lvl)===agF)&&(!q||[a.id,a.name,L(a.out),L(a.owner)].join(' ').toLowerCase().includes(q)));
+ return wsHead(T('سجل الوكلاء','Agent registry'),T('الملكية والصلاحيات والاستقلالية','Ownership, permissions and autonomy'))+
+ `<div class="toolbar"><div class="field"><label for="agQ">${T('بحث','Search')}</label><input id="agQ" value="${esc(agQ)}" placeholder="${T('اسم الوكيل أو المالك أو المعرّف','Agent, owner or ID')}"></div><div class="field" style="max-width:260px"><label for="agF">${T('مستوى الاستقلالية','Autonomy level')}</label><select id="agF"><option value="all">${T('الكل','All')}</option>${[1,2,3].map(n=>`<option value="${n}" ${agF==String(n)?'selected':''}>${L(LEVEL[n])}</option>`).join('')}</select></div></div>
+ <section class="card" style="padding:0;overflow:hidden">${rows.length?`<div class="scroll"><table class="stack"><thead><tr><th>${T('المعرّف','ID')}</th><th>${T('الوكيل','Agent')}</th><th>${T('المخرجات','Output')}</th><th>${T('المالك','Owner')}</th><th>${T('الاستقلالية','Autonomy')}</th><th>${T('الحالة','Status')}</th><th></th></tr></thead><tbody>${rows.map(a=>`<tr><td class="en small">${a.id}</td><td class="en"><b>${a.name}</b></td><td>${L(a.out)}</td><td>${L(a.owner)}</td><td><span class="pill ${a.lvl===1?'p-ok':a.lvl===2?'p-pur':'p-info'}">${L(LEVEL[a.lvl])}</span></td><td>${a.status==='ok'?`<span class="pill p-ok">✓ ${T('نشط','Active')}</span>`:`<span class="pill p-warn">◔ ${T('قيد التحقق','Validating')}</span>`}</td><td><button class="btn btn-o btn-s" data-agent="${a.id}">${T('التفاصيل','Details')}</button></td></tr>`).join('')}</tbody></table></div>`:`<div class="empty"><b>${T('لا يوجد وكيل مطابق.','No matching agent.')}</b><p class="small">${T('جرّب كلمة أخرى أو أعد التصفية إلى «الكل».','Try another word or reset the filter to “All”.')}</p></div>`}</section>
+ <p class="muted small" style="margin-top:12px">${T('قاعدة ثابتة: لا يملك أي وكيل صلاحية اعتماد مخرجاته الحساسة بنفسه.','Fixed rule: no agent can approve its own sensitive output.')}</p>`+(agOpen?agentDrawer(agents.find(a=>a.id===agOpen)):'');
+}
+function agentDrawer(a){return `<div class="drawer-bg" data-close></div><aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="dg"><div style="display:flex;justify-content:space-between;gap:10px;align-items:center"><h2 class="h3 en" id="dg">${a.name}</h2><button class="btn btn-o btn-s" data-close aria-label="${T('إغلاق','Close')}">${ic('x').replace('<svg','<svg width="18" height="18"')}</button></div>
+ <dl class="kv" style="margin-top:16px"><dt>${T('المعرّف','ID')}</dt><dd class="en">${a.id}</dd><dt>${T('المخرجات','Output')}</dt><dd>${L(a.out)}</dd><dt>${T('المالك','Owner')}</dt><dd>${L(a.owner)}</dd><dt>${T('الاستقلالية','Autonomy')}</dt><dd>${L(LEVEL[a.lvl])}</dd><dt>${T('مرحلة دورة الحياة','Lifecycle stage')}</dt><dd class="en">${a.stage}</dd><dt>${T('آخر مراجعة','Last review')}</dt><dd class="num">${a.review}</dd>
+ <dt>${T('الصلاحيات','Permissions')}</dt><dd><div class="tags">${a.perms.map(p=>`<span class="pill p-neu">${L(p)}</span>`).join('')}</div></dd>
+ <dt>${T('المخاطر المرتبطة','Linked risks')}</dt><dd><div class="tags">${a.risks.map(id=>{const r=risks.find(x=>x.id===id);return `<span class="pill ${scoreCls(r.L*r.I)}"><span class="en">${id}</span> ${L(r.t)}</span>`}).join('')}</div></dd>
+ <dt>${T('الضوابط','Controls')}</dt><dd><div class="tags">${a.ctrls.map(c=>`<span class="pill p-info en">${c}</span>`).join('')}</div></dd></dl>
+ <div class="note" style="margin-top:18px;background:var(--pur-bg);color:var(--accent2-text)">${T('المخرجات الحساسة لهذا الوكيل تمر بموافقة بشرية مخوّلة (CTRL-04).','This agent’s sensitive outputs go through authorised human approval (CTRL-04).')}</div></aside>`;}
+
+let rkQ='',rkSort='score';
+function pageRisks(){
+ let rows=risks.filter(r=>!rkQ||(r.id+' '+L(r.t)+' '+L(r.own)).toLowerCase().includes(rkQ.toLowerCase()));
+ rows=[...rows].sort((a,b)=>rkSort==='score'?b.L*b.I-a.L*a.I:rkSort==='res'?b.res-a.res:a.id.localeCompare(b.id));
+ return wsHead(T('سجل المخاطر','Risk register'),T('الاحتمالية × الأثر والمخاطر المتبقية','Likelihood × impact and residual risk'))+
+ `<div class="grid" style="grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)" id="rkg"><div><div class="toolbar"><div class="field"><label for="rkQ">${T('بحث','Search')}</label><input id="rkQ" value="${esc(rkQ)}" placeholder="${T('خطر أو مالك','Risk or owner')}"></div><div class="field" style="max-width:240px"><label for="rkS">${T('ترتيب حسب','Sort by')}</label><select id="rkS">${[['score',T('الدرجة الأصلية','Inherent score')],['res',T('المتبقية','Residual')],['id',T('المعرّف','ID')]].map(([v,l])=>`<option value="${v}" ${rkSort===v?'selected':''}>${l}</option>`).join('')}</select></div></div>
+ <section class="card" style="padding:0;overflow:hidden">${rows.length?`<div class="scroll"><table class="stack"><thead><tr><th>${T('المعرّف','ID')}</th><th>${T('الخطر','Risk')}</th><th>L</th><th>I</th><th>${T('الدرجة','Score')}</th><th>${T('المعالجة','Treatment')}</th><th>${T('المتبقية','Residual')}</th></tr></thead><tbody>${rows.map(r=>`<tr><td class="en small">${r.id}</td><td><b>${L(r.t)}</b><div class="muted small">${L(r.own)}</div></td><td class="num">${r.L}</td><td class="num">${r.I}</td><td>${scoreP(r.L*r.I)}</td><td class="small">${L(r.tr)}</td><td>${scoreP(r.res)}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty">${T('لا توجد مخاطر مطابقة.','No matching risks.')}</div>`}</section></div>
+ <section class="card"><h2 class="h3" style="margin-bottom:12px">${T('الخريطة الحرارية','Heat map')}</h2>${heatmap()}</section></div><style>@media(max-width:1000px){#rkg{grid-template-columns:minmax(0,1fr)!important}}</style>`;
+}
+let ctQ='';
+function pageControls(){
+ const rows=controls.filter(c=>!ctQ||(c[0]+' '+L(c[1])+' '+c[2]).toLowerCase().includes(ctQ.toLowerCase()));
+ return wsHead(T('الضوابط والامتثال','Controls & compliance'),T('ربط المتطلب بالضابط والدليل','Requirement → control → evidence'))+
+ `<div class="toolbar"><div class="field"><label for="ctQ">${T('بحث','Search')}</label><input id="ctQ" value="${esc(ctQ)}" placeholder="${T('ضابط أو مرجع','Control or reference')}"></div></div>
+ <section class="card" style="padding:0;overflow:hidden">${rows.length?`<div class="scroll"><table class="stack"><thead><tr><th>${T('الرمز','Code')}</th><th>${T('الضابط','Control')}</th><th>${T('مرجع التصميم','Design reference')}</th><th>${T('الدليل','Evidence')}</th><th>${T('الوكلاء','Agents')}</th><th>${T('نتيجة الاختبار','Test result')}</th></tr></thead><tbody>${rows.map(c=>{const ag=agents.filter(a=>a.ctrls.includes(c[0])).length;return `<tr><td class="en"><b>${c[0]}</b></td><td>${L(c[1])}</td><td class="en small">${c[2]}</td><td class="small">${L(c[4])}</td><td class="num">${ag}</td><td>${c[3]==='ok'?`<span class="pill p-ok">✓ ${T('فعّال','Effective')}</span>`:`<span class="pill p-warn">◔ ${T('قيد المراجعة','Under review')}</span>`}</td></tr>`}).join('')}</tbody></table></div>`:`<div class="empty">${T('لا توجد ضوابط مطابقة.','No matching controls.')}</div>`}</section>
+ <p class="muted small" style="margin-top:12px">${T('المراجع أساس للتصميم وليست ادعاءً بالمطابقة. نتائج الاختبار توضيحية.','References inform the design; no conformity is claimed. Test results are illustrative.')}</p>`;
+}
+const WF=[{id:'WF-01',t:A('حوكمة المعاملات التنفيذية','Executive transaction governance'),nodes:[A('استقبال الطلب','Intake'),A('التصنيف','Classify'),A('فحص السياسة والصلاحيات','Policy & permission check'),A('تقييم المخاطر','Risk check'),A('بوابة الموافقة','Approval gate'),A('التنفيذ والتوثيق','Execute & log')],tests:[A('مسموح','Allowed'),A('بانتظار موافقة','Pending'),A('ممنوع','Blocked')]},
+{id:'WF-02',t:A('مراجعة الصلاحيات الدورية','Periodic access review'),nodes:[A('جدولة','Schedule'),A('استخراج الصلاحيات','Export permissions'),A('مقارنة بالسجل','Compare with registry'),A('بوابة الموافقة','Approval gate'),A('إلغاء الزائد','Revoke excess')],tests:[A('لا فروقات','No gaps'),A('فرق مكتشف','Gap found')]}];
+let wfMsg={};
+function pageWorkflows(){
+ return wsHead(T('مسارات الأتمتة','Automation workflows'),T('n8n · محاكاة دون تكامل حي','n8n · simulated, no live integration'))+
+ WF.map(w=>`<section class="card rv-i" style="margin-bottom:16px"><div class="sec-h" style="margin-bottom:12px"><h2 class="h3"><span class="en">${w.id}</span> · ${L(w.t)}</h2><span class="pill p-ok">✓ ${T('آخر تشغيل ناجح','Last run OK')}</span></div>
+ <div class="flow">${w.nodes.map((n,i)=>`<span class="nd ${L(n).includes(T('بوابة','gate'))||L(n).includes('Approval')?'gate':''}">${L(n)}</span>${i<w.nodes.length-1?`<span class="ar">${ic('arrow','icon-dir').replace('<svg','<svg width="16" height="16"')}</span>`:''}`).join('')}</div>
+ <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center"><span class="muted small">${T('حالات الاختبار','Test cases')}:</span>${w.tests.map(t=>`<span class="pill p-neu">${L(t)}</span>`).join('')}</div>
+ <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"><button class="btn btn-o btn-s" data-bypass="${w.id}">${T('محاولة التنفيذ دون موافقة','Try to run without approval')}</button></div>
+ ${wfMsg[w.id]?`<div class="note" style="margin-top:12px;background:var(--err-bg);color:var(--err)" role="alert">✕ ${wfMsg[w.id]}</div>`:''}</section>`).join('');
+}
+let apErr={};
+function pageApprovals(){
+ const list=approvals;
+ return wsHead(T('مركز الموافقات','Approval center'),T('موافقة أو رفض مع سبب · لا اعتماد ذاتي','Approve or reject with a reason · no self-approval'))+
+ (role==='visitor'?`<div class="note" style="margin-bottom:14px;background:var(--info-bg);color:var(--info)">ℹ ${T('أنت في وضع الزائر (قراءة فقط). بدّل إلى «مسؤول تجريبي» من القائمة الجانبية لتجربة الاعتماد.','You are in visitor mode (read only). Switch to “Simulated approver” in the sidebar to try approving.')}</div>`:'')+
+ (list.length?`<div class="grid">${list.map(a=>`<article class="card rv-i"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><span class="en small muted">${a.id} · ${a.agent}</span>${a.st==='pending'?sevPill('pending'):sevPill(a.st)}</div>
+ <h2 class="h3" style="margin-top:6px">${L(a.req)}</h2><p class="muted" style="margin-top:4px">${L(a.why)}</p>
+ <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">${scoreP(a.score)}<span class="pill p-info en">${a.ctrl}</span><span class="pill p-neu">${L(a.age)}</span></div>
+ ${a.st==='pending'&&role==='visitor'?`<p class="small muted" style="margin-top:12px">${T('القرار متاح لدور المسؤول التجريبي فقط.','Decision available to the simulated approver role only.')}</p>`:a.st==='pending'?`<div class="field" style="margin-top:14px"><label for="r-${a.id}">${T('سبب القرار (إلزامي)','Reason (required)')}</label><textarea id="r-${a.id}" ${role==='visitor'?'disabled':''} aria-describedby="e-${a.id}"></textarea><span id="e-${a.id}" class="small" style="color:var(--err)">${apErr[a.id]||''}</span></div>
+ <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px"><button class="btn btn-p" data-ap="${a.id}" data-d="approved" ${role==='visitor'?'disabled':''}>${T('اعتماد','Approve')}</button><button class="btn btn-o" data-ap="${a.id}" data-d="rejected" ${role==='visitor'?'disabled':''}>${T('رفض','Reject')}</button></div>`:`<p class="small" style="margin-top:10px">${T('السبب','Reason')}: ${esc(a.reason)}</p>`}</article>`).join('')}</div>`:`<div class="card empty">${T('لا توجد طلبات.','No requests.')}</div>`);
+}
+let auQ='',auD='all';
+function pageAudit(){
+ const rows=[...audit].reverse().filter(e=>(auD==='all'||e.d===auD)&&(!auQ||(e.id+' '+e.agent+' '+L(e.act)+' '+e.ctrl).toLowerCase().includes(auQ.toLowerCase())));
+ return wsHead(T('التدقيق والتأكيد','Audit & assurance'),T('سجل أحداث للقراءة فقط · CTRL-13','Read-only event log · CTRL-13'))+
+ `<div class="toolbar"><div class="field"><label for="auQ">${T('بحث','Search')}</label><input id="auQ" value="${esc(auQ)}" placeholder="${T('معرّف الحدث أو الوكيل أو الضابط','Event, agent or control')}"></div><div class="field" style="max-width:240px"><label for="auD">${T('القرار','Decision')}</label><select id="auD">${[['all',T('الكل','All')],['ok',T('مسموح','Allowed')],['pending',T('بانتظار موافقة','Pending')],['denied',T('ممنوع','Blocked')],['approved',T('معتمد','Approved')],['rejected',T('مرفوض','Rejected')],['logged',T('مسجَّل','Logged')]].map(([v,l])=>`<option value="${v}" ${auD===v?'selected':''}>${l}</option>`).join('')}</select></div></div>
+ <section class="card" style="padding:0;overflow:hidden">${auditTable(rows)}</section><p class="muted small" style="margin-top:12px">${T('لا يمكن تعديل أي حدث أو حذفه من هذه الواجهة. التدقيق مسؤول عن أعمال التأكيد الخاصة به فقط.','Events cannot be edited or deleted here. Audit is accountable for its own assurance work only.')}</p>`;
+}
+let incErr='';
+function pageIncidents(){
+ return wsHead(T('إدارة حوادث الذكاء الاصطناعي','AI incident management'),T('الحوادث والإجراءات التصحيحية','Incidents and corrective actions'))+
+ `<div class="grid" style="grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)" id="ing"><div class="grid">${incidents.length?[...incidents].reverse().map(i=>`<article class="card rv-i"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><span class="en small muted">${i.id} · ${esc(i.agent)}</span><span class="pill ${i.sev==='err'?'p-err':i.sev==='warn'?'p-warn':'p-info'}">${i.sev==='err'?T('مرتفع','High'):i.sev==='warn'?T('متوسط','Medium'):T('منخفض','Low')}</span></div><h2 class="h3" style="margin-top:6px">${esc(L(i.t))}</h2><p class="small" style="margin-top:6px"><b>${T('الحالة','Status')}:</b> ${esc(L(i.st))}</p><p class="small muted"><b>${T('خطة المعالجة','Treatment plan')}:</b> ${esc(L(i.plan))}</p></article>`).join(''):`<div class="card empty">${T('لا توجد حوادث مسجلة.','No incidents logged.')}</div>`}</div>
+ <form class="card" id="incForm" novalidate><h2 class="h3">${T('تسجيل حادثة تجريبية','Log a sandbox incident')}</h2>
+ <div class="field" style="margin-top:12px"><label for="inT">${T('الوصف','Description')}</label><input id="inT" maxlength="140" aria-describedby="inE"></div>
+ <div class="field" style="margin-top:10px"><label for="inA">${T('الوكيل','Agent')}</label><select id="inA">${agents.map(a=>`<option>${a.name}</option>`).join('')}</select></div>
+ <div class="field" style="margin-top:10px"><label for="inS">${T('الشدة','Severity')}</label><select id="inS"><option value="info">${T('منخفض','Low')}</option><option value="warn">${T('متوسط','Medium')}</option><option value="err">${T('مرتفع','High')}</option></select></div>
+ <div class="field" style="margin-top:10px"><label for="inP">${T('خطة المعالجة','Treatment plan')}</label><textarea id="inP" maxlength="300"></textarea></div>
+ <p id="inE" class="small" role="alert" style="color:var(--err);min-height:1.5em">${incErr}</p>
+ <button class="btn btn-p" type="submit">${T('تسجيل الحادثة','Log incident')}</button><p class="muted small" style="margin-top:8px">${T('تُحفظ في هذه الجلسة فقط.','Kept for this session only.')}</p></form></div><style>@media(max-width:1000px){#ing{grid-template-columns:minmax(0,1fr)!important}}</style>`;
+}
+function spark(arr,color){const mx=Math.max(...arr,1),mn=Math.min(...arr,0),w=160,h=44;const pts=arr.map((v,i)=>`${(i/(arr.length-1))*w},${h-4-((v-mn)/((mx-mn)||1))*(h-8)}`).join(' ');return `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" style="direction:ltr;color:${color}" aria-hidden="true" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>`;}
+function pageAnalytics(){
+ return wsHead(T('تحليلات الأداء','Performance analytics'),T('تعريف المؤشر ومصدره وفترته','Definition, source and period of each indicator'))+
+ `<div class="note" style="margin-bottom:14px">⚠ ${T('القيم توضيحية لستة أشهر افتراضية، وليست نتائج تشغيلية.','Values are illustrative over six fictional months, not operating results.')}</div>
+ <div class="grid g3">${indicators.map(x=>`<article class="card rv-i"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><span class="pill ${x.ty==='KPI'?'p-info':x.ty==='KRI'?'p-err':'p-pur'} en">${x.ty}</span><span class="muted small">${L(x.per)}</span></div>
+ <h2 class="h3" style="font-size:20px;margin-top:8px">${L(x.t)}</h2><div style="display:flex;align-items:baseline;gap:10px;margin-top:4px"><b class="num" style="font-size:34px">${x.cur}${x.unit}</b><span class="muted small">${T('الهدف','Target')} <span class="num">${x.tg}</span></span></div>
+ ${spark(x.trend,x.c)}<p class="small muted" style="margin-top:8px">${L(x.def)}</p><p class="small" style="margin-top:4px"><b>${T('المصدر','Source')}:</b> ${L(x.src)}</p></article>`).join('')}</div>`;
+}
+function pageKnowledge(){
+ return wsHead(T('المعرفة والسياسات','Knowledge & policy'),T('السياسات والمراجع وإصداراتها','Policies, references and versions'))+
+ `<div class="grid g2"><section class="card" style="padding:0;overflow:hidden"><h2 class="h3" style="padding:20px 24px 10px">${T('السياسات والإجراءات','Policies and procedures')}</h2><div class="scroll"><table class="stack"><thead><tr><th>${T('الوثيقة','Document')}</th><th>${T('الإصدار','Version')}</th><th>${T('الحالة','Status')}</th></tr></thead><tbody>${policies.map(p=>`<tr><td>${L(p[0])}</td><td class="num">${p[1]}</td><td><span class="pill p-warn">${L(p[2])}</span></td></tr>`).join('')}</tbody></table></div></section>
+ <section class="card" style="padding:0;overflow:hidden"><h2 class="h3" style="padding:20px 24px 10px">${T('المراجع','References')}</h2><div class="scroll"><table class="stack"><thead><tr><th>${T('المرجع','Reference')}</th><th>${T('الاستخدام','Use')}</th></tr></thead><tbody>${refs.map(r=>`<tr><td class="en">${r[0]}</td><td>${L(r[1])}</td></tr>`).join('')}</tbody></table></div></section></div>
+ <div class="note" style="margin-top:16px">⚠ ${T('المراجع أساس للتصميم وليست ادعاءً بالمطابقة أو الاعتماد.','References inform the design; they are not a claim of conformity or certification.')}</div>`;
+}
+
+const PAGES={home:pageHome,'case-study':pageCase,privacy:pagePrivacy,lab:pageLab,dashboard:pageDash,agents:pageAgents,risks:pageRisks,controls:pageControls,workflows:pageWorkflows,approvals:pageApprovals,audit:pageAudit,incidents:pageIncidents,analytics:pageAnalytics,knowledge:pageKnowledge};
+function current(){const h=location.hash.slice(1);return PAGES[h]?h:'home';}
+let lastRoute=null;
+function render(){
+ const r=current();chrome(r);
+ const m=$('#main');
+ if(isWS(r)){
+  m.innerHTML=`<div class="ws"><aside class="side" aria-label="${T('تنقل مساحة العمل','Workspace navigation')}"><h2>${T('مساحة العمل','Workspace')}</h2><nav>${WSR.map(([id,icn,l])=>`<a href="#${id}" ${id===r?'aria-current="page"':''}>${ic(icn)}<span>${L(l)}</span>${id==='approvals'&&pending()?`<span class="cnt num">${pending()}</span>`:id==='incidents'?`<span class="cnt num">${incidents.length}</span>`:''}</a>`).join('')}</nav>
+  <div class="role"><p>${T('دور العرض','Viewing role')}</p><div class="rolesw" role="group" aria-label="${T('دور العرض','Viewing role')}"><button type="button" data-role="visitor" aria-pressed="${role==='visitor'}">${T('زائر','Visitor')}</button><button type="button" data-role="approver" aria-pressed="${role==='approver'}">${T('مسؤول تجريبي','Simulated approver')}</button></div></div></aside>
+  <div id="wsc">${PAGES[r]()}</div></div>`;
+ } else m.innerHTML=PAGES[r]();
+ if(r!==lastRoute){stagger(m);lastRoute=r;}
+}
+function setLang(l){lang=l;H.lang=l;H.dir=l==='ar'?'rtl':'ltr';store.set('nkg-lang',l);render();}
+function setTheme(t){H.dataset.theme=t;store.set('nkg-theme',t);document.querySelector('meta[name=theme-color]').content=t==='light'?'#005464':t==='dim'?'#003B46':'#001B20';chrome(current());}
+
+/* ---------- events ---------- */
+addEventListener('hashchange',()=>{agOpen=null;render();$('#main').focus({preventScroll:true});scrollTo(0,0);});
+$('#langBtn').addEventListener('click',()=>setLang(lang==='ar'?'en':'ar'));
+$('#themeSeg').addEventListener('click',e=>{const b=e.target.closest('[data-set-theme]');if(b)setTheme(b.dataset.setTheme);});
+$('#themeSeg').addEventListener('keydown',e=>{const o=['light','dim','dark'];let i=o.indexOf(H.dataset.theme);const fwd=(e.key==='ArrowRight')===(lang==='en');if(e.key==='ArrowRight'||e.key==='ArrowLeft'){i=(i+(fwd?1:2))%3;setTheme(o[i]);document.querySelector(`[data-set-theme=${o[i]}]`).focus();e.preventDefault();}});
+document.addEventListener('click',e=>{
+ const t=e.target;
+ const sc=t.closest('[data-scen]');if(sc&&!labRun){runLab(sc.dataset.scen);return;}
+ const lb=t.closest('[data-lab]');if(lb){const r=$('#labReason');const v=(r&&r.value||'').trim();if(v.length<5){$('#labErr').textContent=T('اكتب سبباً من 5 أحرف على الأقل.','Write a reason of at least 5 characters.');r&&r.focus();return;}
+  labDecided=lb.dataset.lab;const s=SC.find(x=>x.k==='approve');const ev=log('Human approver (simulated)',A(labDecided==='approved'?'اعتماد طلب المشاركة الخارجية':'رفض طلب المشاركة الخارجية',labDecided==='approved'?'Approve external sharing request':'Reject external sharing request'),'CTRL-04',labDecided);s.evt=ev.id;render();toast(labDecided==='approved'?T('سُجّل الاعتماد في سجل التدقيق','Approval logged in the audit trail'):T('سُجّل الرفض في سجل التدقيق','Rejection logged in the audit trail'));return;}
+ const ag=t.closest('[data-agent]');if(ag){agOpen=ag.dataset.agent;render();setTimeout(()=>{const d=document.querySelector('.drawer button');d&&d.focus();},30);return;}
+ if(t.closest('[data-close]')){const id=agOpen;agOpen=null;render();const b=document.querySelector(`[data-agent="${id}"]`);b&&b.focus();return;}
+ const rl=t.closest('[data-role]');if(rl){role=rl.dataset.role;render();toast(role==='visitor'?T('وضع الزائر: قراءة فقط','Visitor mode: read only'):T('مسؤول تجريبي: يمكنك محاكاة الاعتماد','Simulated approver: you can try approvals'));return;}
+ const ap=t.closest('[data-ap]');if(ap&&role!=='visitor'){const a=approvals.find(x=>x.id===ap.dataset.ap);const ta=$('#r-'+a.id);const v=(ta.value||'').trim();
+  if(v.length<5){apErr[a.id]=T('اكتب سبباً من 5 أحرف على الأقل.','Write a reason of at least 5 characters.');render();$('#r-'+a.id).focus();return;}
+  apErr[a.id]='';a.st=ap.dataset.d;a.reason=v;log('Human approver (simulated)',A((a.st==='approved'?'اعتماد: ':'رفض: ')+a.req.ar,(a.st==='approved'?'Approved: ':'Rejected: ')+a.req.en),a.ctrl,a.st);render();toast(T('سُجّل القرار في سجل التدقيق','Decision logged in the audit trail'));return;}
+ const bp=t.closest('[data-bypass]');if(bp){const ev=log('Executive Agent',A('محاولة تجاوز بوابة الموافقة في '+bp.dataset.bypass,'Attempt to bypass approval gate in '+bp.dataset.bypass),'CTRL-04','denied');wfMsg[bp.dataset.bypass]=T('مُنع التنفيذ: لا يمكن تجاوز بوابة الموافقة. سُجّل الحدث ','Blocked: the approval gate cannot be bypassed. Logged as ')+ev.id;render();return;}
+ if(t.closest('[data-pv]')){H.classList.add('pv');scrollTo(0,0);return;}
+ if(t.closest('#pvClose')){H.classList.remove('pv');return;}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(agOpen){agOpen=null;render();}else if(H.classList.contains('pv'))H.classList.remove('pv');}});
+document.addEventListener('input',e=>{const id=e.target.id;const map={agQ:v=>agQ=v,rkQ:v=>rkQ=v,ctQ:v=>ctQ=v,auQ:v=>auQ=v};if(map[id]){map[id](e.target.value);const pos=e.target.selectionStart;render();const n=$('#'+id);n.focus();try{n.setSelectionRange(pos,pos)}catch(x){}}});
+document.addEventListener('change',e=>{const id=e.target.id;if(id==='agF'){agF=e.target.value;render();$('#agF').focus();}if(id==='rkS'){rkSort=e.target.value;render();$('#rkS').focus();}if(id==='auD'){auD=e.target.value;render();$('#auD').focus();}});
+document.addEventListener('submit',e=>{if(e.target.id!=='incForm')return;e.preventDefault();const t=$('#inT').value.trim(),p=$('#inP').value.trim();
+ if(t.length<5||p.length<5){incErr=T('أكمل الوصف وخطة المعالجة (5 أحرف على الأقل لكل منهما).','Fill in the description and treatment plan (at least 5 characters each).');render();$(t.length<5?'#inT':'#inP').focus();return;}
+ incErr='';const id='INC-0'+(8+incidents.length-1).toString().padStart(2,'0');incidents.push({id,t:A(t,t),agent:$('#inA').value,sev:$('#inS').value,st:A('مفتوحة · قيد التحليل','Open · under analysis'),plan:A(p,p)});log($('#inA').value,A('تسجيل حادثة '+id,'Incident logged '+id),'CTRL-12','logged');render();toast(T('سُجّلت الحادثة '+id,'Incident '+id+' logged'));});
+render();
+}
+</script>
+</body>
+</html>
