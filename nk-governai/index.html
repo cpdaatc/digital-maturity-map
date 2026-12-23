@@ -37,6 +37,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .card,.btn,input,select,textarea,table,.side,.top{transition:background-color .4s var(--ease),color .4s var(--ease),border-color .4s var(--ease),box-shadow .4s var(--ease)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
+
 </head>
 <body>
 <a class="skip" href="#main" id="skip"></a>
@@ -255,6 +256,110 @@ html.pv .pv-bar{display:flex}
 </style>
 <div class="pv-bar" id="pvBar"></div>
 
+<style id="workspace-v2">
+:root{--r1:8px;--r2:12px;--r3:14px}
+html[data-workspace=true]{scroll-padding-top:78px}
+[data-workspace=true] body{font-size:16px;line-height:1.55}
+[data-workspace=true] .top-in{max-width:none;padding:9px 24px;gap:18px;flex-wrap:nowrap;min-height:66px}
+[data-workspace=true] .pnav{margin-inline-start:auto;margin-inline-end:0}
+[data-workspace=true] .foot{display:none}
+[data-workspace=true] .brand b{font-size:20px}
+[data-workspace=true] .brand small{font-size:13px}
+[data-workspace=true] .logo-tile img{width:40px}
+.ws{max-width:none;grid-template-columns:244px minmax(0,1fr);gap:0;padding:0;min-height:calc(100dvh - 66px)}
+.side{position:sticky;top:66px;max-height:calc(100dvh - 66px);height:calc(100dvh - 66px);border-radius:0;box-shadow:none;padding:14px 10px;display:flex;flex-direction:column;border:0}
+.side-brand{display:flex;align-items:center;gap:8px;padding:8px 12px 14px;font-weight:700;font-size:15px}
+.env-dot{width:8px;height:8px;background:var(--accent);border-radius:50%;display:inline-block;flex:none}
+.env-tag{font-size:12px;gap:6px}
+.side nav{display:grid;gap:12px}
+.nav-group h2{display:block;font-size:12px;letter-spacing:.02em;opacity:.66;padding:6px 12px 4px}
+.side a{min-height:44px;font-size:14px;padding:8px 12px;border-radius:7px;gap:10px;border-inline-start:3px solid transparent}
+.side a[aria-current=page]{background:rgba(255,255,255,.14);border-inline-start-color:#9B7ACC}
+.side a svg{width:18px;height:18px}
+.side .role{margin-top:auto;padding:10px;margin-top:18px;flex:none}
+.rolesw button{font-size:12px;min-height:44px}
+#wsc{padding:24px clamp(16px,2.4vw,38px) 40px;min-width:0;max-width:1600px;width:100%;margin-inline:auto}
+.ws-head{margin-bottom:22px;gap:10px}
+.ws-head h1{font-size:clamp(24px,2.5vw,34px);letter-spacing:-.02em}
+.workspace-breadcrumb{font-family:'Segoe UI',system-ui,sans-serif;color:var(--muted);font-size:12px;margin-bottom:5px}
+.workspace-breadcrumb span{margin-inline:5px}
+.ws .card{padding:18px;box-shadow:0 1px 2px rgba(0,0,0,.04);border-radius:12px}
+.ws .h3{font-size:19px}
+.ws .small{font-size:13px}
+.ws .btn{min-height:44px;font-size:14px}
+.ws .pill{font-size:12.5px}
+.ws .kpi .lab{font-size:13px;gap:8px}
+.ws .kpi .ic{width:34px;height:34px;border-radius:8px}
+.ws .kpi .ic svg{width:19px;height:19px}
+.ws .kpi b{font-size:36px}
+.kpi-link{position:relative;text-decoration:none;color:var(--text);display:block;transition:border-color .2s,background .2s}
+.kpi-link:hover{border-color:var(--border2);background:var(--s2)}
+.kpi-arrow{position:absolute;inset-inline-end:12px;bottom:12px;color:var(--muted)}
+.kpi-arrow svg{width:16px;height:16px}
+.metric{display:grid;gap:7px;padding-block:8px;border-bottom:1px solid var(--border)}
+.metric:last-child{border:0}
+.metric-title,.metric-values{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px}
+.metric-values b{font-size:19px}
+.metric-values .pill{margin-inline-start:auto}
+.bar{margin:0;height:6px;direction:ltr}
+.heat .c{border-radius:6px;min-height:40px}
+.heat button.c{border:0}
+.heat button[aria-pressed=true]{outline:3px solid var(--primary);outline-offset:2px}
+.filter-chip{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:10px 12px;background:var(--s2);border-radius:8px;margin-bottom:12px}
+.ws table{font-size:14px}
+.ws th{font-size:12px;position:sticky;top:0}
+.ws td{padding:11px 12px}
+.ws .scroll table{min-width:640px}
+.ws .scroll{max-width:100%;overflow:auto}
+.mobile-nav,.mobile-close,.mobile-overlay,.mobile-secondary{display:none}
+.lab-workspace .scen button{border-radius:10px;padding:12px}
+.audit-reason{overflow-wrap:anywhere;margin-top:4px}
+@media(max-width:1060px){.ws{grid-template-columns:204px minmax(0,1fr)}.ws .g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+[data-workspace=true] .top-in{padding:8px 12px;gap:8px;min-height:60px}
+[data-workspace=true] .pnav{display:none}
+[data-workspace=true] .brand{gap:7px;margin-inline-end:auto}
+[data-workspace=true] .brand small{display:none}
+[data-workspace=true] .brand b{font-size:16px}
+[data-workspace=true] .logo-tile img{width:30px}
+[data-workspace=true] .tools{gap:5px}
+[data-workspace=true] .lang{padding:0 8px;font-size:13px}
+[data-workspace=true] .seg{gap:0;padding:2px}
+[data-workspace=true] .seg button{min-width:32px;min-height:42px}
+[data-workspace=true] .seg svg{width:17px;height:17px}
+.ws{display:block;min-height:calc(100dvh - 60px)}
+#wsc{padding:18px 12px calc(85px + env(safe-area-inset-bottom))}
+.ws .g4{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ws .kpi b{font-size:28px}
+.ws .kpi-link{padding:13px!important;min-height:132px}
+.ws .kpi .lab{align-items:flex-start;flex-wrap:wrap;font-size:12px}
+.ws .kpi .ic{width:28px;height:28px}
+.ws .kpi .ic svg{width:16px;height:16px}
+.kpi-arrow{display:none}
+.ws .card{padding:15px}
+.ws .ws-head h1{font-size:26px}
+.side{display:none}
+.side.mobile-open{display:flex;position:fixed;top:0;inset-inline-start:0;width:min(310px,85vw);height:100dvh;max-height:none;z-index:70;padding-bottom:calc(22px + env(safe-area-inset-bottom));overflow:auto}
+.mobile-close{display:grid;place-items:center;border:0;background:rgba(255,255,255,.12);color:#fff;margin-inline-start:auto;min-width:44px;min-height:44px;border-radius:8px}
+.mobile-close svg{width:20px;height:20px}
+.side nav{display:grid;overflow:visible}
+.side .mobile-secondary{display:block}
+.mobile-overlay{display:block;position:fixed;inset:0;background:#001b2080;z-index:69}
+.mobile-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;bottom:0;inset-inline:0;padding:5px 4px calc(5px + env(safe-area-inset-bottom));background:var(--s1);border-top:1px solid var(--border);z-index:30;box-shadow:0 -5px 25px #00000012}
+.mobile-nav a,.mobile-nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;color:var(--muted);background:none;border:0;text-decoration:none;font-size:11px;line-height:1.2;border-radius:8px;font-weight:600}
+.mobile-nav svg{width:21px;height:21px}
+.mobile-nav [aria-current=page],.mobile-nav .selected{background:var(--s3);color:var(--text);box-shadow:inset 0 3px var(--accent)}
+.ws .scroll table{min-width:0}
+.ws .toolbar .field{min-width:140px}
+.ws .scroll .stack td{padding-inline-start:8em}
+.toast{bottom:calc(76px + env(safe-area-inset-bottom));max-width:90vw}
+.lab-workspace .scen button{grid-template-columns:auto 1fr}
+.lab-workspace .scen button>.pill{grid-column:2;justify-self:start}
+}
+@media(max-width:380px){[data-workspace=true] .brand b{font-size:14px}[data-workspace=true] .seg button{min-width:28px}.ws .kpi .lab{font-size:11px}}
+@media print{.mobile-nav,.mobile-overlay,.mobile-close,.workspace-breadcrumb{display:none!important}.ws{display:block}.ws .side{display:none!important}#wsc{padding:0}.ws .card{box-shadow:none}}
+html.pv .mobile-nav,html.pv .mobile-overlay{display:none!important}html.pv .ws{display:block}
+</style>
 <script>
 {
 const LOGO="data:image/jpeg;base64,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";
@@ -266,7 +371,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const L=o=>o&&typeof o==='object'&&'ar' in o?o[lang]:o;
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 const reduce=matchMedia('(prefers-reduced-motion: reduce)');
-let role='visitor';
+let role='visitor', mobileOpen=false, riskCell=null;
 let seq=419;
 const nowStr=()=>{const d=new Date();return d.getHours().toString().padStart(2,'0')+':'+d.getMinutes().toString().padStart(2,'0')};
 const today=()=>{const d=new Date();return d.toLocaleDateString(lang==='ar'?'ar-SA-u-nu-latn-ca-gregory':'en-GB',{day:'numeric',month:'long',year:'numeric'})};
@@ -356,8 +461,8 @@ const sevPill=s=>({ok:`<span class="pill p-ok">✓ ${T('مسموح','Allowed')}<
 const scoreCls=s=>s>=20?'p-err':s>=12?'p-warn':s>=5?'p-pur':'p-ok';
 const scoreLbl=s=>s>=20?T('حرج','Critical'):s>=12?T('مرتفع','High'):s>=5?T('متوسط','Medium'):T('منخفض','Low');
 const scoreP=s=>`<span class="pill ${scoreCls(s)}"><span class="num">${s}</span> · ${scoreLbl(s)}</span>`;
-const sandboxTag=()=>`<span class="pill p-warn">${T('Sandbox · بيانات توضيحية','Sandbox · illustrative data')}</span>`;
-function log(agent,act,ctrl,d){const e={id:'EVT-2026-0'+(seq++),t:nowStr(),agent,act,ctrl,d};audit.push(e);return e;}
+const sandboxTag=()=>`<span class="pill p-neu env-tag"><span aria-hidden="true" class="env-dot"></span>${T('بيئة تجريبية','Sandbox')}</span>`;
+function log(agent,act,ctrl,d,reason=''){const e={id:'EVT-2026-0'+(seq++),t:nowStr(),agent,act,ctrl,d,reason};audit.push(e);return e;}
 function toast(msg){document.querySelectorAll('.toast').forEach(t=>t.remove());const t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2600);}
 function stagger(root){if(reduce.matches)return;root.querySelectorAll('.rv-i').forEach((el,i)=>{el.classList.add('rv');el.style.animationDelay=Math.min(i*45,400)+'ms';});}
 const pending=()=>approvals.filter(a=>a.st==='pending').length;
@@ -365,18 +470,19 @@ const pending=()=>approvals.filter(a=>a.st==='pending').length;
 /* ---------- routes ---------- */
 const PUB=[['home',A('الرئيسية','Home')],['case-study',A('دراسة الحالة','Case study')],['lab',A('مختبر التجارب','Discovery lab')],['dashboard',A('مساحة العمل','Workspace')],['privacy',A('الخصوصية','Privacy')]];
 const WSR=[['dashboard','home',A('مركز القيادة','Command center')],['agents','agent',A('سجل الوكلاء','Agent registry')],['risks','risk',A('سجل المخاطر','Risk register')],['controls','ctrl',A('الضوابط والامتثال','Controls & compliance')],['workflows','flow',A('مسارات الأتمتة','Automation workflows')],['approvals','appr',A('الموافقات','Approvals')],['audit','audit',A('التدقيق والتأكيد','Audit & assurance')],['incidents','inc',A('الحوادث','Incidents')],['analytics','chart',A('تحليلات الأداء','Performance analytics')],['knowledge','book',A('المعرفة والسياسات','Knowledge & policy')],['lab','lab',A('مختبر التجارب','Discovery lab')]];
-const isWS=r=>WSR.some(w=>w[0]===r)&&r!=='lab';
+const isWS=r=>WSR.some(w=>w[0]===r);
 
 function chrome(route){
  document.title=T('NK GovernAI · منصة حوكمة الأتمتة ووكلاء الذكاء الاصطناعي','NK GovernAI · AI agent & automation governance hub');
  $('#skip').textContent=T('انتقل إلى المحتوى','Skip to content');
- $('#tagline').textContent=T('منصة حوكمة الأتمتة ووكلاء الذكاء الاصطناعي','AI Governance & Intelligent Automation Hub');
+ $('#tagline').textContent=isWS(route)?T('مساحة الحوكمة','Governance workspace'):T('حوكمة الأتمتة ووكلاء الذكاء الاصطناعي','AI Governance & Intelligent Automation');
  $('#langBtn').textContent=T('English','عربي');$('#langBtn').setAttribute('aria-label',T('Switch to English','التبديل إلى العربية'));
  $('#themeSeg').setAttribute('aria-label',T('وضع الإضاءة','Colour mode'));
  const names={light:T('فاتح','Light'),dim:T('خافت','Dim'),dark:T('داكن','Dark')};
  document.querySelectorAll('[data-set-theme]').forEach(b=>{b.setAttribute('aria-label',names[b.dataset.setTheme]);b.title=names[b.dataset.setTheme];b.setAttribute('aria-checked',String(H.dataset.theme===b.dataset.setTheme));b.tabIndex=H.dataset.theme===b.dataset.setTheme?0:-1;});
  $('#pnav').setAttribute('aria-label',T('التنقل الرئيسي','Main navigation'));
- $('#pnav').innerHTML=PUB.map(([r,l])=>`<a href="#${r}" ${(r===route||(r==='dashboard'&&isWS(route)))?'aria-current="page"':''}>${L(l)}</a>`).join('');
+ H.dataset.workspace=String(isWS(route)); document.querySelector('.brand').setAttribute('href',isWS(route)?'#dashboard':'#home');
+ $('#pnav').innerHTML=(isWS(route)?[['home',A('عن المنصة','About platform')]]:PUB).map(([r,l])=>`<a href="#${r}" ${(r===route||(r==='dashboard'&&isWS(route)))?'aria-current="page"':''}>${L(l)}</a>`).join('');
  $('#foot').innerHTML=`<div class="foot-in"><div class="who"><span class="logo-tile"><img src="${LOGO}" alt="${T('شعار نسرين نبيل قادر','Nessreen Nabil Kader logo')}" style="width:52px"></span><div><b>${T('نسرين نبيل قادر','Nessreen Nabil Kader, MBA')}</b><span class="muted small">${T('أخصائي حوكمة ومخاطر وامتثال','Governance, Risk & Compliance Specialist')}</span></div></div>
  <nav aria-label="${T('روابط التذييل','Footer links')}"><a href="https://www.linkedin.com/in/nessren-kader-ba1198309">${T('البورتفوليو على LinkedIn','Portfolio on LinkedIn')}</a><a href="#case-study">${T('دراسة الحالة','Case study')}</a><a href="#privacy">${T('بيان الخصوصية','Privacy statement')}</a></nav>
  <span class="pill p-warn">⚠ ${T('البيانات اصطناعية لأغراض العرض فقط','Synthetic data for demonstration only')}</span></div>`;
@@ -470,9 +576,9 @@ let labSel=null,labRun=false,labDone=null,labDecided=null;
 function pageLab(){
  const cls={ok:['p-ok','#007A4B','var(--ok-bg)'],pending:['p-pur','var(--accent2-text)','var(--pur-bg)'],denied:['p-err','var(--err)','var(--err-bg)']};
  const s=SC.find(x=>x.k===labSel);
- return `<div class="wrap" style="max-width:1080px">
- <header class="hero rv" style="grid-template-columns:minmax(0,1fr);padding-block:36px"><div><span class="eyebrow"><i></i>${T('بيئة معزولة · بيانات اصطناعية','Isolated sandbox · synthetic data')}</span><h1 style="font-size:clamp(34px,4.4vw,50px);margin-top:12px">${T('مختبر التجارب','Discovery lab')}</h1><p style="margin:8px 0 0">${T('اختر سيناريو وشاهد كيف تفحص المنصة السياسة والصلاحيات والمخاطر قبل أي تنفيذ.','Pick a scenario and watch the platform check policy, permissions and risk before anything runs.')}</p></div></header>
- <div class="grid g2" style="margin-top:22px;align-items:start">
+ return `<div class="lab-workspace">
+ ${wsHead(T('محرك اتخاذ القرار','Decision engine'),T('اختبار السياسات والصلاحيات قبل التنفيذ','Test policy and permissions before execution'))}
+ <div class="grid g2" style="margin-top:12px;align-items:start">
  <section aria-labelledby="sc"><h2 class="h3" id="sc" style="margin-bottom:12px">${T('اختر سيناريو','Choose a scenario')}</h2>
  <div class="scen">${SC.map(x=>`<button type="button" data-scen="${x.k}" aria-pressed="${labSel===x.k}" ${labRun?'disabled':''}><span class="no num" style="background:${cls[x.res][2]};color:${cls[x.res][1]}">${x.no}</span><span><b style="display:block">${L(x.t)}</b><span class="muted small">${L(x.d)}</span></span>${sevPill(x.res)}</button>`).join('')}</div>
  <div class="note" style="margin-top:14px">⚠ ${T('محاكاة معزولة: لا تُرسل تقارير فعلية ولا تُعدَّل أنظمة خارجية.','Isolated simulation: no real reports are sent and no external system is changed.')}</div></section>
@@ -483,7 +589,7 @@ function pageLab(){
  </div></div>`;
 }
 function resultBox(s){
- const tone={ok:['p-ok','var(--ok-bg)','var(--ok)'],pending:['p-pur','var(--pur-bg)','var(--accent2-text)'],denied:['p-err','var(--err-bg)','var(--err)']}[labDecided||s.res];
+ const tone={approved:['p-ok','var(--ok-bg)','var(--ok)'],rejected:['p-err','var(--err-bg)','var(--err)'],ok:['p-ok','var(--ok-bg)','var(--ok)'],pending:['p-pur','var(--pur-bg)','var(--accent2-text)'],denied:['p-err','var(--err-bg)','var(--err)']}[labDecided||s.res];
  let extra='';
  if(s.res==='pending'&&!labDecided)extra=`<div class="field" style="margin-top:12px"><label for="labReason">${T('سبب القرار (إلزامي)','Reason for decision (required)')}</label><textarea id="labReason" placeholder="${T('مثال: الجهة معتمدة والبيانات غير شخصية','e.g. party is approved and data is non-personal')}"></textarea><span class="small" id="labErr" style="color:var(--err)"></span></div>
  <div style="display:flex;gap:10px;margin-top:10px;flex-wrap:wrap"><button class="btn btn-p" data-lab="approved">${T('اعتماد تجريبي','Approve (simulated)')}</button><button class="btn btn-o" data-lab="rejected">${T('رفض مع سبب','Reject with reason')}</button></div>`;
@@ -500,20 +606,23 @@ function runLab(k){
 }
 
 /* workspace pages */
-function wsHead(title,sub,extra=''){return `<div class="ws-head"><div><h1>${title}</h1><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px">${sandboxTag()}<span class="muted small">${sub}</span></div><p class="print-only small">${T('تاريخ التقرير','Report date')}: ${today()} · ${T('حالة البيانات: اصطناعية','Data status: synthetic')}</p></div><div style="display:flex;gap:10px;flex-wrap:wrap">${extra}<button class="btn btn-o btn-s" data-pv>${ic('print').replace('<svg','<svg width="18" height="18"')} ${T('معاينة الطباعة','Print preview')}</button></div></div>`;}
+function wsHead(title,sub,extra=''){return `<div class="ws-head"><div><div class="workspace-breadcrumb">NK GovernAI <span aria-hidden="true">/</span> ${T('مساحة العمل','Workspace')}</div><h1>${title}</h1><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px">${sandboxTag()}<span class="muted small">${sub}</span></div><p class="print-only small">${T('تاريخ التقرير','Report date')}: ${today()} · ${T('حالة البيانات: اصطناعية','Data status: synthetic')}</p></div><div style="display:flex;gap:10px;flex-wrap:wrap">${extra}<button class="btn btn-o btn-s" data-pv>${ic('print').replace('<svg','<svg width="18" height="18"')} ${T('معاينة الطباعة','Print preview')}</button></div></div>`;}
 function heatmap(){
  const cnt={};risks.forEach(r=>{const k=r.L+'-'+r.I;cnt[k]=(cnt[k]||0)+1;});
  let h='';for(let I=5;I>=1;I--){h+=`<span class="ax">${I}</span>`;for(let Lk=1;Lk<=5;Lk++){const s=I*Lk,c=s>=20?'--h-crit':s>=12?'--h-high':s>=5?'--h-med':'--h-low',k=cnt[Lk+'-'+I];
- h+=`<span class="c ${k?'has':''}" style="background:var(${c})" ${k?`role="img" aria-label="${T('احتمالية','Likelihood')} ${Lk}، ${T('أثر','Impact')} ${I}: ${k} ${T('مخاطر','risks')}"`:''}><em>${s}</em>${k?`<b>${k}</b>`:''}</span>`;}}
+ h+=k?`<button type="button" class="c has" data-heat="${Lk},${I}" aria-pressed="${!!riskCell&&riskCell[0]===Lk&&riskCell[1]===I}" style="background:var(${c})" aria-label="${T('عرض المخاطر: احتمالية','View risks: likelihood')} ${Lk}، ${T('أثر','Impact')} ${I}: ${k}"><em>${s}</em><b>${k}</b></button>`:`<span class="c" style="background:var(${c})"><em>${s}</em></span>`;}}
  h+=`<span></span>`+[1,2,3,4,5].map(n=>`<span class="ax">${n}</span>`).join('');
  return `<div class="heat">${h}</div><div class="legend"><span>↕ ${T('الأثر','Impact')} · ↔ ${T('الاحتمالية','Likelihood')}</span></div><div class="legend">${[['--h-low',T('منخفض 1–4','Low 1–4')],['--h-med',T('متوسط 5–11','Medium 5–11')],['--h-high',T('مرتفع 12–19','High 12–19')],['--h-crit',T('حرج 20–25','Critical 20–25')]].map(([c,l])=>`<span><i style="background:var(${c})"></i>${l}</span>`).join('')}</div>`;
 }
-function indRow(x){return `<div class="rv-i"><div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap"><span style="display:flex;gap:8px;align-items:center"><span class="pill ${x.ty==='KPI'?'p-info':x.ty==='KRI'?'p-err':'p-pur'} en">${x.ty}</span><span>${L(x.t)}</span></span><span><b class="num">${x.cur}${x.unit}</b> <span class="muted small">${T('الهدف','Target')} <span class="num">${x.tg}</span></span></span></div><div class="bar"><i style="width:${x.p*100}%;background:${x.c}"></i></div></div>`;}
+function indRow(x){
+ const target=Number(x.tg.replace(/[^\d.]/g,'')),zero=target===0,met=zero?x.cur===0:x.cur>=target,gap=zero?x.cur:Math.max(0,target-x.cur);
+ return `<div class="metric rv-i"><div class="metric-title"><span class="pill ${x.ty==='KPI'?'p-info':x.ty==='KRI'?'p-err':'p-pur'} en">${x.ty}</span><span>${L(x.t)}</span></div><div class="metric-values"><b class="num">${x.cur}${x.unit}</b><span class="muted small">${T('الهدف','Target')} <span class="num">${x.tg}</span></span><span class="pill ${met?'p-ok':'p-warn'}">${met?T('محقق','Met'):T('دون المستهدف','Off target')}</span></div>${zero?'':`<div class="bar" role="progressbar" aria-label="${L(x.t)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(Math.min(1,x.cur/target)*100)}"><i style="width:${Math.min(1,x.cur/target)*100}%;background:${met?'var(--accent)':'var(--warn)'}"></i></div>${gap?`<span class="muted small">${T('الفجوة','Gap')}: <b class="num">${Number(gap.toFixed(1))}${x.unit}</b></span>`:''}`}</div>`;
+}
 function pageDash(){
- const k=[[T('الوكلاء المسجلون','Registered agents'),'6',T('6 من 6 مقيَّمون','6 of 6 assessed'),'agent','var(--primary)','var(--s2)'],[T('الضوابط الفعّالة','Effective controls'),'14/15',T('CTRL-11 قيد المراجعة','CTRL-11 under review'),'ctrl','var(--ok)','var(--ok-bg)'],[T('موافقات معلّقة','Pending approvals'),String(pending()),pending()?T('بانتظار قرار بشري','Awaiting human decision'):T('لا توجد طلبات معلقة','Nothing pending'),'appr','var(--accent2-text)','var(--pur-bg)'],[T('حوادث مفتوحة','Open incidents'),String(incidents.length),T('خطة معالجة قيد التنفيذ','Corrective plan in progress'),'inc','var(--warn)','var(--warn-bg)']];
+ const k=[[T('الوكلاء المسجلون','Registered agents'),String(agents.length),T('ملكية وصلاحيات موثّقة','Owners and permissions recorded'),'agent','var(--primary)','var(--s2)'],[T('الضوابط الفعّالة','Effective controls'),controls.filter(x=>x[3]==='ok').length+'/'+controls.length,T('CTRL-11 قيد المراجعة','CTRL-11 under review'),'ctrl','var(--ok)','var(--ok-bg)'],[T('موافقات معلّقة','Pending approvals'),String(pending()),pending()?T('بانتظار قرار بشري','Awaiting human decision'):T('لا توجد طلبات معلقة','Nothing pending'),'appr','var(--accent2-text)','var(--pur-bg)'],[T('حوادث مفتوحة','Open incidents'),String(incidents.length),T('خطة معالجة قيد التنفيذ','Corrective plan in progress'),'inc','var(--warn)','var(--warn-bg)']];
  const recent=[...audit].reverse().slice(0,5);
  return wsHead(T('مركز القيادة التنفيذية','Executive command center'),T('آخر تحديث','Updated')+': '+today(),`<a class="btn btn-p btn-s" href="#lab">${T('تشغيل سيناريو','Run a scenario')}</a>`)+
- `<div class="grid g4">${k.map(([l,v,s,i,c,bg])=>`<article class="card kpi rv-i" style="padding:20px"><div class="lab"><span>${l}</span><span class="ic" style="background:${bg};color:${c}">${ic(i)}</span></div><b class="num" style="color:${c};margin-top:6px">${v}</b><span class="muted small">${s}</span></article>`).join('')}</div>
+ `<div class="grid g4">${k.map(([l,v,s,i,c,bg],n)=>`<a href="#${['agents','controls','approvals','incidents'][n]}" class="card kpi rv-i kpi-link" style="padding:16px"><div class="lab"><span>${l}</span><span class="ic" style="background:${bg};color:${c}">${ic(i)}</span></div><b class="num" style="color:${c};margin-top:6px">${v}</b><span class="muted small">${s}</span><span class="kpi-arrow">${ic('arrow','icon-dir')}</span></a>`).join('')}</div>
  <div class="grid" style="grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);margin-top:16px" id="dmid">
   <section class="card"><div class="sec-h" style="margin-bottom:10px"><div><h2 class="h3">${T('مؤشرات القياس','Measurement indicators')}</h2><p class="muted small">${T('مستهدفات مقترحة مقابل قيم توضيحية','Proposed targets vs illustrative values')}</p></div><a href="#analytics" class="small">${T('التفاصيل','Details')}</a></div><div style="display:grid;gap:14px">${indicators.filter((x,i)=>[0,1,3,5,6,7].includes(i)).map(indRow).join('')}</div></section>
   <section class="card"><div class="sec-h" style="margin-bottom:10px"><h2 class="h3">${T('مصفوفة المخاطر 5×5','5×5 risk matrix')}</h2><span class="pill p-neu"><span class="num">${risks.length}</span> ${T('مخاطر','risks')}</span></div>${heatmap()}<p class="muted small" style="margin-top:8px">${T('قبل المعالجة · التصنيف مقترح ويحتاج اعتماداً','Inherent scores · rating scheme proposed, pending approval')}</p></section>
@@ -522,7 +631,7 @@ function pageDash(){
  <style>@media(max-width:1000px){#dmid{grid-template-columns:minmax(0,1fr)!important}}</style>`;
 }
 function auditTable(rows){if(!rows.length)return `<div class="empty">${T('لا توجد أحداث مطابقة.','No matching events.')}</div>`;
- return `<div class="scroll"><table class="stack"><thead><tr><th>${T('الحدث','Event')}</th><th>${T('الوقت','Time')}</th><th>${T('الوكيل','Agent')}</th><th>${T('العملية','Action')}</th><th>${T('الضابط','Control')}</th><th>${T('القرار','Decision')}</th></tr></thead><tbody>${rows.map(e=>`<tr><td><span class="en small">${e.id}</span></td><td class="num">${e.t}</td><td class="en">${esc(e.agent)}</td><td>${esc(L(e.act))}</td><td class="en">${e.ctrl}</td><td>${sevPill(e.d)}</td></tr>`).join('')}</tbody></table></div>`;}
+ return `<div class="scroll"><table class="stack"><thead><tr><th>${T('الحدث','Event')}</th><th>${T('الوقت','Time')}</th><th>${T('الوكيل','Agent')}</th><th>${T('العملية','Action')}</th><th>${T('الضابط','Control')}</th><th>${T('القرار','Decision')}</th></tr></thead><tbody>${rows.map(e=>`<tr><td><span class="en small">${e.id}</span></td><td class="num">${e.t}</td><td class="en">${esc(e.agent)}</td><td>${esc(L(e.act))}${e.reason?`<div class="small muted audit-reason">${T('السبب','Reason')}: ${esc(e.reason)}</div>`:''}</td><td class="en">${e.ctrl}</td><td>${sevPill(e.d)}</td></tr>`).join('')}</tbody></table></div>`;}
 
 let agQ='',agF='all',agOpen=null;
 function pageAgents(){
@@ -542,10 +651,10 @@ function agentDrawer(a){return `<div class="drawer-bg" data-close></div><aside c
 
 let rkQ='',rkSort='score';
 function pageRisks(){
- let rows=risks.filter(r=>!rkQ||(r.id+' '+L(r.t)+' '+L(r.own)).toLowerCase().includes(rkQ.toLowerCase()));
+ let rows=risks.filter(r=>(!riskCell||(r.L===riskCell[0]&&r.I===riskCell[1]))&&(!rkQ||(r.id+' '+L(r.t)+' '+L(r.own)).toLowerCase().includes(rkQ.toLowerCase())));
  rows=[...rows].sort((a,b)=>rkSort==='score'?b.L*b.I-a.L*a.I:rkSort==='res'?b.res-a.res:a.id.localeCompare(b.id));
  return wsHead(T('سجل المخاطر','Risk register'),T('الاحتمالية × الأثر والمخاطر المتبقية','Likelihood × impact and residual risk'))+
- `<div class="grid" style="grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)" id="rkg"><div><div class="toolbar"><div class="field"><label for="rkQ">${T('بحث','Search')}</label><input id="rkQ" value="${esc(rkQ)}" placeholder="${T('خطر أو مالك','Risk or owner')}"></div><div class="field" style="max-width:240px"><label for="rkS">${T('ترتيب حسب','Sort by')}</label><select id="rkS">${[['score',T('الدرجة الأصلية','Inherent score')],['res',T('المتبقية','Residual')],['id',T('المعرّف','ID')]].map(([v,l])=>`<option value="${v}" ${rkSort===v?'selected':''}>${l}</option>`).join('')}</select></div></div>
+ `<div class="grid" style="grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)" id="rkg"><div>${riskCell?`<div class="filter-chip"><span>${T('تصفية الخريطة','Heat-map filter')}: <b class="num">${riskCell[0]} × ${riskCell[1]}</b> · ${rows.length} ${T('مخاطر','risks')}</span><button class="btn btn-o btn-s" data-clear-heat>${T('مسح التصفية','Clear filter')}</button></div>`:''}<div class="toolbar"><div class="field"><label for="rkQ">${T('بحث','Search')}</label><input id="rkQ" value="${esc(rkQ)}" placeholder="${T('خطر أو مالك','Risk or owner')}"></div><div class="field" style="max-width:240px"><label for="rkS">${T('ترتيب حسب','Sort by')}</label><select id="rkS">${[['score',T('الدرجة الأصلية','Inherent score')],['res',T('المتبقية','Residual')],['id',T('المعرّف','ID')]].map(([v,l])=>`<option value="${v}" ${rkSort===v?'selected':''}>${l}</option>`).join('')}</select></div></div>
  <section class="card" style="padding:0;overflow:hidden">${rows.length?`<div class="scroll"><table class="stack"><thead><tr><th>${T('المعرّف','ID')}</th><th>${T('الخطر','Risk')}</th><th>L</th><th>I</th><th>${T('الدرجة','Score')}</th><th>${T('المعالجة','Treatment')}</th><th>${T('المتبقية','Residual')}</th></tr></thead><tbody>${rows.map(r=>`<tr><td class="en small">${r.id}</td><td><b>${L(r.t)}</b><div class="muted small">${L(r.own)}</div></td><td class="num">${r.L}</td><td class="num">${r.I}</td><td>${scoreP(r.L*r.I)}</td><td class="small">${L(r.tr)}</td><td>${scoreP(r.res)}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty">${T('لا توجد مخاطر مطابقة.','No matching risks.')}</div>`}</section></div>
  <section class="card"><h2 class="h3" style="margin-bottom:12px">${T('الخريطة الحرارية','Heat map')}</h2>${heatmap()}</section></div><style>@media(max-width:1000px){#rkg{grid-template-columns:minmax(0,1fr)!important}}</style>`;
 }
@@ -614,47 +723,56 @@ function pageKnowledge(){
 }
 
 const PAGES={home:pageHome,'case-study':pageCase,privacy:pagePrivacy,lab:pageLab,dashboard:pageDash,agents:pageAgents,risks:pageRisks,controls:pageControls,workflows:pageWorkflows,approvals:pageApprovals,audit:pageAudit,incidents:pageIncidents,analytics:pageAnalytics,knowledge:pageKnowledge};
-function current(){const h=location.hash.slice(1);return PAGES[h]?h:'home';}
+function current(){const h=location.hash.slice(1);return PAGES[h]?h:'dashboard';}
 let lastRoute=null;
+function navLink(id,r,small=false){const item=WSR.find(w=>w[0]===id);if(!item)return '';let [,icn,l]=item;return `<a href="#${id}" ${id===r?'aria-current="page"':''}>${ic(icn)}<span>${small?({dashboard:T('الرئيسية','Home'),agents:T('الوكلاء','Agents'),risks:T('المخاطر','Risks'),approvals:T('الموافقات','Approvals')}[id]||L(l)):L(l)}</span>${!small&&id==='approvals'&&pending()?`<span class="cnt num">${pending()}</span>`:!small&&id==='incidents'?`<span class="cnt num">${incidents.length}</span>`:''}</a>`;}
 function render(){
  const r=current();chrome(r);
  const m=$('#main');
  if(isWS(r)){
-  m.innerHTML=`<div class="ws"><aside class="side" aria-label="${T('تنقل مساحة العمل','Workspace navigation')}"><h2>${T('مساحة العمل','Workspace')}</h2><nav>${WSR.map(([id,icn,l])=>`<a href="#${id}" ${id===r?'aria-current="page"':''}>${ic(icn)}<span>${L(l)}</span>${id==='approvals'&&pending()?`<span class="cnt num">${pending()}</span>`:id==='incidents'?`<span class="cnt num">${incidents.length}</span>`:''}</a>`).join('')}</nav>
-  <div class="role"><p>${T('دور العرض','Viewing role')}</p><div class="rolesw" role="group" aria-label="${T('دور العرض','Viewing role')}"><button type="button" data-role="visitor" aria-pressed="${role==='visitor'}">${T('زائر','Visitor')}</button><button type="button" data-role="approver" aria-pressed="${role==='approver'}">${T('مسؤول تجريبي','Simulated approver')}</button></div></div></aside>
-  <div id="wsc">${PAGES[r]()}</div></div>`;
+  const groups=[[T('نظرة عامة','Overview'),['dashboard','analytics']],[T('الحوكمة والمخاطر','Governance & risk'),['agents','risks','controls','knowledge']],[T('التشغيل والتأكيد','Operations & assurance'),['workflows','approvals','audit','incidents','lab']]];
+  m.innerHTML=`<div class="ws"><aside class="side ${mobileOpen?'mobile-open':''}" aria-label="${T('تنقل مساحة العمل','Workspace navigation')}"><div class="side-brand"><span class="env-dot"></span><span>${T('مساحة العمل','Workspace')}</span><button class="mobile-close" data-mobile-close aria-label="${T('إغلاق','Close')}">${ic('x')}</button></div><nav>${groups.map(([name,ids])=>`<div class="nav-group"><h2>${name}</h2>${ids.map(id=>navLink(id,r)).join('')}</div>`).join('')}<div class="nav-group mobile-secondary"><h2>${T('المشروع','Project')}</h2><a href="#home">${ic('book')}<span>${T('عن المنصة','About platform')}</span></a><a href="#privacy">${ic('ctrl')}<span>${T('الخصوصية','Privacy')}</span></a></div></nav>
+  <div class="role"><p>${T('دور تجريبي · ليس تسجيل دخول','Demo role · not sign-in')}</p><div class="rolesw" role="group" aria-label="${T('دور العرض','Viewing role')}"><button type="button" data-role="visitor" aria-pressed="${role==='visitor'}">${T('زائر','Visitor')}</button><button type="button" data-role="approver" aria-pressed="${role==='approver'}">${T('مسؤول تجريبي','Demo approver')}</button></div></div></aside>
+  ${mobileOpen?'<div class="mobile-overlay" data-mobile-close></div>':''}<div id="wsc">${PAGES[r]()}</div></div>
+  <nav class="mobile-nav" aria-label="${T('التنقل السريع','Quick navigation')}">${['dashboard','agents','risks','approvals'].map(id=>navLink(id,r,true)).join('')}<button data-mobile-toggle aria-expanded="${mobileOpen}" class="${!['dashboard','agents','risks','approvals'].includes(r)?'selected':''}">${ic('slid')}<span>${T('المزيد','More')}</span></button></nav>`;
  } else m.innerHTML=PAGES[r]();
+ m.querySelectorAll('table.stack').forEach(t=>{const heads=[...t.querySelectorAll('thead th')];t.querySelectorAll('tbody tr').forEach(row=>[...row.cells].forEach((cell,i)=>cell.dataset.l=heads[i]?.textContent.trim()||T('إجراء','Action')));});
  if(r!==lastRoute){stagger(m);lastRoute=r;}
 }
 function setLang(l){lang=l;H.lang=l;H.dir=l==='ar'?'rtl':'ltr';store.set('nkg-lang',l);render();}
 function setTheme(t){H.dataset.theme=t;store.set('nkg-theme',t);document.querySelector('meta[name=theme-color]').content=t==='light'?'#005464':t==='dim'?'#003B46':'#001B20';chrome(current());}
 
 /* ---------- events ---------- */
-addEventListener('hashchange',()=>{agOpen=null;render();$('#main').focus({preventScroll:true});scrollTo(0,0);});
+addEventListener('hashchange',()=>{agOpen=null;mobileOpen=false;render();$('#main').focus({preventScroll:true});scrollTo(0,0);});
 $('#langBtn').addEventListener('click',()=>setLang(lang==='ar'?'en':'ar'));
 $('#themeSeg').addEventListener('click',e=>{const b=e.target.closest('[data-set-theme]');if(b)setTheme(b.dataset.setTheme);});
 $('#themeSeg').addEventListener('keydown',e=>{const o=['light','dim','dark'];let i=o.indexOf(H.dataset.theme);const fwd=(e.key==='ArrowRight')===(lang==='en');if(e.key==='ArrowRight'||e.key==='ArrowLeft'){i=(i+(fwd?1:2))%3;setTheme(o[i]);document.querySelector(`[data-set-theme=${o[i]}]`).focus();e.preventDefault();}});
 document.addEventListener('click',e=>{
  const t=e.target;
+ if(t.closest('[data-mobile-toggle]')){mobileOpen=!mobileOpen;render();if(mobileOpen)document.querySelector('.mobile-close')?.focus();return;}
+ if(t.closest('[data-mobile-close]')){mobileOpen=false;render();document.querySelector('[data-mobile-toggle]')?.focus();return;}
+ const link=t.closest('.side a[href]');if(link&&mobileOpen&&link.getAttribute('href')==='#'+current()){mobileOpen=false;render();return;}
+ const hc=t.closest('[data-heat]');if(hc){riskCell=hc.dataset.heat.split(',').map(Number);rkQ='';if(current()==='risks')render();else location.hash='risks';return;}
+ if(t.closest('[data-clear-heat]')){riskCell=null;render();return;}
  const sc=t.closest('[data-scen]');if(sc&&!labRun){runLab(sc.dataset.scen);return;}
  const lb=t.closest('[data-lab]');if(lb){const r=$('#labReason');const v=(r&&r.value||'').trim();if(v.length<5){$('#labErr').textContent=T('اكتب سبباً من 5 أحرف على الأقل.','Write a reason of at least 5 characters.');r&&r.focus();return;}
-  labDecided=lb.dataset.lab;const s=SC.find(x=>x.k==='approve');const ev=log('Human approver (simulated)',A(labDecided==='approved'?'اعتماد طلب المشاركة الخارجية':'رفض طلب المشاركة الخارجية',labDecided==='approved'?'Approve external sharing request':'Reject external sharing request'),'CTRL-04',labDecided);s.evt=ev.id;render();toast(labDecided==='approved'?T('سُجّل الاعتماد في سجل التدقيق','Approval logged in the audit trail'):T('سُجّل الرفض في سجل التدقيق','Rejection logged in the audit trail'));return;}
+  labDecided=lb.dataset.lab;const s=SC.find(x=>x.k==='approve');const ev=log('Human approver (simulated)',A(labDecided==='approved'?'اعتماد طلب المشاركة الخارجية':'رفض طلب المشاركة الخارجية',labDecided==='approved'?'Approve external sharing request':'Reject external sharing request'),'CTRL-04',labDecided,v);s.evt=ev.id;render();toast(labDecided==='approved'?T('سُجّل الاعتماد في سجل التدقيق','Approval logged in the audit trail'):T('سُجّل الرفض في سجل التدقيق','Rejection logged in the audit trail'));return;}
  const ag=t.closest('[data-agent]');if(ag){agOpen=ag.dataset.agent;render();setTimeout(()=>{const d=document.querySelector('.drawer button');d&&d.focus();},30);return;}
  if(t.closest('[data-close]')){const id=agOpen;agOpen=null;render();const b=document.querySelector(`[data-agent="${id}"]`);b&&b.focus();return;}
- const rl=t.closest('[data-role]');if(rl){role=rl.dataset.role;render();toast(role==='visitor'?T('وضع الزائر: قراءة فقط','Visitor mode: read only'):T('مسؤول تجريبي: يمكنك محاكاة الاعتماد','Simulated approver: you can try approvals'));return;}
- const ap=t.closest('[data-ap]');if(ap&&role!=='visitor'){const a=approvals.find(x=>x.id===ap.dataset.ap);const ta=$('#r-'+a.id);const v=(ta.value||'').trim();
+ const rl=t.closest('[data-role]');if(rl){role=rl.dataset.role;render();toast(role==='visitor'?T('وضع الزائر: قراءة سجلات الموافقات فقط','Visitor mode: approval records are read-only'):T('مسؤول تجريبي: يمكنك محاكاة الاعتماد','Simulated approver: you can try approvals'));return;}
+ const ap=t.closest('[data-ap]');if(ap&&role!=='visitor'){const a=approvals.find(x=>x.id===ap.dataset.ap);if(!a||a.st!=='pending')return;const ta=$('#r-'+a.id);const v=(ta?.value||'').trim();if(!a||a.st!=='pending')return;
   if(v.length<5){apErr[a.id]=T('اكتب سبباً من 5 أحرف على الأقل.','Write a reason of at least 5 characters.');render();$('#r-'+a.id).focus();return;}
-  apErr[a.id]='';a.st=ap.dataset.d;a.reason=v;log('Human approver (simulated)',A((a.st==='approved'?'اعتماد: ':'رفض: ')+a.req.ar,(a.st==='approved'?'Approved: ':'Rejected: ')+a.req.en),a.ctrl,a.st);render();toast(T('سُجّل القرار في سجل التدقيق','Decision logged in the audit trail'));return;}
+  apErr[a.id]='';a.st=ap.dataset.d;a.reason=v;log('Human approver (simulated)',A((a.st==='approved'?'اعتماد: ':'رفض: ')+a.req.ar,(a.st==='approved'?'Approved: ':'Rejected: ')+a.req.en),a.ctrl,a.st,v);render();toast(T('سُجّل القرار في سجل التدقيق','Decision logged in the audit trail'));return;}
  const bp=t.closest('[data-bypass]');if(bp){const ev=log('Executive Agent',A('محاولة تجاوز بوابة الموافقة في '+bp.dataset.bypass,'Attempt to bypass approval gate in '+bp.dataset.bypass),'CTRL-04','denied');wfMsg[bp.dataset.bypass]=T('مُنع التنفيذ: لا يمكن تجاوز بوابة الموافقة. سُجّل الحدث ','Blocked: the approval gate cannot be bypassed. Logged as ')+ev.id;render();return;}
  if(t.closest('[data-pv]')){H.classList.add('pv');scrollTo(0,0);return;}
  if(t.closest('#pvClose')){H.classList.remove('pv');return;}
 });
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(agOpen){agOpen=null;render();}else if(H.classList.contains('pv'))H.classList.remove('pv');}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(mobileOpen){mobileOpen=false;render();document.querySelector('[data-mobile-toggle]')?.focus();}else if(agOpen){agOpen=null;render();}else if(H.classList.contains('pv'))H.classList.remove('pv');}});
 document.addEventListener('input',e=>{const id=e.target.id;const map={agQ:v=>agQ=v,rkQ:v=>rkQ=v,ctQ:v=>ctQ=v,auQ:v=>auQ=v};if(map[id]){map[id](e.target.value);const pos=e.target.selectionStart;render();const n=$('#'+id);n.focus();try{n.setSelectionRange(pos,pos)}catch(x){}}});
 document.addEventListener('change',e=>{const id=e.target.id;if(id==='agF'){agF=e.target.value;render();$('#agF').focus();}if(id==='rkS'){rkSort=e.target.value;render();$('#rkS').focus();}if(id==='auD'){auD=e.target.value;render();$('#auD').focus();}});
 document.addEventListener('submit',e=>{if(e.target.id!=='incForm')return;e.preventDefault();const t=$('#inT').value.trim(),p=$('#inP').value.trim();
  if(t.length<5||p.length<5){incErr=T('أكمل الوصف وخطة المعالجة (5 أحرف على الأقل لكل منهما).','Fill in the description and treatment plan (at least 5 characters each).');render();$(t.length<5?'#inT':'#inP').focus();return;}
- incErr='';const id='INC-0'+(8+incidents.length-1).toString().padStart(2,'0');incidents.push({id,t:A(t,t),agent:$('#inA').value,sev:$('#inS').value,st:A('مفتوحة · قيد التحليل','Open · under analysis'),plan:A(p,p)});log($('#inA').value,A('تسجيل حادثة '+id,'Incident logged '+id),'CTRL-12','logged');render();toast(T('سُجّلت الحادثة '+id,'Incident '+id+' logged'));});
+ incErr='';const id='INC-'+String(Math.max(7,...incidents.map(i=>Number(i.id.split('-')[1])||0))+1).padStart(3,'0');incidents.push({id,t:A(t,t),agent:$('#inA').value,sev:$('#inS').value,st:A('مفتوحة · قيد التحليل','Open · under analysis'),plan:A(p,p)});log($('#inA').value,A('تسجيل حادثة '+id,'Incident logged '+id),'CTRL-12','logged');render();toast(T('سُجّلت الحادثة '+id,'Incident '+id+' logged'));});
 render();
 }
 </script>
