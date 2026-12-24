@@ -108,6 +108,11 @@ li{border-bottom:1px solid var(--s3);padding:4px 0}
 .acts .btn{font-size:17px;min-height:40px}
 </style>
 <main class="grid" id="grid"></main>
+<section id="eo-film" style="margin:22px 0 10px;border:1px solid var(--border);border-radius:18px;background:var(--s1);padding:14px 18px">
+<details><summary style="cursor:pointer;font-weight:700;color:var(--link);padding:5px 0" data-ar="شاهد العرض السينمائي للمخطط مع مدار · 45 ثانية" data-en="Watch the planner walkthrough with MADAR · 45 seconds"></summary>
+<div style="display:grid;justify-items:center;gap:12px;padding-top:14px"><video controls playsinline preload="none" poster="executive-office-film-poster.jpg" style="width:min(100%,400px);max-height:65vh;object-fit:contain;background:#082c34;border-radius:12px"><source src="executive-office-cinematic.mp4" type="video/mp4"></video>
+<div dir="ltr" style="overflow-wrap:anywhere;font-size:12px;text-align:center;color:var(--muted)">Music: Film by Alex-Productions | <a href="https://onsound.eu/" target="_blank" rel="noopener noreferrer">https://onsound.eu/</a><br>Music promoted by <a href="https://www.chosic.com/free-music/all/" target="_blank" rel="noopener noreferrer">https://www.chosic.com/free-music/all/</a></div></div></details></section>
+<script>(function(){var r=document.documentElement;function f(){var e=r.lang==='en';document.querySelectorAll('#eo-film [data-ar]').forEach(function(x){x.textContent=e?x.dataset.en:x.dataset.ar});var v=document.querySelector('#eo-film video');if(v)v.setAttribute('aria-label',e?'Planner walkthrough video':'فيديو عرض المخطط')}f();new MutationObserver(f).observe(r,{attributes:true,attributeFilter:['lang']})})();</script>
 
 <style>
 dialog{margin:auto;width:min(720px,94vw);max-height:90vh;border:1px solid var(--border);border-radius:20px;background:var(--s1);color:var(--text);padding:20px;overflow:auto}
