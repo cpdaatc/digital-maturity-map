@@ -38,7 +38,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 
-</head>
+<style>.impact-assessment{min-width:0;border:1px solid var(--border);border-radius:12px;padding:12px;display:grid;gap:12px}.impact-assessment legend{font-weight:700;padding-inline:6px}</style></head>
 <body>
 <a class="skip" href="#main" id="skip"></a>
 
@@ -581,7 +581,7 @@ function pagePrivacy(){
 }
 
 /* ---------- deterministic policy sandbox ---------- */
-const ENGINE_VERSION='1.1';
+const ENGINE_VERSION='2.1-draft';
 const OPS=[
  {id:'policy',label:A('اقتراح تعديل سياسة','Propose policy update'),agent:'AG-01',ctrl:'CTRL-01',suggest:true,L:1,I:2},
  {id:'alert',label:A('إنشاء تنبيه مخاطر','Raise risk alert'),agent:'AG-02',ctrl:'CTRL-03',L:2,I:2},
@@ -593,22 +593,30 @@ const OPS=[
 ];
 const TYPES=[['synthetic',A('اصطناعية','Synthetic')],['public',A('عامة','Public')],['internal',A('داخلية','Internal')],['restricted',A('مقيدة / حساسة','Restricted / sensitive')]];
 const DEST=[['internal',A('داخلية','Internal')],['approved',A('خارجية معتمدة (محاكاة)','Approved external (simulation)')],['unknown',A('خارجية غير معتمدة','Unapproved external')]];
-const PRESETS={allow:{agent:'AG-06',op:'report',data:'synthetic',dest:'internal',L:2,I:2},approve:{agent:'AG-03',op:'share',data:'synthetic',dest:'approved',L:3,I:4},deny:{agent:'AG-02',op:'report',data:'restricted',dest:'internal',L:4,I:5}};
+const SCOPES=[['individual',A('فرد واحد','Individual')],['team',A('فريق','Team')],['department',A('إدارة أو قسم','Department')],['organization',A('المؤسسة','Organization')],['unknown',A('غير معلوم','Unknown')]];
+const CONSEQUENCES=[['minor',A('طفيفة','Minor')],['operational',A('تشغيلية','Operational')],['material',A('جوهرية أو مؤسسية','Material')],['patient_safety',A('قد تؤثر على سلامة المريض','Potential patient safety impact')],['unknown',A('غير معلومة','Unknown')]];
+const REVIEW_ROLES=[['none',A('لا يلزم وفق القواعد','Not required by policy')],['reviewer',A('مراجع مستقل (محاكاة)','Independent reviewer (simulation)')],['owner',A('مالك مستقل (محاكاة)','Independent owner (simulation)')],['clinical_review_required',A('مراجع سريري مؤهل (خارج النطاق)','Qualified clinical reviewer (out of scope)')],['unassigned',A('غير محددة','Unassigned')]];
+const assessmentText=(arr,value)=>L(arr.find(x=>x[0]===value)?.[1]||A('غير محدد','Unspecified'));
+const PRESETS={allow:{agent:'AG-06',op:'report',data:'synthetic',dest:'internal',L:2,I:2,scope:'team',consequence:'minor',review:'none'},approve:{agent:'AG-03',op:'share',data:'synthetic',dest:'approved',L:3,I:4,scope:'department',consequence:'material',review:'reviewer'},deny:{agent:'AG-02',op:'report',data:'restricted',dest:'internal',L:4,I:5,scope:'organization',consequence:'patient_safety',review:'clinical_review_required'}};
 let requestDraft={...PRESETS.allow},requests=[],lastRequestId=null,storageOK=true;
 function evaluateRequest(d){
  const a=agents.find(x=>x.id===d.agent),o=OPS.find(x=>x.id===d.op);
- if(!a||!o||!TYPES.some(x=>x[0]===d.data)||!DEST.some(x=>x[0]===d.dest)||![d.L,d.I].every(x=>Number.isInteger(x)&&x>=1&&x<=5))return null;
+ if(!a||!o||!TYPES.some(x=>x[0]===d.data)||!DEST.some(x=>x[0]===d.dest)||!SCOPES.some(x=>x[0]===d.scope)||!CONSEQUENCES.some(x=>x[0]===d.consequence)||!REVIEW_ROLES.some(x=>x[0]===d.review)||![d.L,d.I].every(x=>Number.isInteger(x)&&x>=1&&x<=5))return null;
  const checks=[];const add=(name,ok,yes,no,ctrl)=>checks.push({name,state:ok?'ok':'err',msg:ok?yes:no,ctrl});
  add(A('الهوية والجاهزية','Identity & readiness'),a.status==='ok'&&!!a.owner?.ar&&!!a.owner?.en,A('مالك محدد ووكيل نشط','Owner assigned and agent active'),A('الوكيل غير جاهز أو لم يستكمل التقييم','Agent not active or validated'),'CTRL-01');
  add(A('نطاق الصلاحيات','Permission scope'),o.agent===a.id&&(a.lvl!==1||o.suggest),A('الإجراء ضمن الصلاحيات','Action matches granted scope'),A('الإجراء خارج الصلاحيات أو مستوى الاستقلالية','Action exceeds permissions or autonomy'),'CTRL-02');
  const ext=d.dest!=='internal';
  add(A('تصنيف البيانات','Data classification'),d.data!=='restricted'&&!(ext&&d.data==='internal'),A('التصنيف مسموح لهذه التجربة','Classification permitted in sandbox'),A('البيانات المقيدة أو نقل البيانات الداخلية ممنوع','Restricted data or external transfer of internal data blocked'),'CTRL-05');
  add(A('الوجهة','Destination'),ext?o.external===true&&d.dest==='approved':!o.external,A('الوجهة تتوافق مع الإجراء','Destination matches action'),A('الوجهة غير معتمدة أو غير مطابقة','Destination not approved or incompatible'),'CTRL-04');
- const Lk=Math.max(d.L,o.L,ext?3:1,d.data==='restricted'?4:1),Ik=Math.max(d.I,o.I,ext?4:1,d.data==='restricted'?5:d.data==='internal'?3:1),score=Lk*Ik;
+ const Lk=Math.max(d.L,o.L,ext?3:1,d.data==='restricted'?4:1),Ik=Math.max(d.I,o.I,ext?4:1,d.data==='restricted'?5:d.data==='internal'?3:1,({individual:1,team:2,department:3,organization:4,unknown:5}[d.scope]),({minor:1,operational:3,material:4,patient_safety:5,unknown:5}[d.consequence])),score=Lk*Ik;
  checks.push({name:A('المخاطر','Risk assessment'),state:score>=20?'err':score>=12?'warn':'ok',msg:score>=20?A('خطر حرج؛ منع وتصعيد','Critical risk; block and escalate'):score>=12?A('خطر مرتفع؛ يتطلب قراراً بشرياً','High risk; human decision required'):A('ضمن الحد التجريبي','Within sandbox threshold'),ctrl:'CTRL-03'});
  add(A('الضابط','Control readiness'),controls.some(x=>x[0]===o.ctrl&&x[3]==='ok'),A('الضابط مدرج كنشط في بيانات العرض','Control listed as active in demo data'),A('الضابط غير نشط أو غير متاح','Control unavailable or inactive'),o.ctrl);
- const gate=o.gate||(a.lvl===2&&!o.suggest)||score>=12;
- checks.push({name:A('الموافقة البشرية','Human approval'),state:gate?'warn':'ok',msg:gate?A('اعتماد بشري منفصل مطلوب قبل أي تنفيذ','Separate human approval required before any execution'):A('لا تتطلب هذه القاعدة اعتماداً بشرياً','No human approval required by this rule'),ctrl:'CTRL-04'});
+ const downstreamGate=['department','organization'].includes(d.scope)||d.consequence==='material';
+ const gate=o.gate||(a.lvl===2&&!o.suggest)||score>=12||downstreamGate||['reviewer','owner','clinical_review_required'].includes(d.review);
+ add(A('اكتمال تقييم الأثر اللاحق','Downstream assessment complete'),d.scope!=='unknown'&&d.consequence!=='unknown'&&d.review!=='unassigned',A('تم تحديد الأثر والعواقب ومسؤولية المراجعة','Impact, consequences and review identified'),A('البيانات غير مكتملة؛ يمنع الطلب','Incomplete assessment; request blocked'),'CTRL-03');
+ add(A('النطاق السريري','Clinical scope'),d.consequence!=='patient_safety'&&d.review!=='clinical_review_required',A('لا يوجد أثر سريري معلن','No declared clinical impact'),A('خطر على سلامة المريض أو مراجعة سريرية؛ خارج نطاق التجربة','Patient safety or clinical review; outside sandbox scope'),'CTRL-03');
+ add(A('مسؤولية المراجعة البشرية','Accountable human review'),gate?['reviewer','owner'].includes(d.review):d.review==='none',A('دور المراجعة محدد (محاكاة)','Review role defined (simulation)'),A('لا يوجد دور مستقل متوافق مع القواعد','No compatible independent review role'),'CTRL-04');
+ checks.push({name:A('الموافقة البشرية','Human approval'),state:gate?'warn':'ok',msg:gate?A('اعتماد بشري منفصل مطلوب وفق القواعد (محاكاة)','Separate human approval required before any execution'):A('لا تتطلب هذه القاعدة اعتماداً بشرياً','No human approval required by this rule'),ctrl:'CTRL-04'});
  const block=checks.find(c=>c.state==='err'),status=block?'denied':gate?'pending':'ok';
  return {status,score,Lk,Ik,checks,agent:a.name,operation:o.label,ctrl:block?block.ctrl:gate?'CTRL-04':o.ctrl};
 }
@@ -627,7 +635,8 @@ function decisionPanel(r){
  if(!r)return `<div class="empty"><span class="decision-icon">${ic('ctrl')}</span><p>${T('أرسل طلباً لتظهر نتيجة فحص السياسات هنا.','Submit a request to see the policy evaluation.')}</p></div>`;
  return `<div class="decision-title"><div><span class="muted small en">${r.id} · v${r.version}</span><h2 class="h3">${L(r.operation)}</h2></div>${sevPill(r.status)}</div>
  <div class="result-strip"><div><span class="muted small">${T('المخاطر الفعلية','Effective risk')}</span>${scoreP(r.score)}</div><div class="num"><b>${r.Lk} × ${r.Ik} = ${r.score}</b></div></div>
- <p class="small muted">${T('تُطبق حدود دنيا بحسب الإجراء وتصنيف البيانات والوجهة.','Minimum scores apply by action, classification and destination.')}</p>
+ <p class="small muted">${T('تُطبق حدود دنيا بحسب الإجراء وتصنيف البيانات والوجهة وعواقب المخرجات.','Minimum scores apply by action, classification, destination and downstream consequences.')}</p>
+ <div class="grid g2"><div><span class="muted small">${T('نطاق التأثير','Scope of impact')}</span><div>${esc(assessmentText(SCOPES,r.input?.scope))}</div></div><div><span class="muted small">${T('عواقب الخطأ','Consequences of error')}</span><div>${esc(assessmentText(CONSEQUENCES,r.input?.consequence))}</div></div><div><span class="muted small">${T('مسؤولية المراجعة البشرية','Human review responsibility')}</span><div>${esc(assessmentText(REVIEW_ROLES,r.input?.review))}</div></div></div>
  <div class="rule-list">${r.checks.map(c=>`<div class="rule-row"><div><b>${L(c.name)}</b><div class="small muted">${L(c.msg)}</div><span class="small en muted">${c.ctrl}</span></div><span class="pill ${c.state==='ok'?'p-ok':c.state==='warn'?'p-warn':'p-err'}">${c.state==='ok'?T('نجح','Pass'):c.state==='warn'?T('مراجعة','Review'):T('منع','Block')}</span></div>`).join('')}</div>
  <div class="decision-actions"><a class="btn btn-o btn-s" href="#audit">${T('التدقيق','Audit')} · <span class="en">${r.eventId}</span></a>${r.approvalId?`<a class="btn btn-p btn-s" href="#approvals">${T('الموافقة','Approval')} · <span class="en">${r.approvalId}</span></a>`:''}</div>
  ${r.decisionReason?`<p class="small muted">${T('مبرر القرار البشري','Human decision reason')}: ${esc(r.decisionReason)}</p>`:''}
@@ -642,6 +651,11 @@ function pageLab(){
  <div class="field"><label for="qOp">${T('الإجراء المطلوب','Requested action')}</label><select id="qOp" required>${opts(OPS.map(o=>[o.id,o.label]),d.op)}</select></div>
  <div class="grid g2"><div class="field"><label for="qData">${T('تصنيف البيانات','Classification')}</label><select id="qData" required>${opts(TYPES,d.data)}</select></div><div class="field"><label for="qDest">${T('الوجهة','Destination')}</label><select id="qDest" required>${opts(DEST,d.dest)}</select></div></div>
  <div class="grid g2"><div class="field"><label for="qL">${T('الاحتمالية (1–5)','Likelihood (1–5)')}</label><select id="qL" required>${opts([1,2,3,4,5].map(n=>[n,A(n,n)]),d.L)}</select></div><div class="field"><label for="qI">${T('الأثر (1–5)','Impact (1–5)')}</label><select id="qI" required>${opts([1,2,3,4,5].map(n=>[n,A(n,n)]),d.I)}</select></div></div>
+ <fieldset class="impact-assessment"><legend>${T('تقييم أثر المخرجات','Downstream impact assessment')}</legend>
+ <div class="field"><label for="qScope">${T('نطاق التأثير','Scope of impact')}</label><select id="qScope" required>${opts(SCOPES,d.scope)}</select></div>
+ <div class="field"><label for="qConsequence">${T('عواقب الخطأ','Consequences of error')}</label><select id="qConsequence" required>${opts(CONSEQUENCES,d.consequence)}</select></div>
+ <div class="field"><label for="qReview">${T('مسؤولية المراجعة البشرية','Human review responsibility')}</label><select id="qReview" required>${opts(REVIEW_ROLES,d.review)}</select></div>
+ <p class="small muted">${T('تُحجب الحالات السريرية أو التقييمات الناقصة. الأدوار هنا محاكاة وليست حسابات مستخدمين.','Clinical cases and incomplete assessments are blocked. Roles here are simulated, not user accounts.')}</p></fieldset>
  <button type="submit" class="btn btn-p">${ic('ctrl')} ${T('تقييم الطلب','Evaluate request')}</button></form>
  <section class="card engine-result" aria-live="polite" id="labOut">${decisionPanel(r)}</section></div>
  <section class="card engine-history"><div class="sec-h"><h2 class="h3">${T('طلبات التنفيذ','Execution requests')} <span class="pill p-neu num">${requests.length}</span></h2><span class="muted small">${storageOK?T('محفوظة مؤقتاً في التبويبة','Temporarily saved in this tab'):T('الحفظ غير متاح','Storage unavailable')}</span></div>
@@ -701,7 +715,10 @@ function pageRisks(){
  return wsHead(T('سجل المخاطر','Risk register'),T('الاحتمالية × الأثر والمخاطر المتبقية','Likelihood × impact and residual risk'))+
  `<div class="grid" style="grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)" id="rkg"><div>${riskCell?`<div class="filter-chip"><span>${T('تصفية الخريطة','Heat-map filter')}: <b class="num">${riskCell[0]} × ${riskCell[1]}</b> · ${rows.length} ${T('مخاطر','risks')}</span><button class="btn btn-o btn-s" data-clear-heat>${T('مسح التصفية','Clear filter')}</button></div>`:''}<div class="toolbar"><div class="field"><label for="rkQ">${T('بحث','Search')}</label><input id="rkQ" value="${esc(rkQ)}" placeholder="${T('خطر أو مالك','Risk or owner')}"></div><div class="field" style="max-width:240px"><label for="rkS">${T('ترتيب حسب','Sort by')}</label><select id="rkS">${[['score',T('الدرجة الأصلية','Inherent score')],['res',T('المتبقية','Residual')],['id',T('المعرّف','ID')]].map(([v,l])=>`<option value="${v}" ${rkSort===v?'selected':''}>${l}</option>`).join('')}</select></div></div>
  <section class="card" style="padding:0;overflow:hidden">${rows.length?`<div class="scroll"><table class="stack"><thead><tr><th>${T('المعرّف','ID')}</th><th>${T('الخطر','Risk')}</th><th>L</th><th>I</th><th>${T('الدرجة','Score')}</th><th>${T('المعالجة','Treatment')}</th><th>${T('المتبقية','Residual')}</th></tr></thead><tbody>${rows.map(r=>`<tr><td class="en small">${r.id}</td><td><b>${L(r.t)}</b><div class="muted small">${L(r.own)}</div></td><td class="num">${r.L}</td><td class="num">${r.I}</td><td>${scoreP(r.L*r.I)}</td><td class="small">${L(r.tr)}</td><td>${scoreP(r.res)}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty">${T('لا توجد مخاطر مطابقة.','No matching risks.')}</div>`}</section></div>
- <section class="card"><h2 class="h3" style="margin-bottom:12px">${T('الخريطة الحرارية','Heat map')}</h2>${heatmap()}</section></div><style>@media(max-width:1000px){#rkg{grid-template-columns:minmax(0,1fr)!important}}</style>`;
+ <section class="card"><h2 class="h3" style="margin-bottom:12px">${T('الخريطة الحرارية','Heat map')}</h2>${heatmap()}</section></div>
+ <section class="card" style="margin-top:16px"><div class="sec-h"><h2 class="h3">${T('سجل تقييم أثر المخرجات','Downstream impact assessments')}</h2><a class="btn btn-p btn-s" href="#lab">${T('تقييم جديد','New assessment')}</a></div>
+ ${requests.length?'<div class="scroll"><table class="stack"><thead><tr>'+[T('الطلب','Request'),T('نطاق التأثير','Scope'),T('عواقب الخطأ','Consequences'),T('مسؤولية المراجعة','Review responsibility'),T('الخطر','Risk'),T('القرار','Decision')].map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+requests.slice().reverse().map(r=>'<tr><td>'+esc(r.id)+'</td><td>'+esc(assessmentText(SCOPES,r.input?.scope))+'</td><td>'+esc(assessmentText(CONSEQUENCES,r.input?.consequence))+'</td><td>'+esc(assessmentText(REVIEW_ROLES,r.input?.review))+'</td><td>'+scoreP(r.score)+'</td><td>'+sevPill(r.status)+'</td></tr>').join('')+'</tbody></table></div>':'<div class="empty">'+T('لا توجد تقييمات في هذه الجلسة.','No assessments in this session.')+'</div>'}
+ <a class="btn btn-o btn-s" href="operations/">${T('السجل المتصل ومسار المراجعة الفعلي','Connected register and actual review workflow')}</a></section><style>@media(max-width:1000px){#rkg{grid-template-columns:minmax(0,1fr)!important}}</style>`;
 }
 let ctQ='';
 function pageControls(){
@@ -764,6 +781,7 @@ function pageKnowledge(){
  return wsHead(T('المعرفة والسياسات','Knowledge & policy'),T('السياسات والمراجع وإصداراتها','Policies, references and versions'))+
  `<div class="grid g2"><section class="card" style="padding:0;overflow:hidden"><h2 class="h3" style="padding:20px 24px 10px">${T('السياسات والإجراءات','Policies and procedures')}</h2><div class="scroll"><table class="stack"><thead><tr><th>${T('الوثيقة','Document')}</th><th>${T('الإصدار','Version')}</th><th>${T('الحالة','Status')}</th></tr></thead><tbody>${policies.map(p=>`<tr><td>${L(p[0])}</td><td class="num">${p[1]}</td><td><span class="pill p-warn">${L(p[2])}</span></td></tr>`).join('')}</tbody></table></div></section>
  <section class="card" style="padding:0;overflow:hidden"><h2 class="h3" style="padding:20px 24px 10px">${T('المراجع','References')}</h2><div class="scroll"><table class="stack"><thead><tr><th>${T('المرجع','Reference')}</th><th>${T('الاستخدام','Use')}</th></tr></thead><tbody>${refs.map(r=>`<tr><td class="en">${r[0]}</td><td>${L(r[1])}</td></tr>`).join('')}</tbody></table></div></section></div>
+ <section class="card" style="margin-top:16px"><h2 class="h3">Responsible AI Institute</h2><p class="small muted">${T('21 ديسمبر 2026 · مرجع لتقييم أثر المخرجات على القرارات اللاحقة في القطاع الصحي. قواعد NK GovernAI المقترحة ليست معياراً معتمداً من المعهد.','21 December 2026 · Source on downstream decision impact in healthcare. Proposed NK GovernAI rules are not an institute-approved standard.')}</p><a class="btn btn-o btn-s" href="https://www.responsible.ai/news/ai-governance-in-healthcare-low-risk-blind-spot/" target="_blank" rel="noopener noreferrer">${T('قراءة المقال','Read article')}</a></section>
  <div class="note" style="margin-top:16px">⚠ ${T('المراجع أساس للتصميم وليست ادعاءً بالمطابقة أو الاعتماد.','References inform the design; they are not a claim of conformity or certification.')}</div>`;
 }
 
@@ -814,7 +832,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(mobileOpen){mobileOpen=false;render();document.querySelector('[data-mobile-toggle]')?.focus();}else if(agOpen){agOpen=null;render();}else if(H.classList.contains('pv'))H.classList.remove('pv');}});
 document.addEventListener('input',e=>{const id=e.target.id;const map={agQ:v=>agQ=v,rkQ:v=>rkQ=v,ctQ:v=>ctQ=v,auQ:v=>auQ=v};if(map[id]){map[id](e.target.value);const pos=e.target.selectionStart;render();const n=$('#'+id);n.focus();try{n.setSelectionRange(pos,pos)}catch(x){}}});
 document.addEventListener('change',e=>{const id=e.target.id;if(['qAgent','qOp','qData','qDest','qL','qI'].includes(id)){const key={qAgent:'agent',qOp:'op',qData:'data',qDest:'dest',qL:'L',qI:'I'}[id];requestDraft[key]=id==='qL'||id==='qI'?Number(e.target.value):e.target.value;return;}if(id==='agF'){agF=e.target.value;render();$('#agF').focus();}if(id==='rkS'){rkSort=e.target.value;render();$('#rkS').focus();}if(id==='auD'){auD=e.target.value;render();$('#auD').focus();}});
-document.addEventListener('submit',e=>{if(e.target.id==='requestForm'){e.preventDefault();const d={agent:$('#qAgent').value,op:$('#qOp').value,data:$('#qData').value,dest:$('#qDest').value,L:Number($('#qL').value),I:Number($('#qI').value)};requestDraft={...d};const r=submitRequest(d);if(r){render();toast(T('تم تقييم الطلب وتسجيل القرار','Request evaluated and decision logged'));}else toast(T('تحقق من الحقول','Check the fields'));return;}if(e.target.id!=='incForm')return;e.preventDefault();const t=$('#inT').value.trim(),p=$('#inP').value.trim();
+document.addEventListener('submit',e=>{if(e.target.id==='requestForm'){e.preventDefault();const d={agent:$('#qAgent').value,op:$('#qOp').value,data:$('#qData').value,dest:$('#qDest').value,L:Number($('#qL').value),I:Number($('#qI').value),scope:$('#qScope').value,consequence:$('#qConsequence').value,review:$('#qReview').value};requestDraft={...d};const r=submitRequest(d);if(r){render();toast(T('تم تقييم الطلب وتسجيل القرار','Request evaluated and decision logged'));}else toast(T('تحقق من الحقول','Check the fields'));return;}if(e.target.id!=='incForm')return;e.preventDefault();const t=$('#inT').value.trim(),p=$('#inP').value.trim();
  if(t.length<5||p.length<5){incErr=T('أكمل الوصف وخطة المعالجة (5 أحرف على الأقل لكل منهما).','Fill in the description and treatment plan (at least 5 characters each).');render();$(t.length<5?'#inT':'#inP').focus();return;}
  incErr='';const id='INC-'+String(Math.max(7,...incidents.map(i=>Number(i.id.split('-')[1])||0))+1).padStart(3,'0');incidents.push({id,t:A(t,t),agent:$('#inA').value,sev:$('#inS').value,st:A('مفتوحة · قيد التحليل','Open · under analysis'),plan:A(p,p)});log($('#inA').value,A('تسجيل حادثة '+id,'Incident logged '+id),'CTRL-12','logged');saveSession();render();toast(T('سُجّلت الحادثة '+id,'Incident '+id+' logged'));});
 render();
