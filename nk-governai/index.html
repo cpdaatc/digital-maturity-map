@@ -38,7 +38,13 @@ button,input,select,textarea{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 
-<style>.impact-assessment{min-width:0;border:1px solid var(--border);border-radius:12px;padding:12px;display:grid;gap:12px}.impact-assessment legend{font-weight:700;padding-inline:6px}</style></head>
+<style>.impact-assessment{min-width:0;border:1px solid var(--border);border-radius:12px;padding:12px;display:grid;gap:12px}.impact-assessment legend{font-weight:700;padding-inline:6px}</style><style id="nk-polish">
+h1,h2,h3,h4,h5,h6{text-wrap:balance}
+p,li,dd,td,figcaption,blockquote,label,small{text-wrap:pretty}
+.hero h1{max-width:34ch}
+.pillars .muted{opacity:1}
+</style>
+</head>
 <body>
 <a class="skip" href="#main" id="skip"></a>
 
@@ -504,7 +510,7 @@ function chrome(route){
  $('#pnav').innerHTML=(isWS(route)?[['home',A('عن المنصة','About platform')]]:PUB).map(([r,l])=>`<a href="#${r}" ${(r===route||(r==='dashboard'&&isWS(route)))?'aria-current="page"':''}>${L(l)}</a>`).join('');
  $('#foot').innerHTML=`<div class="foot-in"><div class="who"><span class="logo-tile"><img src="${LOGO}" alt="${T('شعار نسرين نبيل قادر','Nessreen Nabil Kader logo')}" style="width:52px"></span><div><b>${T('نسرين نبيل قادر','Nessreen Nabil Kader, MBA')}</b><span class="muted small">${T('أخصائي حوكمة ومخاطر وامتثال','Governance, Risk & Compliance Specialist')}</span></div></div>
  <nav aria-label="${T('روابط التذييل','Footer links')}"><a href="https://www.linkedin.com/in/nessren-kader-ba1198309">${T('البورتفوليو على LinkedIn','Portfolio on LinkedIn')}</a><a href="#case-study">${T('دراسة الحالة','Case study')}</a><a href="#privacy">${T('بيان الخصوصية','Privacy statement')}</a></nav>
- <span class="pill p-warn">⚠ ${T('البيانات اصطناعية لأغراض العرض فقط','Synthetic data for demonstration only')}</span></div>`;
+ <span class="pill p-warn"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;flex:none"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg> ${T('البيانات اصطناعية لأغراض العرض فقط','Synthetic data for demonstration only')}</span></div>`;
  $('#pvBar').innerHTML=`<span>${T('معاينة الطباعة — خلفية بيضاء دون تنقل','Print preview — white background, no navigation')}</span><button class="btn btn-s" style="background:#fff;color:#111" id="pvClose">${T('إغلاق المعاينة','Close preview')}</button>`;
 }
 
@@ -516,7 +522,7 @@ function pageHome(){
  <section class="hero rv" aria-labelledby="h1">
   <div>
    <span class="eyebrow"><i></i>${T('مشروع بورتفوليو · حوكمة الذكاء الاصطناعي','Portfolio project · AI governance')}</span>
-   <h1 id="h1" style="margin-top:18px">${T('حوكمة الذكاء،<br><span>أتمتة مسؤولة،</span><br>وأثر قابل للقياس.','Govern intelligence.<br><span>Automate responsibly.</span><br>Measure impact.')}</h1>
+   <h1 id="h1" style="margin-top:18px">${T('حوكمة الذكاء،<br><span>أتمتة مسؤولة،</span><br>وأثر قابل للقياس','Govern intelligence<br><span>Automate responsibly</span><br>Measure impact')}</h1>
    <p>${T('منصة لإدارة طلبات وكلاء الذكاء الاصطناعي، وفحص المخاطر، والموافقات البشرية، وتوثيق القرارات في سجل التدقيق.','Manage AI agent requests, assess risk, route human approvals and preserve decision evidence in an audit trail.')}</p>
    <div class="acts"><a class="btn btn-p" href="./operations/index.html">${T('دخول المنصة','Sign in to workspace')}</a><a class="btn btn-ghost" href="#dashboard">${T('استكشف المحاكاة','Explore sandbox')}</a><a class="case-link" href="#case-study">${T('دراسة الحالة','Case study')}</a></div>
    <div class="stats">${st.map(([n,l])=>`<div><b class="num">${n}</b><span>${l}</span></div>`).join('')}</div>
@@ -567,7 +573,7 @@ function pageCase(){
    <p class="muted small" style="margin-top:12px">${T('MVP: سجل الوكلاء والمخاطر والضوابط والموافقات وسيناريو واحد. ثم الوكلاء الستة والتكاملات، ثم إصدار البورتفوليو ثنائي اللغة.','MVP: agent, risk and control registers, approvals and one scenario. Then all six agents and integrations, then the bilingual portfolio release.')}</p></section>
   <section class="card rv-i"><h2 class="h3">${T('مستهدفات مقترحة','Proposed targets')}</h2>
    <div style="display:grid;gap:8px;margin-top:12px">${[['≥ 40%',T('خفض زمن التنفيذ','Execution time reduction')],['≥ 95%',T('دقة المخرجات','Output accuracy')],['0',T('إجراءات غير مصرح بها','Unauthorised actions')],['100%',T('اكتمال سجل التدقيق','Audit trail completeness')],['≥ 30%',T('خفض إعادة العمل','Rework reduction')]].map(([v,t])=>`<div style="display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--border);padding-bottom:6px"><span>${t}</span><b class="num">${v}</b></div>`).join('')}</div>
-   <div class="note" style="margin-top:14px">⚠ ${T('مستهدفات مقترحة وليست نتائج فعلية؛ تُقاس مقابل خط أساس واختبارات موثقة.','Proposed targets, not actual results; measured against a documented baseline and tests.')}</div></section>
+   <div class="note" style="margin-top:14px"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;flex:none"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg> ${T('مستهدفات مقترحة وليست نتائج فعلية؛ تُقاس مقابل خط أساس واختبارات موثقة.','Proposed targets, not actual results; measured against a documented baseline and tests.')}</div></section>
  </div>
  <section class="sec card rv-i"><h2 class="h3">${T('البنية التقنية المقترحة','Proposed technical stack')}</h2>
   <div class="tags" style="margin-top:12px">${['React + TypeScript','Supabase (PostgreSQL · RLS)','n8n','OpenAI API','GitHub','Replit'].map(x=>`<span class="pill p-neu en">${x}</span>`).join('')}</div>
@@ -776,7 +782,7 @@ function pageIncidents(){
 function spark(arr,color){const mx=Math.max(...arr,1),mn=Math.min(...arr,0),w=160,h=44;const pts=arr.map((v,i)=>`${(i/(arr.length-1))*w},${h-4-((v-mn)/((mx-mn)||1))*(h-8)}`).join(' ');return `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" style="direction:ltr;color:${color}" aria-hidden="true" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>`;}
 function pageAnalytics(){
  return wsHead(T('تحليلات الأداء','Performance analytics'),T('تعريف المؤشر ومصدره وفترته','Definition, source and period of each indicator'))+
- `<div class="note" style="margin-bottom:14px">⚠ ${T('القيم توضيحية لستة أشهر افتراضية، وليست نتائج تشغيلية.','Values are illustrative over six fictional months, not operating results.')}</div>
+ `<div class="note" style="margin-bottom:14px"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;flex:none"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg> ${T('القيم توضيحية لستة أشهر افتراضية، وليست نتائج تشغيلية.','Values are illustrative over six fictional months, not operating results.')}</div>
  <div class="grid g3">${indicators.map(x=>`<article class="card rv-i"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><span class="pill ${x.ty==='KPI'?'p-info':x.ty==='KRI'?'p-err':'p-pur'} en">${x.ty}</span><span class="muted small">${L(x.per)}</span></div>
  <h2 class="h3" style="font-size:20px;margin-top:8px">${L(x.t)}</h2><div style="display:flex;align-items:baseline;gap:10px;margin-top:4px"><b class="num" style="font-size:34px">${x.cur}${x.unit}</b><span class="muted small">${T('الهدف','Target')} <span class="num">${x.tg}</span></span></div>
  ${spark(x.trend,x.c)}<p class="small muted" style="margin-top:8px">${L(x.def)}</p><p class="small" style="margin-top:4px"><b>${T('المصدر','Source')}:</b> ${L(x.src)}</p></article>`).join('')}</div>`;
@@ -786,7 +792,7 @@ function pageKnowledge(){
  `<div class="grid g2"><section class="card" style="padding:0;overflow:hidden"><h2 class="h3" style="padding:20px 24px 10px">${T('السياسات والإجراءات','Policies and procedures')}</h2><div class="scroll"><table class="stack"><thead><tr><th>${T('الوثيقة','Document')}</th><th>${T('الإصدار','Version')}</th><th>${T('الحالة','Status')}</th></tr></thead><tbody>${policies.map(p=>`<tr><td>${L(p[0])}</td><td class="num">${p[1]}</td><td><span class="pill p-warn">${L(p[2])}</span></td></tr>`).join('')}</tbody></table></div></section>
  <section class="card" style="padding:0;overflow:hidden"><h2 class="h3" style="padding:20px 24px 10px">${T('المراجع','References')}</h2><div class="scroll"><table class="stack"><thead><tr><th>${T('المرجع','Reference')}</th><th>${T('الاستخدام','Use')}</th></tr></thead><tbody>${refs.map(r=>`<tr><td class="en">${r[0]}</td><td>${L(r[1])}</td></tr>`).join('')}</tbody></table></div></section></div>
  <section class="card" style="margin-top:16px"><h2 class="h3">Responsible AI Institute</h2><p class="small muted">${T('21 ديسمبر 2026 · مرجع لتقييم أثر المخرجات على القرارات اللاحقة في القطاع الصحي. قواعد NK GovernAI المقترحة ليست معياراً معتمداً من المعهد.','21 December 2026 · Source on downstream decision impact in healthcare. Proposed NK GovernAI rules are not an institute-approved standard.')}</p><a class="btn btn-o btn-s" href="https://www.responsible.ai/news/ai-governance-in-healthcare-low-risk-blind-spot/" target="_blank" rel="noopener noreferrer">${T('قراءة المقال','Read article')}</a></section>
- <div class="note" style="margin-top:16px">⚠ ${T('المراجع أساس للتصميم وليست ادعاءً بالمطابقة أو الاعتماد.','References inform the design; they are not a claim of conformity or certification.')}</div>`;
+ <div class="note" style="margin-top:16px"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;flex:none"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg> ${T('المراجع أساس للتصميم وليست ادعاءً بالمطابقة أو الاعتماد.','References inform the design; they are not a claim of conformity or certification.')}</div>`;
 }
 
 const PAGES={home:pageHome,'case-study':pageCase,privacy:pagePrivacy,lab:pageLab,dashboard:pageDash,agents:pageAgents,risks:pageRisks,controls:pageControls,workflows:pageWorkflows,approvals:pageApprovals,audit:pageAudit,incidents:pageIncidents,analytics:pageAnalytics,knowledge:pageKnowledge};
@@ -846,7 +852,7 @@ render();
 
 <style id="nk-brand-v4">
 :root{--font:'AL-Mohanad',Arial,'Segoe UI',sans-serif;--r1:8px;--r2:12px;--r3:16px}
-[data-theme=light]{--bg:#f5f7f8;--s1:#fff;--s2:#eef3f4;--s3:#dcecee;--text:#19323b;--muted:#53666e;--border:#ccd9dd;--border2:#6b858c;--primary:#005464;--cta:#005464;--on-primary:#fff;--accent:#009d60;--link:#005464;--shadow:0 8px 24px #0054640c}
+[data-theme=light]{--bg:#f5f7f8;--s1:#fff;--s2:#eef3f4;--s3:#dcecee;--text:#19323b;--muted:#46585f;--border:#ccd9dd;--border2:#6b858c;--primary:#005464;--cta:#005464;--on-primary:#fff;--accent:#009d60;--link:#005464;--shadow:0 8px 24px #0054640c}
 [data-theme=dim]{--bg:#303f47;--s1:#3b4d56;--s2:#445962;--s3:#536a73;--text:#f4f8f9;--muted:#d3dfe2;--border:#70878e;--border2:#a8bec4;--primary:#b2e1e7;--cta:#a4dce2;--on-primary:#14353c;--accent:#6ddca9;--link:#c4edf2;--shadow:0 8px 24px #071c2230}
 [data-theme=dark]{--bg:#111e25;--s1:#192b34;--s2:#223942;--s3:#304955;--text:#f0f6f7;--muted:#bacdd3;--border:#4c6873;--border2:#8da8b1;--primary:#a4dce2;--cta:#a4dce2;--on-primary:#12333b;--accent:#63d7a2;--link:#b5e6eb}
 body{font-size:16px;line-height:1.6;overflow-x:visible}
