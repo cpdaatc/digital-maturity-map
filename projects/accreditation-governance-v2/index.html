@@ -351,6 +351,15 @@ p,li,dd,td,figcaption,blockquote,label,small{text-wrap:pretty}
 .hero h1{max-width:34ch}
 @media(max-width:760px){nav{grid-auto-columns:max-content!important;overflow-x:auto;scrollbar-width:none;justify-content:start}nav::-webkit-scrollbar{display:none}nav a{white-space:nowrap;padding-inline:12px}}
 .rk .z{opacity:1;color:var(--muted)}
+@media(min-width:761px) and (max-width:1000px){
+.side{position:fixed;top:0;bottom:0;left:0;width:96px;padding:10px 6px;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;direction:inherit;overflow-y:auto}
+[dir] .side{direction:inherit}.app{margin-left:96px}.logo{width:72px;padding:4px;border-radius:10px;margin:0 auto}.prod,.sorg{display:none}
+nav{position:static;display:grid;grid-template-columns:none;grid-auto-flow:row;gap:4px;margin-top:14px;padding:0;background:none}
+nav a{flex-direction:column;justify-content:center;gap:2px;padding:8px 2px;font-size:13.5px;min-height:60px;text-align:center;line-height:1.25;white-space:normal}
+nav a svg{width:22px;height:22px}nav a b{position:absolute;top:4px;inset-inline-end:8px;font-size:12.5px}
+footer{padding-bottom:24px}.toast{inset-block-end:24px}html{scroll-padding:8px 0 16px}}
+@media(min-width:761px){[dir=rtl] .nkb-fab,[dir=rtl] .nkb{inset-inline-end:calc(var(--nkr,104px) + 20px)}}
+@media(min-width:761px) and (max-width:1000px){:root{--nkr:96px}}
 </style>
 <style id="nk-motion">
 /* NK executive motion (calm): transform/opacity only, respects reduced motion */
